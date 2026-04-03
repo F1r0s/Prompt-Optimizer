@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from promptoptimizer.tools/prompts/development/docker-kubernetes by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Apr 2026 22:41:48 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="pf9zZtYti2duHlB02pP05wRznkj0ylO1LrAWTwSv">
+
+    <!-- SEO Meta Tags -->
+    <title inertia>
+        Prompt Optimizer - AI Prompt Optimization Tool | PromptOptimizer.tools
+    </title>
+    <meta name="description"
+        content="Free AI Prompt Optimizer - Improve Your AI Prompts Instantly. Supports ChatGPT, Claude, and all major AI models.">
+    <meta name="keywords"
+        content="prompt optimizer, AI prompt generator, prompt engineering tool, ChatGPT prompts, Claude prompts, AI prompt enhancement, free AI tools">
+    <meta name="author" content="Prompt Optimizer">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Prompt Optimizer - Free AI Prompt Optimization Tool">
+    <meta property="og:description" content="Optimize your AI prompts for better results. Free tool supporting ChatGPT, Claude, and all major AI models.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="docker-kubernetes.html">
+    <meta property="og:site_name" content="Prompt Optimizer">
+    <meta property="og:image" content="../../og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Prompt Optimizer - AI Prompt Optimization Tool">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prompt Optimizer - Free AI Prompt Optimization Tool">
+    <meta name="twitter:description" content="Optimize your AI prompts for better results. Free tool supporting ChatGPT, Claude, and all major AI models.">
+    <meta name="twitter:image" content="../../og-image.png">
+    <meta name="twitter:image:alt" content="Prompt Optimizer - AI Prompt Optimization Tool">
+
+    <!-- Canonical URL (Dynamic per page) -->
+    <link rel="canonical" href="docker-kubernetes.html">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.html">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.html">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../android-chrome-192x192.html">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../android-chrome-512x512.html">
+    <link rel="manifest" href="../../site.webmanifest">
+    <meta name="theme-color" content="#3b82f6">
+
+    <!-- Fonts (optional) -->
+    <link rel="preconnect" href="https://fonts.bunny.net/">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+
+    <!-- Structured Data (JSON-LD) -->
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"How to Use Docker & Kubernetes Prompt Templates","description":"AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration.","step":[{"@type":"HowToStep","name":"Choose a prompt template","text":"Select a prompt template that matches your use case from the options below."},{"@type":"HowToStep","name":"Customize the prompt","text":"Replace the placeholder text with your specific details and context."},{"@type":"HowToStep","name":"Use with AI","text":"Copy the customized prompt and use it with ChatGPT, Claude, or your preferred AI assistant."}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are Docker & Kubernetes Prompt Templates?","acceptedAnswer":{"@type":"Answer","text":"AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration."}},{"@type":"Question","name":"How do I use these prompt templates?","acceptedAnswer":{"@type":"Answer","text":"Copy the prompt template, customize it with your specific details, and paste it into ChatGPT, Claude, or any other AI assistant."}},{"@type":"Question","name":"Can I modify these prompts?","acceptedAnswer":{"@type":"Answer","text":"Yes! These templates are starting points. Feel free to modify them to better suit your specific needs and context."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://promptoptimizer.tools"},{"@type":"ListItem","position":2,"name":"Prompt Templates","item":"https://promptoptimizer.tools/prompts"},{"@type":"ListItem","position":3,"name":"Development","item":"https://promptoptimizer.tools/prompts/development"},{"@type":"ListItem","position":4,"name":"Docker & Kubernetes Prompt Templates","item":"https://promptoptimizer.tools/prompts/development/docker-kubernetes"}]}]}</script>
+    
+    <!-- Scripts -->
+    <script type="text/javascript">const Ziggy={"url":"https:\/\/promptoptimizer.tools","port":null,"defaults":{},"routes":{"filament.exports.download":{"uri":"filament\/exports\/{export}\/download","methods":["GET","HEAD"],"parameters":["export"],"bindings":{"export":"id"}},"filament.imports.failed-rows.download":{"uri":"filament\/imports\/{import}\/failed-rows\/download","methods":["GET","HEAD"],"parameters":["import"],"bindings":{"import":"id"}},"filament.admin.auth.login":{"uri":"admin\/login","methods":["GET","HEAD"]},"filament.admin.auth.logout":{"uri":"admin\/logout","methods":["POST"]},"filament.admin.pages.dashboard":{"uri":"admin","methods":["GET","HEAD"]},"filament.admin.pages.system-logs":{"uri":"admin\/system-logs","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.index":{"uri":"admin\/affiliate-programs","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.create":{"uri":"admin\/affiliate-programs\/create","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.edit":{"uri":"admin\/affiliate-programs\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.blog-generation-logs.index":{"uri":"admin\/blog-generation-logs","methods":["GET","HEAD"]},"filament.admin.resources.blog-generation-logs.view":{"uri":"admin\/blog-generation-logs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.blog-topics.index":{"uri":"admin\/blog-topics","methods":["GET","HEAD"]},"filament.admin.resources.blog-topics.create":{"uri":"admin\/blog-topics\/create","methods":["GET","HEAD"]},"filament.admin.resources.blog-topics.edit":{"uri":"admin\/blog-topics\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.failed-jobs.index":{"uri":"admin\/failed-jobs","methods":["GET","HEAD"]},"filament.admin.resources.failed-jobs.view":{"uri":"admin\/failed-jobs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.feedback.index":{"uri":"admin\/feedback","methods":["GET","HEAD"]},"filament.admin.resources.feedback.create":{"uri":"admin\/feedback\/create","methods":["GET","HEAD"]},"filament.admin.resources.feedback.edit":{"uri":"admin\/feedback\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.posts.index":{"uri":"admin\/posts","methods":["GET","HEAD"]},"filament.admin.resources.posts.create":{"uri":"admin\/posts\/create","methods":["GET","HEAD"]},"filament.admin.resources.posts.edit":{"uri":"admin\/posts\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.prompt-optimizations.index":{"uri":"admin\/prompt-optimizations","methods":["GET","HEAD"]},"filament.admin.resources.prompt-optimizations.create":{"uri":"admin\/prompt-optimizations\/create","methods":["GET","HEAD"]},"filament.admin.resources.prompt-optimizations.edit":{"uri":"admin\/prompt-optimizations\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.queued-jobs.index":{"uri":"admin\/queued-jobs","methods":["GET","HEAD"]},"filament.admin.resources.queued-jobs.view":{"uri":"admin\/queued-jobs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.usage-trackings.index":{"uri":"admin\/usage-trackings","methods":["GET","HEAD"]},"filament.admin.resources.usage-trackings.create":{"uri":"admin\/usage-trackings\/create","methods":["GET","HEAD"]},"filament.admin.resources.usage-trackings.edit":{"uri":"admin\/usage-trackings\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.users.index":{"uri":"admin\/users","methods":["GET","HEAD"]},"filament.admin.resources.users.create":{"uri":"admin\/users\/create","methods":["GET","HEAD"]},"filament.admin.resources.users.edit":{"uri":"admin\/users\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"livewire.upload-file":{"uri":"livewire\/upload-file","methods":["POST"]},"livewire.preview-file":{"uri":"livewire\/preview-file\/{filename}","methods":["GET","HEAD"],"parameters":["filename"]},"log-viewer.hosts":{"uri":"admin\/log-viewer\/api\/hosts","methods":["GET","HEAD"]},"log-viewer.folders":{"uri":"admin\/log-viewer\/api\/folders","methods":["GET","HEAD"]},"log-viewer.folders.request-download":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/download\/request","methods":["GET","HEAD"],"parameters":["folderIdentifier"]},"log-viewer.folders.clear-cache":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/clear-cache","methods":["POST"],"parameters":["folderIdentifier"]},"log-viewer.folders.delete":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}","methods":["DELETE"],"parameters":["folderIdentifier"]},"log-viewer.files":{"uri":"admin\/log-viewer\/api\/files","methods":["GET","HEAD"]},"log-viewer.files.request-download":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/download\/request","methods":["GET","HEAD"],"parameters":["fileIdentifier"]},"log-viewer.files.clear-cache":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/clear-cache","methods":["POST"],"parameters":["fileIdentifier"]},"log-viewer.files.delete":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}","methods":["DELETE"],"parameters":["fileIdentifier"]},"log-viewer.files.clear-cache-all":{"uri":"admin\/log-viewer\/api\/clear-cache-all","methods":["POST"]},"log-viewer.files.delete-multiple-files":{"uri":"admin\/log-viewer\/api\/delete-multiple-files","methods":["POST"]},"log-viewer.logs":{"uri":"admin\/log-viewer\/api\/logs","methods":["GET","HEAD"]},"log-viewer.folders.download":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/download","methods":["GET","HEAD"],"parameters":["folderIdentifier"]},"log-viewer.files.download":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/download","methods":["GET","HEAD"],"parameters":["fileIdentifier"]},"log-viewer.index":{"uri":"admin\/log-viewer\/{view?}","methods":["GET","HEAD"],"wheres":{"view":"(.*)"},"parameters":["view"]},"api.optimize-prompt":{"uri":"api\/optimize-prompt","methods":["POST"]},"api.generate-questions":{"uri":"api\/generate-questions","methods":["POST"]},"prompt.usage-stats":{"uri":"api\/usage-stats","methods":["GET","HEAD"]},"api.feedback":{"uri":"api\/feedback","methods":["POST"]},"home":{"uri":"\/","methods":["GET","HEAD"]},"prompt.optimize":{"uri":"optimize","methods":["POST"]},"prompt.questions":{"uri":"questions","methods":["POST"]},"admin.analytics":{"uri":"api\/analytics","methods":["GET","HEAD"]},"examples":{"uri":"examples","methods":["GET","HEAD"]},"guide":{"uri":"guide","methods":["GET","HEAD"]},"history":{"uri":"history","methods":["GET","HEAD"]},"privacy":{"uri":"privacy","methods":["GET","HEAD"]},"terms":{"uri":"terms","methods":["GET","HEAD"]},"about":{"uri":"about","methods":["GET","HEAD"]},"blog.index":{"uri":"blog","methods":["GET","HEAD"]},"blog.preview":{"uri":"blog\/preview\/{token}","methods":["GET","HEAD"],"parameters":["token"]},"blog.show":{"uri":"blog\/{slug}","methods":["GET","HEAD"],"wheres":{"slug":"^(?!images).*$"},"parameters":["slug"]},"prompts.index":{"uri":"prompts","methods":["GET","HEAD"]},"prompts.category":{"uri":"prompts\/{category}","methods":["GET","HEAD"],"parameters":["category"]},"prompts.show":{"uri":"prompts\/{category}\/{template}","methods":["GET","HEAD"],"parameters":["category","template"]},"sitemap":{"uri":"sitemap.xml","methods":["GET","HEAD"]},"storage.local":{"uri":"storage\/{path}","methods":["GET","HEAD"],"wheres":{"path":".*"},"parameters":["path"]},"livewire.update":{"uri":"livewire\/update","methods":["POST"]}}};!function(t,r){"object"==typeof exports&&"undefined"!=typeof module?module.exports=r():"function"==typeof define&&define.amd?define(r):(t||self).route=r()}(this,function(){function t(t,r){for(var n=0;n<r.length;n++){var e=r[n];e.enumerable=e.enumerable||!1,e.configurable=!0,"value"in e&&(e.writable=!0),Object.defineProperty(t,u(e.key),e)}}function r(r,n,e){return n&&t(r.prototype,n),e&&t(r,e),Object.defineProperty(r,"prototype",{writable:!1}),r}function n(){return n=Object.assign?Object.assign.bind():function(t){for(var r=1;r<arguments.length;r++){var n=arguments[r];for(var e in n)({}).hasOwnProperty.call(n,e)&&(t[e]=n[e])}return t},n.apply(null,arguments)}function e(t){return e=Object.setPrototypeOf?Object.getPrototypeOf.bind():function(t){return t.__proto__||Object.getPrototypeOf(t)},e(t)}function o(){try{var t=!Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){}))}catch(t){}return(o=function(){return!!t})()}function i(t,r){return i=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(t,r){return t.__proto__=r,t},i(t,r)}function u(t){var r=function(t){if("object"!=typeof t||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var n=r.call(t,"string");if("object"!=typeof n)return n;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t);return"symbol"==typeof r?r:r+""}function f(t){var r="function"==typeof Map?new Map:void 0;return f=function(t){if(null===t||!function(t){try{return-1!==Function.toString.call(t).indexOf("[native code]")}catch(r){return"function"==typeof t}}(t))return t;if("function"!=typeof t)throw new TypeError("Super expression must either be null or a function");if(void 0!==r){if(r.has(t))return r.get(t);r.set(t,n)}function n(){return function(t,r,n){if(o())return Reflect.construct.apply(null,arguments);var e=[null];e.push.apply(e,r);var u=new(t.bind.apply(t,e));return n&&i(u,n.prototype),u}(t,arguments,e(this).constructor)}return n.prototype=Object.create(t.prototype,{constructor:{value:n,enumerable:!1,writable:!0,configurable:!0}}),i(n,t)},f(t)}var a=String.prototype.replace,c=/%20/g,l="RFC3986",s={default:l,formatters:{RFC1738:function(t){return a.call(t,c,"+")},RFC3986:function(t){return String(t)}},RFC1738:"RFC1738",RFC3986:l},v=Object.prototype.hasOwnProperty,p=Array.isArray,y=function(){for(var t=[],r=0;r<256;++r)t.push("%"+((r<16?"0":"")+r.toString(16)).toUpperCase());return t}(),d=function(t,r){for(var n=r&&r.plainObjects?Object.create(null):{},e=0;e<t.length;++e)void 0!==t[e]&&(n[e]=t[e]);return n},b={arrayToObject:d,assign:function(t,r){return Object.keys(r).reduce(function(t,n){return t[n]=r[n],t},t)},combine:function(t,r){return[].concat(t,r)},compact:function(t){for(var r=[{obj:{o:t},prop:"o"}],n=[],e=0;e<r.length;++e)for(var o=r[e],i=o.obj[o.prop],u=Object.keys(i),f=0;f<u.length;++f){var a=u[f],c=i[a];"object"==typeof c&&null!==c&&-1===n.indexOf(c)&&(r.push({obj:i,prop:a}),n.push(c))}return function(t){for(;t.length>1;){var r=t.pop(),n=r.obj[r.prop];if(p(n)){for(var e=[],o=0;o<n.length;++o)void 0!==n[o]&&e.push(n[o]);r.obj[r.prop]=e}}}(r),t},decode:function(t,r,n){var e=t.replace(/\+/g," ");if("iso-8859-1"===n)return e.replace(/%[0-9a-f]{2}/gi,unescape);try{return decodeURIComponent(e)}catch(t){return e}},encode:function(t,r,n,e,o){if(0===t.length)return t;var i=t;if("symbol"==typeof t?i=Symbol.prototype.toString.call(t):"string"!=typeof t&&(i=String(t)),"iso-8859-1"===n)return escape(i).replace(/%u[0-9a-f]{4}/gi,function(t){return"%26%23"+parseInt(t.slice(2),16)+"%3B"});for(var u="",f=0;f<i.length;++f){var a=i.charCodeAt(f);45===a||46===a||95===a||126===a||a>=48&&a<=57||a>=65&&a<=90||a>=97&&a<=122||o===s.RFC1738&&(40===a||41===a)?u+=i.charAt(f):a<128?u+=y[a]:a<2048?u+=y[192|a>>6]+y[128|63&a]:a<55296||a>=57344?u+=y[224|a>>12]+y[128|a>>6&63]+y[128|63&a]:(a=65536+((1023&a)<<10|1023&i.charCodeAt(f+=1)),u+=y[240|a>>18]+y[128|a>>12&63]+y[128|a>>6&63]+y[128|63&a])}return u},isBuffer:function(t){return!(!t||"object"!=typeof t||!(t.constructor&&t.constructor.isBuffer&&t.constructor.isBuffer(t)))},isRegExp:function(t){return"[object RegExp]"===Object.prototype.toString.call(t)},maybeMap:function(t,r){if(p(t)){for(var n=[],e=0;e<t.length;e+=1)n.push(r(t[e]));return n}return r(t)},merge:function t(r,n,e){if(!n)return r;if("object"!=typeof n){if(p(r))r.push(n);else{if(!r||"object"!=typeof r)return[r,n];(e&&(e.plainObjects||e.allowPrototypes)||!v.call(Object.prototype,n))&&(r[n]=!0)}return r}if(!r||"object"!=typeof r)return[r].concat(n);var o=r;return p(r)&&!p(n)&&(o=d(r,e)),p(r)&&p(n)?(n.forEach(function(n,o){if(v.call(r,o)){var i=r[o];i&&"object"==typeof i&&n&&"object"==typeof n?r[o]=t(i,n,e):r.push(n)}else r[o]=n}),r):Object.keys(n).reduce(function(r,o){var i=n[o];return r[o]=v.call(r,o)?t(r[o],i,e):i,r},o)}},h=Object.prototype.hasOwnProperty,g={brackets:function(t){return t+"[]"},comma:"comma",indices:function(t,r){return t+"["+r+"]"},repeat:function(t){return t}},m=Array.isArray,j=String.prototype.split,w=Array.prototype.push,O=function(t,r){w.apply(t,m(r)?r:[r])},E=Date.prototype.toISOString,R=s.default,S={addQueryPrefix:!1,allowDots:!1,charset:"utf-8",charsetSentinel:!1,delimiter:"&",encode:!0,encoder:b.encode,encodeValuesOnly:!1,format:R,formatter:s.formatters[R],indices:!1,serializeDate:function(t){return E.call(t)},skipNulls:!1,strictNullHandling:!1},k=function t(r,n,e,o,i,u,f,a,c,l,s,v,p,y){var d,h=r;if("function"==typeof f?h=f(n,h):h instanceof Date?h=l(h):"comma"===e&&m(h)&&(h=b.maybeMap(h,function(t){return t instanceof Date?l(t):t})),null===h){if(o)return u&&!p?u(n,S.encoder,y,"key",s):n;h=""}if("string"==typeof(d=h)||"number"==typeof d||"boolean"==typeof d||"symbol"==typeof d||"bigint"==typeof d||b.isBuffer(h)){if(u){var g=p?n:u(n,S.encoder,y,"key",s);if("comma"===e&&p){for(var w=j.call(String(h),","),E="",R=0;R<w.length;++R)E+=(0===R?"":",")+v(u(w[R],S.encoder,y,"value",s));return[v(g)+"="+E]}return[v(g)+"="+v(u(h,S.encoder,y,"value",s))]}return[v(n)+"="+v(String(h))]}var k,T=[];if(void 0===h)return T;if("comma"===e&&m(h))k=[{value:h.length>0?h.join(",")||null:void 0}];else if(m(f))k=f;else{var $=Object.keys(h);k=a?$.sort(a):$}for(var x=0;x<k.length;++x){var N=k[x],C="object"==typeof N&&void 0!==N.value?N.value:h[N];if(!i||null!==C){var A=m(h)?"function"==typeof e?e(n,N):n:n+(c?"."+N:"["+N+"]");O(T,t(C,A,e,o,i,u,f,a,c,l,s,v,p,y))}}return T},T=Object.prototype.hasOwnProperty,$=Array.isArray,x={allowDots:!1,allowPrototypes:!1,arrayLimit:20,charset:"utf-8",charsetSentinel:!1,comma:!1,decoder:b.decode,delimiter:"&",depth:5,ignoreQueryPrefix:!1,interpretNumericEntities:!1,parameterLimit:1e3,parseArrays:!0,plainObjects:!1,strictNullHandling:!1},N=function(t){return t.replace(/&#(\d+);/g,function(t,r){return String.fromCharCode(parseInt(r,10))})},C=function(t,r){return t&&"string"==typeof t&&r.comma&&t.indexOf(",")>-1?t.split(","):t},A=function(t,r,n,e){if(t){var o=n.allowDots?t.replace(/\.([^.[]+)/g,"[$1]"):t,i=/(\[[^[\]]*])/g,u=n.depth>0&&/(\[[^[\]]*])/.exec(o),f=u?o.slice(0,u.index):o,a=[];if(f){if(!n.plainObjects&&T.call(Object.prototype,f)&&!n.allowPrototypes)return;a.push(f)}for(var c=0;n.depth>0&&null!==(u=i.exec(o))&&c<n.depth;){if(c+=1,!n.plainObjects&&T.call(Object.prototype,u[1].slice(1,-1))&&!n.allowPrototypes)return;a.push(u[1])}return u&&a.push("["+o.slice(u.index)+"]"),function(t,r,n,e){for(var o=e?r:C(r,n),i=t.length-1;i>=0;--i){var u,f=t[i];if("[]"===f&&n.parseArrays)u=[].concat(o);else{u=n.plainObjects?Object.create(null):{};var a="["===f.charAt(0)&&"]"===f.charAt(f.length-1)?f.slice(1,-1):f,c=parseInt(a,10);n.parseArrays||""!==a?!isNaN(c)&&f!==a&&String(c)===a&&c>=0&&n.parseArrays&&c<=n.arrayLimit?(u=[])[c]=o:"__proto__"!==a&&(u[a]=o):u={0:o}}o=u}return o}(a,r,n,e)}},D=function(t,r){var n=function(t){if(!t)return x;if(null!=t.decoder&&"function"!=typeof t.decoder)throw new TypeError("Decoder has to be a function.");if(void 0!==t.charset&&"utf-8"!==t.charset&&"iso-8859-1"!==t.charset)throw new TypeError("The charset option must be either utf-8, iso-8859-1, or undefined");return{allowDots:void 0===t.allowDots?x.allowDots:!!t.allowDots,allowPrototypes:"boolean"==typeof t.allowPrototypes?t.allowPrototypes:x.allowPrototypes,arrayLimit:"number"==typeof t.arrayLimit?t.arrayLimit:x.arrayLimit,charset:void 0===t.charset?x.charset:t.charset,charsetSentinel:"boolean"==typeof t.charsetSentinel?t.charsetSentinel:x.charsetSentinel,comma:"boolean"==typeof t.comma?t.comma:x.comma,decoder:"function"==typeof t.decoder?t.decoder:x.decoder,delimiter:"string"==typeof t.delimiter||b.isRegExp(t.delimiter)?t.delimiter:x.delimiter,depth:"number"==typeof t.depth||!1===t.depth?+t.depth:x.depth,ignoreQueryPrefix:!0===t.ignoreQueryPrefix,interpretNumericEntities:"boolean"==typeof t.interpretNumericEntities?t.interpretNumericEntities:x.interpretNumericEntities,parameterLimit:"number"==typeof t.parameterLimit?t.parameterLimit:x.parameterLimit,parseArrays:!1!==t.parseArrays,plainObjects:"boolean"==typeof t.plainObjects?t.plainObjects:x.plainObjects,strictNullHandling:"boolean"==typeof t.strictNullHandling?t.strictNullHandling:x.strictNullHandling}}(r);if(""===t||null==t)return n.plainObjects?Object.create(null):{};for(var e="string"==typeof t?function(t,r){var n,e={},o=(r.ignoreQueryPrefix?t.replace(/^\?/,""):t).split(r.delimiter,Infinity===r.parameterLimit?void 0:r.parameterLimit),i=-1,u=r.charset;if(r.charsetSentinel)for(n=0;n<o.length;++n)0===o[n].indexOf("utf8=")&&("utf8=%E2%9C%93"===o[n]?u="utf-8":"utf8=%26%2310003%3B"===o[n]&&(u="iso-8859-1"),i=n,n=o.length);for(n=0;n<o.length;++n)if(n!==i){var f,a,c=o[n],l=c.indexOf("]="),s=-1===l?c.indexOf("="):l+1;-1===s?(f=r.decoder(c,x.decoder,u,"key"),a=r.strictNullHandling?null:""):(f=r.decoder(c.slice(0,s),x.decoder,u,"key"),a=b.maybeMap(C(c.slice(s+1),r),function(t){return r.decoder(t,x.decoder,u,"value")})),a&&r.interpretNumericEntities&&"iso-8859-1"===u&&(a=N(a)),c.indexOf("[]=")>-1&&(a=$(a)?[a]:a),e[f]=T.call(e,f)?b.combine(e[f],a):a}return e}(t,n):t,o=n.plainObjects?Object.create(null):{},i=Object.keys(e),u=0;u<i.length;++u){var f=i[u],a=A(f,e[f],n,"string"==typeof t);o=b.merge(o,a,n)}return b.compact(o)},P=/*#__PURE__*/function(){function t(t,r,n){var e,o;this.name=t,this.definition=r,this.bindings=null!=(e=r.bindings)?e:{},this.wheres=null!=(o=r.wheres)?o:{},this.config=n}var n=t.prototype;return n.matchesUrl=function(t){var r,n=this;if(!this.definition.methods.includes("GET"))return!1;var e=this.template.replace(/[.*+$()[\]]/g,"\\$&").replace(/(\/?){([^}?]*)(\??)}/g,function(t,r,e,o){var i,u="(?<"+e+">"+((null==(i=n.wheres[e])?void 0:i.replace(/(^\^)|(\$$)/g,""))||"[^/?]+")+")";return o?"("+r+u+")?":""+r+u}).replace(/^\w+:\/\//,""),o=t.replace(/^\w+:\/\//,"").split("?"),i=o[0],u=o[1],f=null!=(r=new RegExp("^"+e+"/?$").exec(i))?r:new RegExp("^"+e+"/?$").exec(decodeURI(i));if(f){for(var a in f.groups)f.groups[a]="string"==typeof f.groups[a]?decodeURIComponent(f.groups[a]):f.groups[a];return{params:f.groups,query:D(u)}}return!1},n.compile=function(t){var r=this;return this.parameterSegments.length?this.template.replace(/{([^}?]+)(\??)}/g,function(n,e,o){var i,u;if(!o&&[null,void 0].includes(t[e]))throw new Error("Ziggy error: '"+e+"' parameter is required for route '"+r.name+"'.");if(r.wheres[e]&&!new RegExp("^"+(o?"("+r.wheres[e]+")?":r.wheres[e])+"$").test(null!=(u=t[e])?u:""))throw new Error("Ziggy error: '"+e+"' parameter '"+t[e]+"' does not match required format '"+r.wheres[e]+"' for route '"+r.name+"'.");return encodeURI(null!=(i=t[e])?i:"").replace(/%7C/g,"|").replace(/%25/g,"%").replace(/\$/g,"%24")}).replace(this.config.absolute?/(\.[^/]+?)(\/\/)/:/(^)(\/\/)/,"$1/").replace(/\/+$/,""):this.template},r(t,[{key:"template",get:function(){var t=(this.origin+"/"+this.definition.uri).replace(/\/+$/,"");return""===t?"/":t}},{key:"origin",get:function(){return this.config.absolute?this.definition.domain?""+this.config.url.match(/^\w+:\/\//)[0]+this.definition.domain+(this.config.port?":"+this.config.port:""):this.config.url:""}},{key:"parameterSegments",get:function(){var t,r;return null!=(t=null==(r=this.template.match(/{[^}?]+\??}/g))?void 0:r.map(function(t){return{name:t.replace(/{|\??}/g,""),required:!/\?}$/.test(t)}}))?t:[]}}])}(),F=/*#__PURE__*/function(t){function e(r,e,o,i){var u;if(void 0===o&&(o=!0),(u=t.call(this)||this).t=null!=i?i:"undefined"!=typeof Ziggy?Ziggy:null==globalThis?void 0:globalThis.Ziggy,u.t=n({},u.t,{absolute:o}),r){if(!u.t.routes[r])throw new Error("Ziggy error: route '"+r+"' is not in the route list.");u.i=new P(r,u.t.routes[r],u.t),u.u=u.l(e)}return u}var o,u;u=t,(o=e).prototype=Object.create(u.prototype),o.prototype.constructor=o,i(o,u);var f=e.prototype;return f.toString=function(){var t=this,r=Object.keys(this.u).filter(function(r){return!t.i.parameterSegments.some(function(t){return t.name===r})}).filter(function(t){return"_query"!==t}).reduce(function(r,e){var o;return n({},r,((o={})[e]=t.u[e],o))},{});return this.i.compile(this.u)+function(t,r){var n,e=t,o=function(t){if(!t)return S;if(null!=t.encoder&&"function"!=typeof t.encoder)throw new TypeError("Encoder has to be a function.");var r=t.charset||S.charset;if(void 0!==t.charset&&"utf-8"!==t.charset&&"iso-8859-1"!==t.charset)throw new TypeError("The charset option must be either utf-8, iso-8859-1, or undefined");var n=s.default;if(void 0!==t.format){if(!h.call(s.formatters,t.format))throw new TypeError("Unknown format option provided.");n=t.format}var e=s.formatters[n],o=S.filter;return("function"==typeof t.filter||m(t.filter))&&(o=t.filter),{addQueryPrefix:"boolean"==typeof t.addQueryPrefix?t.addQueryPrefix:S.addQueryPrefix,allowDots:void 0===t.allowDots?S.allowDots:!!t.allowDots,charset:r,charsetSentinel:"boolean"==typeof t.charsetSentinel?t.charsetSentinel:S.charsetSentinel,delimiter:void 0===t.delimiter?S.delimiter:t.delimiter,encode:"boolean"==typeof t.encode?t.encode:S.encode,encoder:"function"==typeof t.encoder?t.encoder:S.encoder,encodeValuesOnly:"boolean"==typeof t.encodeValuesOnly?t.encodeValuesOnly:S.encodeValuesOnly,filter:o,format:n,formatter:e,serializeDate:"function"==typeof t.serializeDate?t.serializeDate:S.serializeDate,skipNulls:"boolean"==typeof t.skipNulls?t.skipNulls:S.skipNulls,sort:"function"==typeof t.sort?t.sort:null,strictNullHandling:"boolean"==typeof t.strictNullHandling?t.strictNullHandling:S.strictNullHandling}}(r);"function"==typeof o.filter?e=(0,o.filter)("",e):m(o.filter)&&(n=o.filter);var i=[];if("object"!=typeof e||null===e)return"";var u=g[r&&r.arrayFormat in g?r.arrayFormat:r&&"indices"in r?r.indices?"indices":"repeat":"indices"];n||(n=Object.keys(e)),o.sort&&n.sort(o.sort);for(var f=0;f<n.length;++f){var a=n[f];o.skipNulls&&null===e[a]||O(i,k(e[a],a,u,o.strictNullHandling,o.skipNulls,o.encode?o.encoder:null,o.filter,o.sort,o.allowDots,o.serializeDate,o.format,o.formatter,o.encodeValuesOnly,o.charset))}var c=i.join(o.delimiter),l=!0===o.addQueryPrefix?"?":"";return o.charsetSentinel&&(l+="iso-8859-1"===o.charset?"utf8=%26%2310003%3B&":"utf8=%E2%9C%93&"),c.length>0?l+c:""}(n({},r,this.u._query),{addQueryPrefix:!0,arrayFormat:"indices",encodeValuesOnly:!0,skipNulls:!0,encoder:function(t,r){return"boolean"==typeof t?Number(t):r(t)}})},f.v=function(t){var r=this;t?this.t.absolute&&t.startsWith("../../index.html")&&(t=this.p().host+t):t=this.h();var e={},o=Object.entries(this.t.routes).find(function(n){return e=new P(n[0],n[1],r.t).matchesUrl(t)})||[void 0,void 0];return n({name:o[0]},e,{route:o[1]})},f.h=function(){var t=this.p(),r=t.pathname,n=t.search;return(this.t.absolute?t.host+r:r.replace(this.t.url.replace(/^\w*:\/\/[^/]+/,""),"").replace(/^\/+/,"/"))+n},f.current=function(t,r){var e=this.v(),o=e.name,i=e.params,u=e.query,f=e.route;if(!t)return o;var a=new RegExp("^"+t.replace(/\./g,"\\.").replace(/\*/g,".*")+"$").test(o);if([null,void 0].includes(r)||!a)return a;var c=new P(o,f,this.t);r=this.l(r,c);var l=n({},i,u);if(Object.values(r).every(function(t){return!t})&&!Object.values(l).some(function(t){return void 0!==t}))return!0;var s=function(t,r){return Object.entries(t).every(function(t){var n=t[0],e=t[1];return Array.isArray(e)&&Array.isArray(r[n])?e.every(function(t){return r[n].includes(t)}):"object"==typeof e&&"object"==typeof r[n]&&null!==e&&null!==r[n]?s(e,r[n]):r[n]==e})};return s(r,l)},f.p=function(){var t,r,n,e,o,i,u="undefined"!=typeof window?window.location:{},f=u.host,a=u.pathname,c=u.search;return{host:null!=(t=null==(r=this.t.location)?void 0:r.host)?t:void 0===f?"":f,pathname:null!=(n=null==(e=this.t.location)?void 0:e.pathname)?n:void 0===a?"":a,search:null!=(o=null==(i=this.t.location)?void 0:i.search)?o:void 0===c?"":c}},f.has=function(t){return this.t.routes.hasOwnProperty(t)},f.l=function(t,r){var e=this;void 0===t&&(t={}),void 0===r&&(r=this.i),null!=t||(t={}),t=["string","number"].includes(typeof t)?[t]:t;var o=r.parameterSegments.filter(function(t){return!e.t.defaults[t.name]});if(Array.isArray(t))t=t.reduce(function(t,r,e){var i,u;return n({},t,o[e]?((i={})[o[e].name]=r,i):"object"==typeof r?r:((u={})[r]="",u))},{});else if(1===o.length&&!t[o[0].name]&&(t.hasOwnProperty(Object.values(r.bindings)[0])||t.hasOwnProperty("id"))){var i;(i={})[o[0].name]=t,t=i}return n({},this.m(r),this.j(t,r))},f.m=function(t){var r=this;return t.parameterSegments.filter(function(t){return r.t.defaults[t.name]}).reduce(function(t,e,o){var i,u=e.name;return n({},t,((i={})[u]=r.t.defaults[u],i))},{})},f.j=function(t,r){var e=r.bindings,o=r.parameterSegments;return Object.entries(t).reduce(function(t,r){var i,u,f=r[0],a=r[1];if(!a||"object"!=typeof a||Array.isArray(a)||!o.some(function(t){return t.name===f}))return n({},t,((u={})[f]=a,u));if(!a.hasOwnProperty(e[f])){if(!a.hasOwnProperty("id"))throw new Error("Ziggy error: object passed as '"+f+"' parameter is missing route model binding key '"+e[f]+"'.");e[f]="id"}return n({},t,((i={})[f]=a[e[f]],i))},{})},f.valueOf=function(){return this.toString()},r(e,[{key:"params",get:function(){var t=this.v();return n({},t.params,t.query)}},{key:"routeParams",get:function(){return this.v().params}},{key:"queryParams",get:function(){return this.v().query}}])}(/*#__PURE__*/f(String));return function(t,r,n,e){var o=new F(t,r,n,e);return t?o.toString():o}});
+</script>    <link rel="preload" as="style" href="../../build/assets/app-Cq7E6EG6.css" /><link rel="modulepreload" href="../../build/assets/app-XqlMA_nN.js" /><link rel="stylesheet" href="../../build/assets/app-Cq7E6EG6.css" data-navigate-track="reload" /><script type="module" src="../../build/assets/app-XqlMA_nN.js" data-navigate-track="reload"></script>    <meta name="description" content="AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration." inertia>
+<meta name="keywords" content="Docker prompts, Kubernetes templates, containerization prompts" inertia>
+<link rel="canonical" href="docker-kubernetes.html" inertia>
+<meta property="og:title" content="Docker & Kubernetes Prompts | AI Templates for Containerization" inertia>
+<meta property="og:description" content="AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration." inertia>
+<meta property="og:type" content="article" inertia>
+<meta property="og:url" content="https://promptoptimizer.tools/prompts/development/docker-kubernetes" inertia>
+<meta property="og:site_name" content="Prompt Optimizer" inertia>
+<meta name="twitter:card" content="summary_large_image" inertia>
+<meta name="twitter:title" content="Docker & Kubernetes Prompts | AI Templates for Containerization" inertia>
+<meta name="twitter:description" content="AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration." inertia>
+<meta name="twitter:site" content="@promptoptimizer" inertia>
+<title inertia>Docker & Kubernetes Prompts | AI Templates for Containerization - Prompt Optimizer</title>
+    <!-- Google Analytics (Production Only) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-G3R7DSECZG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-G3R7DSECZG');
+    </script>
+    
+    <!-- Google AdSense (Production Only) -->
+        <script async src="../../../pagead2.googlesyndication.com/pagead/js/fa81d.txt?client=ca-pub-7318220345640187"
+        crossorigin="anonymous"></script>
+    </head>
+
+<body class="font-sans antialiased">
+    <div id="app" data-page="{&quot;component&quot;:&quot;Prompts/Show&quot;,&quot;props&quot;:{&quot;errors&quot;:{},&quot;hasBlogPosts&quot;:true,&quot;ziggy&quot;:{&quot;url&quot;:&quot;https://promptoptimizer.tools&quot;,&quot;port&quot;:null,&quot;defaults&quot;:[],&quot;routes&quot;:{&quot;filament.exports.download&quot;:{&quot;uri&quot;:&quot;filament/exports/{export}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;export&quot;],&quot;bindings&quot;:{&quot;export&quot;:&quot;id&quot;}},&quot;filament.imports.failed-rows.download&quot;:{&quot;uri&quot;:&quot;filament/imports/{import}/failed-rows/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;import&quot;],&quot;bindings&quot;:{&quot;import&quot;:&quot;id&quot;}},&quot;filament.admin.auth.login&quot;:{&quot;uri&quot;:&quot;admin/login&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.auth.logout&quot;:{&quot;uri&quot;:&quot;admin/logout&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;filament.admin.pages.dashboard&quot;:{&quot;uri&quot;:&quot;admin&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.pages.system-logs&quot;:{&quot;uri&quot;:&quot;admin/system-logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.index&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.create&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.edit&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.blog-generation-logs.index&quot;:{&quot;uri&quot;:&quot;admin/blog-generation-logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-generation-logs.view&quot;:{&quot;uri&quot;:&quot;admin/blog-generation-logs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.blog-topics.index&quot;:{&quot;uri&quot;:&quot;admin/blog-topics&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-topics.create&quot;:{&quot;uri&quot;:&quot;admin/blog-topics/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-topics.edit&quot;:{&quot;uri&quot;:&quot;admin/blog-topics/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.failed-jobs.index&quot;:{&quot;uri&quot;:&quot;admin/failed-jobs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.failed-jobs.view&quot;:{&quot;uri&quot;:&quot;admin/failed-jobs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.feedback.index&quot;:{&quot;uri&quot;:&quot;admin/feedback&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.feedback.create&quot;:{&quot;uri&quot;:&quot;admin/feedback/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.feedback.edit&quot;:{&quot;uri&quot;:&quot;admin/feedback/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.posts.index&quot;:{&quot;uri&quot;:&quot;admin/posts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.posts.create&quot;:{&quot;uri&quot;:&quot;admin/posts/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.posts.edit&quot;:{&quot;uri&quot;:&quot;admin/posts/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.prompt-optimizations.index&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.prompt-optimizations.create&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.prompt-optimizations.edit&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.queued-jobs.index&quot;:{&quot;uri&quot;:&quot;admin/queued-jobs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.queued-jobs.view&quot;:{&quot;uri&quot;:&quot;admin/queued-jobs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.usage-trackings.index&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.usage-trackings.create&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.usage-trackings.edit&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.users.index&quot;:{&quot;uri&quot;:&quot;admin/users&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.users.create&quot;:{&quot;uri&quot;:&quot;admin/users/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.users.edit&quot;:{&quot;uri&quot;:&quot;admin/users/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;livewire.upload-file&quot;:{&quot;uri&quot;:&quot;livewire/upload-file&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;livewire.preview-file&quot;:{&quot;uri&quot;:&quot;livewire/preview-file/{filename}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;filename&quot;]},&quot;log-viewer.hosts&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/hosts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders.request-download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/download/request&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.folders.clear-cache&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/clear-cache&quot;,&quot;methods&quot;:[&quot;POST&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.folders.delete&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}&quot;,&quot;methods&quot;:[&quot;DELETE&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.files&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.files.request-download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/download/request&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.clear-cache&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/clear-cache&quot;,&quot;methods&quot;:[&quot;POST&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.delete&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}&quot;,&quot;methods&quot;:[&quot;DELETE&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.clear-cache-all&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/clear-cache-all&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;log-viewer.files.delete-multiple-files&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/delete-multiple-files&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;log-viewer.logs&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders.download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.files.download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.index&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/{view?}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;view&quot;:&quot;(.*)&quot;},&quot;parameters&quot;:[&quot;view&quot;]},&quot;api.optimize-prompt&quot;:{&quot;uri&quot;:&quot;api/optimize-prompt&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;api.generate-questions&quot;:{&quot;uri&quot;:&quot;api/generate-questions&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;prompt.usage-stats&quot;:{&quot;uri&quot;:&quot;api/usage-stats&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;api.feedback&quot;:{&quot;uri&quot;:&quot;api/feedback&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;home&quot;:{&quot;uri&quot;:&quot;/&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;prompt.optimize&quot;:{&quot;uri&quot;:&quot;optimize&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;prompt.questions&quot;:{&quot;uri&quot;:&quot;questions&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;admin.analytics&quot;:{&quot;uri&quot;:&quot;api/analytics&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;examples&quot;:{&quot;uri&quot;:&quot;examples&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;guide&quot;:{&quot;uri&quot;:&quot;guide&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;history&quot;:{&quot;uri&quot;:&quot;history&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;privacy&quot;:{&quot;uri&quot;:&quot;privacy&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;terms&quot;:{&quot;uri&quot;:&quot;terms&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;about&quot;:{&quot;uri&quot;:&quot;about&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;blog.index&quot;:{&quot;uri&quot;:&quot;blog&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;blog.preview&quot;:{&quot;uri&quot;:&quot;blog/preview/{token}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;token&quot;]},&quot;blog.show&quot;:{&quot;uri&quot;:&quot;blog/{slug}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;slug&quot;:&quot;^(?!images).*$&quot;},&quot;parameters&quot;:[&quot;slug&quot;]},&quot;prompts.index&quot;:{&quot;uri&quot;:&quot;prompts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;prompts.category&quot;:{&quot;uri&quot;:&quot;prompts/{category}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;category&quot;]},&quot;prompts.show&quot;:{&quot;uri&quot;:&quot;prompts/{category}/{template}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;category&quot;,&quot;template&quot;]},&quot;sitemap&quot;:{&quot;uri&quot;:&quot;sitemap.xml&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;storage.local&quot;:{&quot;uri&quot;:&quot;storage/{path}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;path&quot;:&quot;.*&quot;},&quot;parameters&quot;:[&quot;path&quot;]},&quot;livewire.update&quot;:{&quot;uri&quot;:&quot;livewire/update&quot;,&quot;methods&quot;:[&quot;POST&quot;]}},&quot;location&quot;:&quot;https://promptoptimizer.tools/prompts/development/docker-kubernetes&quot;},&quot;category&quot;:{&quot;slug&quot;:&quot;development&quot;,&quot;name&quot;:&quot;Development&quot;},&quot;template&quot;:{&quot;slug&quot;:&quot;docker-kubernetes&quot;,&quot;title&quot;:&quot;Docker &amp; Kubernetes Prompt Templates&quot;,&quot;meta_title&quot;:&quot;Docker &amp; Kubernetes Prompts | AI Templates for Containerization&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration.&quot;,&quot;keywords&quot;:[&quot;Docker prompts&quot;,&quot;Kubernetes templates&quot;,&quot;containerization prompts&quot;],&quot;overview&quot;:&quot;Containers package applications with their dependencies for consistent deployment anywhere. These prompts help you create efficient Docker images, configure Kubernetes deployments, and troubleshoot container issues. The goal is containers that are secure, efficient, and production-ready.&quot;,&quot;best_practices&quot;:[&quot;Specify your application&#39;s runtime requirements (language, dependencies, ports) for accurate Dockerfiles&quot;,&quot;Mention your deployment environment (local, cloud, Kubernetes) for appropriate configurations&quot;,&quot;Include security requirements, containers need to be hardened for production&quot;,&quot;Describe your scaling needs so resource configurations are appropriate&quot;,&quot;Share existing configurations when troubleshooting for accurate diagnosis&quot;],&quot;prompts&quot;:[{&quot;name&quot;:&quot;Dockerfile Generator&quot;,&quot;template&quot;:&quot;Create an improved Dockerfile for this application:\n\n**Application:**\n- Language/Runtime: [LANGUAGE AND VERSION]\n- Framework: [FRAMEWORK IF ANY]\n- Build command: [HOW TO BUILD]\n- Start command: [HOW TO RUN]\n\n**Dependencies:**\n- [BUILD-TIME DEPENDENCIES]\n- [RUNTIME DEPENDENCIES]\n\n**Requirements:**\n- Base image preference: [ALPINE / DEBIAN / DISTROLESS / etc.]\n- Multi-stage build: [YES / NO]\n- Final image size target: [IF ANY]\n- Security: [ROOT / NON-ROOT USER]\n\n**Files to include:**\n- [SOURCE CODE PATHS]\n- [CONFIG FILES]\n\n**Provide:**\n1. Improved Dockerfile with comments\n2..dockerignore file\n3. Build and run commands\n4. Image size estimate&quot;,&quot;example_input&quot;:&quot;Application: Node.js/TypeScript API\nRuntime: Node.js 20\nFramework: Express\nBuild: npm run build (compiles TypeScript)\nStart: node dist/index.js\nDependencies: npm packages (some have native modules)\nRequirements: Alpine base, multi-stage, non-root user, &lt;200MB final image&quot;,&quot;example_output&quot;:&quot;## Improved Dockerfile\n\n```dockerfile\n# ==================== BUILD STAGE ====================\nFROM node:20-alpine AS builder\n\n# Install build dependencies for native modules\nRUN apk add --no-cache python3 make g++\n\nWORKDIR /app\n\n# Copy package files first (better layer caching)\nCOPY package*.json./\n\n# Install ALL dependencies (including devDependencies for build)\nRUN npm ci\n\n# Copy source code\nCOPY tsconfig.json./\nCOPY src./src\n\n# Build TypeScript\nRUN npm run build\n\n# Prune devDependencies\nRUN npm prune --production\n\n# ==================== PRODUCTION STAGE ====================\nFROM node:20-alpine AS production\n\n# Security: Run as non-root user\nRUN addgroup -g 1001 -S nodejs &amp;&amp; \\\n adduser -S nodejs -u 1001 -G nodejs\n\nWORKDIR /app\n\n# Copy only production artifacts\nCOPY --from=builder --chown=nodejs:nodejs /app/node_modules./node_modules\nCOPY --from=builder --chown=nodejs:nodejs /app/dist./dist\nCOPY --from=builder --chown=nodejs:nodejs /app/package.json./\n\n# Security: Remove unnecessary files\nRUN rm -rf /app/node_modules/*/.git \\\n &amp;&amp; rm -rf /app/node_modules/*/test \\\n &amp;&amp; rm -rf /app/node_modules/*/docs\n\n# Switch to non-root user\nUSER nodejs\n\n# Expose port (documentation)\nEXPOSE 3000\n\n# Health check\nHEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \\\n CMD node -e \&quot;require(&#39;http&#39;).get(&#39;http://localhost:3000/health&#39;, (r) =&gt; process.exit(r.statusCode === 200 ? 0 : 1))\&quot;\n\n# Start application\nCMD [\&quot;node\&quot;, \&quot;dist/index.js\&quot;]\n```\n\n##.dockerignore\n\n```\n# Dependencies\nnode_modules\n\n# Build outputs\ndist\ncoverage\n\n# Development files\n.git\n.gitignore\n.env*\n!.env.example\n*.md\nDockerfile*\ndocker-compose*\n.dockerignore\n\n# IDE\n.vscode\n.idea\n*.swp\n\n# Tests\n__tests__\n*.test.ts\n*.spec.ts\njest.config.*\n\n# Logs\n*.log\nlogs\n```\n\n## Build &amp; Run Commands\n\n```bash\n# Build image\ndocker build -t my-api:latest.\n\n# Build with specific tag\ndocker build -t my-api:v1.2.3.\n\n# Run container\ndocker run -d \\\n --name my-api \\\n -p 3000:3000 \\\n -e NODE_ENV=production \\\n -e DATABASE_URL=postgres://... \\\n my-api:latest\n\n# Run with resource limits (production)\ndocker run -d \\\n --name my-api \\\n -p 3000:3000 \\\n --memory=512m \\\n --cpus=0.5 \\\n my-api:latest\n```\n\n## Image Size Breakdown\n\n| Stage | Size | Contents |\n|-------|------|----------|\n| Builder | ~400MB | Full node_modules, TypeScript, build tools |\n| Production | ~150MB | Alpine + Node + production deps + dist |\n\n**Final image: ~150MB** (meets &lt;200MB target)&quot;,&quot;when_to_use&quot;:&quot;When containerizing applications, improving existing Dockerfiles, or setting up new projects for container deployment&quot;,&quot;pro_tips&quot;:[&quot;Multi-stage builds can reduce image size by 70%+ by excluding build tools from final image&quot;,&quot;Copy package.json before source code, changes to code won&#39;t invalidate npm install cache&quot;]},{&quot;name&quot;:&quot;Kubernetes Deployment&quot;,&quot;template&quot;:&quot;Create Kubernetes manifests for this application:\n\n**Application:**\n- Name: [APP NAME]\n- Image: [DOCKER IMAGE]\n- Port: [CONTAINER PORT]\n\n**Requirements:**\n- Replicas: [NUMBER]\n- Resources: [CPU/MEMORY REQUESTS AND LIMITS]\n- Environment: [ENV VARS OR CONFIG MAPS]\n- Secrets: [WHAT SECRETS ARE NEEDED]\n\n**Exposure:**\n- Internal only: [YES / NO]\n- External access: [INGRESS / LOAD BALANCER / NODE PORT]\n- Domain: [IF EXTERNAL]\n\n**Health checks:**\n- Readiness: [ENDPOINT / PORT]\n- Liveness: [ENDPOINT / PORT]\n\n**Additional:**\n- [PERSISTENT STORAGE NEEDS]\n- [AUTOSCALING REQUIREMENTS]\n- [ANY OTHER REQUIREMENTS]&quot;,&quot;example_input&quot;:&quot;Application: Web API\nImage: myregistry/api:v1.0.0\nPort: 3000\nReplicas: 3 (autoscale 3-10)\nResources: 256Mi memory, 200m CPU\nEnv: NODE_ENV=production, LOG_LEVEL=info\nSecrets: DATABASE_URL, API_KEY\nExposure: External via Ingress, api.example.com\nHealth: /health for both\nAdditional: HPA based on CPU&quot;,&quot;example_output&quot;:&quot;## Kubernetes Manifests\n\n### Namespace\n\n```yaml\n# namespace.yaml\napiVersion: v1\nkind: Namespace\nmetadata:\n name: api\n labels:\n app.kubernetes.io/name: api\n```\n\n### Secret\n\n```yaml\n# secret.yaml\napiVersion: v1\nkind: Secret\nmetadata:\n name: api-secrets\n namespace: api\ntype: Opaque\nstringData:\n DATABASE_URL: \&quot;postgresql://user:pass@host:5432/db\&quot; # Replace or use sealed-secrets\n API_KEY: \&quot;your-api-key\&quot; # Replace or use external secrets\n```\n\n### ConfigMap\n\n```yaml\n# configmap.yaml\napiVersion: v1\nkind: ConfigMap\nmetadata:\n name: api-config\n namespace: api\ndata:\n NODE_ENV: \&quot;production\&quot;\n LOG_LEVEL: \&quot;info\&quot;\n```\n\n### Deployment\n\n```yaml\n# deployment.yaml\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n name: api\n namespace: api\n labels:\n app.kubernetes.io/name: api\n app.kubernetes.io/version: \&quot;1.0.0\&quot;\nspec:\n replicas: 3\n selector:\n matchLabels:\n app.kubernetes.io/name: api\n template:\n metadata:\n labels:\n app.kubernetes.io/name: api\n annotations:\n prometheus.io/scrape: \&quot;true\&quot;\n prometheus.io/port: \&quot;3000\&quot;\n spec:\n # Security context\n securityContext:\n runAsNonRoot: true\n runAsUser: 1001\n fsGroup: 1001\n \n containers:\n - name: api\n image: myregistry/api:v1.0.0\n imagePullPolicy: IfNotPresent\n \n ports:\n - name: http\n containerPort: 3000\n protocol: TCP\n \n # Environment from ConfigMap and Secret\n envFrom:\n - configMapRef:\n name: api-config\n - secretRef:\n name: api-secrets\n \n # Resource limits\n resources:\n requests:\n memory: \&quot;256Mi\&quot;\n cpu: \&quot;200m\&quot;\n limits:\n memory: \&quot;512Mi\&quot;\n cpu: \&quot;500m\&quot;\n \n # Probes\n readinessProbe:\n httpGet:\n path: /health\n port: http\n initialDelaySeconds: 5\n periodSeconds: 10\n timeoutSeconds: 3\n failureThreshold: 3\n \n livenessProbe:\n httpGet:\n path: /health\n port: http\n initialDelaySeconds: 15\n periodSeconds: 20\n timeoutSeconds: 3\n failureThreshold: 3\n \n # Security context for container\n securityContext:\n allowPrivilegeEscalation: false\n readOnlyRootFilesystem: true\n capabilities:\n drop:\n - ALL\n \n # Graceful shutdown\n terminationGracePeriodSeconds: 30\n```\n\n### Service\n\n```yaml\n# service.yaml\napiVersion: v1\nkind: Service\nmetadata:\n name: api\n namespace: api\n labels:\n app.kubernetes.io/name: api\nspec:\n type: ClusterIP\n ports:\n - port: 80\n targetPort: http\n protocol: TCP\n name: http\n selector:\n app.kubernetes.io/name: api\n```\n\n### Ingress\n\n```yaml\n# ingress.yaml\napiVersion: networking.k8s.io/v1\nkind: Ingress\nmetadata:\n name: api\n namespace: api\n annotations:\n kubernetes.io/ingress.class: nginx\n cert-manager.io/cluster-issuer: letsencrypt-prod\n nginx.ingress.kubernetes.io/ssl-redirect: \&quot;true\&quot;\nspec:\n tls:\n - hosts:\n - api.example.com\n secretName: api-tls\n rules:\n - host: api.example.com\n http:\n paths:\n - path: /\n pathType: Prefix\n backend:\n service:\n name: api\n port:\n number: 80\n```\n\n### HorizontalPodAutoscaler\n\n```yaml\n# hpa.yaml\napiVersion: autoscaling/v2\nkind: HorizontalPodAutoscaler\nmetadata:\n name: api\n namespace: api\nspec:\n scaleTargetRef:\n apiVersion: apps/v1\n kind: Deployment\n name: api\n minReplicas: 3\n maxReplicas: 10\n metrics:\n - type: Resource\n resource:\n name: cpu\n target:\n type: Use\n averageUtilization: 70\n behavior:\n scaleDown:\n stabilizationWindowSeconds: 300 # Wait 5 min before scaling down\n policies:\n - type: Percent\n value: 50\n periodSeconds: 60\n scaleUp:\n stabilizationWindowSeconds: 0 # Scale up immediately\n policies:\n - type: Percent\n value: 100\n periodSeconds: 15\n```\n\n### Apply Order\n\n```bash\nkubectl apply -f namespace.yaml\nkubectl apply -f secret.yaml\nkubectl apply -f configmap.yaml\nkubectl apply -f deployment.yaml\nkubectl apply -f service.yaml\nkubectl apply -f ingress.yaml\nkubectl apply -f hpa.yaml\n```&quot;,&quot;when_to_use&quot;:&quot;When deploying applications to Kubernetes, setting up new services, or creating deployment templates&quot;,&quot;pro_tips&quot;:[&quot;Always set resource requests AND limits, without them, a pod can consume all node resources&quot;,&quot;HPA stabilizationWindowSeconds prevents thrashing during traffic spikes&quot;]},{&quot;name&quot;:&quot;Docker Compose Setup&quot;,&quot;template&quot;:&quot;Create a docker-compose configuration for local development:\n\n**Services needed:**\n- [SERVICE 1 - e.g. API application]\n- [SERVICE 2 - e.g. PostgreSQL database]\n- [SERVICE 3 - e.g. Redis cache]\n\n**Requirements:**\n- [HOT RELOAD FOR DEVELOPMENT]\n- [PERSISTENT DATA]\n- [NETWORK BETWEEN SERVICES]\n\n**Environment:**\n- [ENVIRONMENT VARIABLES NEEDED]\n\n**Provide:**\n1. docker-compose.yml\n2. Service-specific Dockerfiles if needed\n3..env.example file\n4. Usage instructions&quot;,&quot;example_input&quot;:&quot;Services: Node.js API, PostgreSQL, Redis, MinIO (S3-compatible storage)\nRequirements: Hot reload for API, persistent DB data, all services on same network\nEnvironment: Database credentials, Redis URL, S3 credentials&quot;,&quot;example_output&quot;:&quot;## Docker Compose Development Setup\n\n### docker-compose.yml\n\n```yaml\nversion: &#39;3.8&#39;\n\nservices:\n # ==================== API ====================\n api:\n build:\n context:.\n dockerfile: Dockerfile.dev\n ports:\n - \&quot;3000:3000\&quot;\n - \&quot;9229:9229\&quot; # Node.js debugger\n volumes:\n -.:/app\n - /app/node_modules # Prevent overwriting node_modules\n environment:\n - NODE_ENV=development\n - DATABASE_URL=postgresql://postgres:postgres@db:5432/myapp\n - REDIS_URL=redis://redis:6379\n - S3_ENDPOINT=http://minio:9000\n - S3_ACCESS_KEY=minioadmin\n - S3_SECRET_KEY=minioadmin\n - S3_BUCKET=uploads\n depends_on:\n db:\n condition: service_healthy\n redis:\n condition: service_started\n minio:\n condition: service_started\n command: npm run dev\n networks:\n - app-network\n\n # ==================== DATABASE ====================\n db:\n image: postgres:15-alpine\n ports:\n - \&quot;5432:5432\&quot;\n environment:\n - POSTGRES_USER=postgres\n - POSTGRES_PASSWORD=postgres\n - POSTGRES_DB=myapp\n volumes:\n - postgres_data:/var/lib/postgresql/data\n -./scripts/init-db.sql:/docker-entrypoint-initdb.d/init.sql:ro\n healthcheck:\n test: [\&quot;CMD-SHELL\&quot;, \&quot;pg_isready -U postgres\&quot;]\n interval: 5s\n timeout: 5s\n retries: 5\n networks:\n - app-network\n\n # ==================== REDIS ====================\n redis:\n image: redis:7-alpine\n ports:\n - \&quot;6379:6379\&quot;\n volumes:\n - redis_data:/data\n command: redis-server --appendonly yes\n networks:\n - app-network\n\n # ==================== MINIO (S3) ====================\n minio:\n image: minio/minio:latest\n ports:\n - \&quot;9000:9000\&quot; # API\n - \&quot;9001:9001\&quot; # Console\n environment:\n - MINIO_ROOT_USER=minioadmin\n - MINIO_ROOT_PASSWORD=minioadmin\n volumes:\n - minio_data:/data\n command: server /data --console-address \&quot;:9001\&quot;\n networks:\n - app-network\n\n # ==================== MINIO SETUP ====================\n minio-setup:\n image: minio/mc:latest\n depends_on:\n - minio\n entrypoint: &gt;\n /bin/sh -c \&quot;\n sleep 5;\n mc alias set local http://minio:9000 minioadmin minioadmin;\n mc mb local/uploads --ignore-existing;\n mc anonymous set public local/uploads;\n exit 0;\n \&quot;\n networks:\n - app-network\n\nvolumes:\n postgres_data:\n redis_data:\n minio_data:\n\nnetworks:\n app-network:\n driver: bridge\n```\n\n### Dockerfile.dev (for hot reload)\n\n```dockerfile\nFROM node:20-alpine\n\nWORKDIR /app\n\n# Install dependencies for native modules\nRUN apk add --no-cache python3 make g++\n\n# Install dependencies first (better caching)\nCOPY package*.json./\nRUN npm install\n\n# Source code mounted as volume, not copied\n# This enables hot reload\n\nEXPOSE 3000 9229\n\n# Use nodemon for hot reload\nCMD [\&quot;npm\&quot;, \&quot;run\&quot;, \&quot;dev\&quot;]\n```\n\n###.env.example\n\n```bash\n# Database\nDATABASE_URL=postgresql://postgres:postgres@localhost:5432/myapp\n\n# Redis\nREDIS_URL=redis://localhost:6379\n\n# MinIO (S3-compatible)\nS3_ENDPOINT=http://localhost:9000\nS3_ACCESS_KEY=minioadmin\nS3_SECRET_KEY=minioadmin\nS3_BUCKET=uploads\n\n# Application\nNODE_ENV=development\nPORT=3000\n```\n\n### Usage\n\n```bash\n# Start all services\ndocker-compose up -d\n\n# View logs\ndocker-compose logs -f api\n\n# Stop all services\ndocker-compose down\n\n# Stop and remove volumes (clean slate)\ndocker-compose down -v\n\n# Rebuild API after package.json changes\ndocker-compose up -d --build api\n\n# Run database migrations\ndocker-compose exec api npm run db:migrate\n\n# Access database CLI\ndocker-compose exec db psql -U postgres -d myapp\n\n# Access Redis CLI\ndocker-compose exec redis redis-cli\n```\n\n### Access URLs\n\n| Service | URL |\n|---------|-----|\n| API | http://localhost:3000 |\n| PostgreSQL | localhost:5432 |\n| Redis | localhost:6379 |\n| MinIO Console | http://localhost:9001 |\n| MinIO API | http://localhost:9000 |&quot;,&quot;when_to_use&quot;:&quot;When setting up local development environments, onboarding new developers, or creating reproducible dev setups&quot;,&quot;pro_tips&quot;:[&quot;Use healthchecks and depends_on conditions to ensure services start in order&quot;,&quot;Mount source code as volume but exclude node_modules to avoid platform issues&quot;]},{&quot;name&quot;:&quot;Container Troubleshooting&quot;,&quot;template&quot;:&quot;Help me troubleshoot this container issue:\n\n**Problem:**\n[DESCRIBE THE ISSUE]\n\n**Container/Pod info:**\n```\n[PASTE docker ps / kubectl get pods OUTPUT]\n```\n\n**Logs:**\n```\n[PASTE docker logs / kubectl logs OUTPUT]\n```\n\n**Configuration:**\n```yaml\n[PASTE RELEVANT CONFIG]\n```\n\n**What I&#39;ve tried:**\n- [ATTEMPT 1]\n- [ATTEMPT 2]\n\n**Diagnose:**\n1. Root cause\n2. Fix\n3. Prevention&quot;,&quot;example_input&quot;:&quot;Problem: Pod keeps crashing with CrashLoopBackOff after 2-3 minutes\nPod info: kubectl get pods shows 4 restarts\nLogs: Last line is &#39;Killed&#39; with no error message\nConfig: Deployment with 256Mi memory limit\nTried: Checked app logs, no errors before crash&quot;,&quot;example_output&quot;:&quot;## Container Troubleshooting: CrashLoopBackOff\n\n### Root Cause Analysis\n\nThe symptom \&quot;Killed\&quot; with no error message + crash after 2-3 minutes of running strongly indicates **OOMKilled** (Out of Memory).\n\n**Verification:**\n\n```bash\n# Check if OOMKilled\nkubectl describe pod &lt;pod-name&gt; | grep -A5 \&quot;Last State\&quot;\n\n# Expected output:\n# Last State: Terminated\n# Reason: OOMKilled\n# Exit Code: 137\n```\n\n```bash\n# Check current memory usage (if pod is running)\nkubectl top pod &lt;pod-name&gt;\n\n# Check events\nkubectl get events --field-selector involvedObject.name=&lt;pod-name&gt;\n```\n\n### The Problem\n\nYour 256Mi memory limit is being exceeded. The container starts, runs for a bit as memory increases, hits the limit, and Linux OOM killer terminates it.\n\n**Exit code 137** = 128 + 9 (SIGKILL) = OOMKilled\n\n### Immediate Fix\n\n**Option 1: Increase memory limit**\n\n```yaml\nresources:\n requests:\n memory: \&quot;256Mi\&quot; # What the scheduler uses\n cpu: \&quot;100m\&quot;\n limits:\n memory: \&quot;512Mi\&quot; # Increase this\n cpu: \&quot;500m\&quot;\n```\n\n**Option 2: If you can&#39;t increase limits, reduce app memory**\n\n```javascript\n// For Node.js: Limit heap size\n// In Dockerfile or command:\nCMD [\&quot;node\&quot;, \&quot;--max-old-space-size=200\&quot;, \&quot;dist/index.js\&quot;]\n```\n\n```java\n// For Java: Limit heap\n// In Dockerfile:\nENV JAVA_OPTS=\&quot;-Xmx200m -Xms200m\&quot;\nCMD [\&quot;java\&quot;, \&quot;$JAVA_OPTS\&quot;, \&quot;-jar\&quot;, \&quot;app.jar\&quot;]\n```\n\n### Finding the Right Memory Limit\n\n```bash\n# Run locally and monitor\ndocker run -d --name test myimage\ndocker stats test\n\n# Watch memory over time\nwatch -n 1 &#39;docker stats test --no-stream&#39;\n```\n\n**Set limits to:**\n- Request: Average memory usage\n- Limit: Peak memory usage + 20% buffer\n\n### Prevention\n\n1. **Add memory monitoring** to your application:\n ```javascript\n // Log memory usage periodically\n setInterval(() =&gt; {\n const used = process.memoryUsage();\n console.log(&#39;Memory:&#39;, Math.round(used.heapUsed / 1024 / 1024), &#39;MB&#39;);\n }, 60000);\n ```\n\n2. **Set up alerts** in your monitoring:\n ```yaml\n # Prometheus alert\n - alert: ContainerMemoryHigh\n expr: container_memory_usage_bytes / container_spec_memory_limit_bytes &gt; 0.8\n for: 5m\n labels:\n severity: warning\n ```\n\n3. **Load test** before deploying:\n ```bash\n # Find memory ceiling\n k6 run --vus 50 --duration 5m load-test.js\n ```\n\n### Other Common CrashLoopBackOff Causes\n\n| Symptom | Likely Cause | Check |\n|---------|-------------|-------|\n| Exit 137 | OOMKilled | `describe pod`, increase memory |\n| Exit 1 | App error | `logs`, fix app bug |\n| Exit 0 repeatedly | App exits immediately | `logs`, check CMD |\n| No logs | Container can&#39;t start | `describe pod`, check image |\n| Probe failure | App too slow to start | Increase `initialDelaySeconds` |&quot;,&quot;when_to_use&quot;:&quot;When containers crash, won&#39;t start, or behave unexpectedly in Docker or Kubernetes&quot;,&quot;pro_tips&quot;:[&quot;Exit code 137 (OOMKilled) and 143 (SIGTERM) are the most common, know what they mean&quot;,&quot;&#39;kubectl describe pod&#39; often has more info than &#39;kubectl logs&#39; for startup failures&quot;]}],&quot;common_mistakes&quot;:[&quot;Running containers as root, always use a non-root user in production&quot;,&quot;Not setting resource limits, a runaway container can crash the entire node&quot;,&quot;Copying all files into Docker image instead of using.dockerignore, bloated images and leaked secrets&quot;]},&quot;relatedTemplates&quot;:[{&quot;slug&quot;:&quot;code-review&quot;,&quot;title&quot;:&quot;Code Review Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for thorough code reviews. Get comprehensive feedback on code quality, security, and best practices.&quot;},{&quot;slug&quot;:&quot;debugging&quot;,&quot;title&quot;:&quot;Debugging Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for debugging code. Identify issues, understand errors, and find solutions faster.&quot;},{&quot;slug&quot;:&quot;code-documentation&quot;,&quot;title&quot;:&quot;Code Documentation Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for writing code documentation. Create clear comments, READMEs, and API docs.&quot;}],&quot;meta&quot;:{&quot;title&quot;:&quot;Docker &amp; Kubernetes Prompts | AI Templates for Containerization&quot;,&quot;description&quot;:&quot;AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration.&quot;,&quot;keywords&quot;:&quot;Docker prompts, Kubernetes templates, containerization prompts&quot;},&quot;structuredData&quot;:{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@graph&quot;:[{&quot;@type&quot;:&quot;HowTo&quot;,&quot;name&quot;:&quot;How to Use Docker &amp; Kubernetes Prompt Templates&quot;,&quot;description&quot;:&quot;AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration.&quot;,&quot;step&quot;:[{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Choose a prompt template&quot;,&quot;text&quot;:&quot;Select a prompt template that matches your use case from the options below.&quot;},{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Customize the prompt&quot;,&quot;text&quot;:&quot;Replace the placeholder text with your specific details and context.&quot;},{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Use with AI&quot;,&quot;text&quot;:&quot;Copy the customized prompt and use it with ChatGPT, Claude, or your preferred AI assistant.&quot;}]},{&quot;@type&quot;:&quot;FAQPage&quot;,&quot;mainEntity&quot;:[{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;What are Docker &amp; Kubernetes Prompt Templates?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration.&quot;}},{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;How do I use these prompt templates?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Copy the prompt template, customize it with your specific details, and paste it into ChatGPT, Claude, or any other AI assistant.&quot;}},{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Can I modify these prompts?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Yes! These templates are starting points. Feel free to modify them to better suit your specific needs and context.&quot;}}]},{&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;name&quot;:&quot;Home&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;name&quot;:&quot;Prompt Templates&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:3,&quot;name&quot;:&quot;Development&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts/development&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:4,&quot;name&quot;:&quot;Docker &amp; Kubernetes Prompt Templates&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts/development/docker-kubernetes&quot;}]}]}},&quot;url&quot;:&quot;/prompts/development/docker-kubernetes&quot;,&quot;version&quot;:&quot;4c9e5890c649374684b1786beb91f079&quot;,&quot;clearHistory&quot;:false,&quot;encryptHistory&quot;:false}"><!--[--><!----><div class="min-h-screen bg-base-100 flex flex-col" data-v-f2a8042b data-v-ee5441b4><header class="sticky top-0 z-40 bg-base-100/80 backdrop-blur-lg border-b border-base-content/[0.06]" data-v-ee5441b4><div class="container mx-auto max-w-5xl px-4 sm:px-6" data-v-ee5441b4><nav class="flex items-center justify-between h-14" data-v-ee5441b4><a class="flex items-center gap-2 group" href="../../index.html" data-v-ee5441b4><div class="w-7 h-7 rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center shadow-sm shadow-indigo-500/20 group-hover:shadow-md group-hover:shadow-indigo-500/25 transition-shadow duration-200" data-v-ee5441b4><svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" data-v-ee5441b4></path></svg></div><span class="text-sm font-semibold text-base-content" data-v-ee5441b4>Prompt Optimizer</span></a><div class="hidden sm:flex items-center gap-0.5" data-v-ee5441b4><a class="text-[13px] text-base-content/60 hover:text-base-content transition-colors duration-150 px-3 py-1.5 rounded-lg hover:bg-base-content/[0.04]" href="../../blog.html" data-v-ee5441b4> Blog </a><a class="text-[13px] text-base-content/60 hover:text-base-content transition-colors duration-150 px-3 py-1.5 rounded-lg hover:bg-base-content/[0.04]" href="../../prompts.html" data-v-ee5441b4> Prompts </a><!----><a href="https://www.buymeacoffee.com/promptoptimizer" target="_blank" rel="noopener noreferrer" class="text-[13px] text-base-content/40 hover:text-base-content/60 transition-colors duration-150 px-2 py-1.5" title="Buy me a coffee" data-v-ee5441b4><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" data-v-ee5441b4></path></svg></a><div class="w-px h-4 bg-base-content/10 mx-1" data-v-ee5441b4></div><button class="text-base-content/40 hover:text-base-content/70 transition-colors duration-150 p-1.5 rounded-lg hover:bg-base-content/[0.04] cursor-pointer" title="Switch to dark mode" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><circle cx="12" cy="12" r="5" data-v-ee5441b4></circle><line x1="12" y1="1" x2="12" y2="3" data-v-ee5441b4></line><line x1="12" y1="21" x2="12" y2="23" data-v-ee5441b4></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" data-v-ee5441b4></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" data-v-ee5441b4></line><line x1="1" y1="12" x2="3" y2="12" data-v-ee5441b4></line><line x1="21" y1="12" x2="23" y2="12" data-v-ee5441b4></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" data-v-ee5441b4></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" data-v-ee5441b4></line></svg></button></div><div class="flex items-center gap-1 sm:hidden" data-v-ee5441b4><button class="text-base-content/40 hover:text-base-content/70 transition-colors duration-150 p-2 rounded-lg cursor-pointer" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><circle cx="12" cy="12" r="5" data-v-ee5441b4></circle><line x1="12" y1="1" x2="12" y2="3" data-v-ee5441b4></line><line x1="12" y1="21" x2="12" y2="23" data-v-ee5441b4></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" data-v-ee5441b4></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" data-v-ee5441b4></line><line x1="1" y1="12" x2="3" y2="12" data-v-ee5441b4></line><line x1="21" y1="12" x2="23" y2="12" data-v-ee5441b4></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" data-v-ee5441b4></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" data-v-ee5441b4></line></svg></button><div class="dropdown dropdown-end" data-v-ee5441b4><label tabindex="0" class="p-2 rounded-lg text-base-content/40 hover:text-base-content/70 hover:bg-base-content/[0.04] cursor-pointer transition-colors duration-150" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" data-v-ee5441b4></path></svg></label><ul tabindex="0" class="dropdown-content menu p-1.5 shadow-lg bg-base-100 border border-base-content/[0.08] rounded-xl w-44 mt-2" data-v-ee5441b4><li data-v-ee5441b4><a class="text-sm py-2 rounded-lg" href="../../blog.html" data-v-ee5441b4>Blog</a></li><li data-v-ee5441b4><a class="text-sm py-2 rounded-lg" href="../../prompts.html" data-v-ee5441b4>Prompts</a></li><!----></ul></div></div></nav></div></header><main class="flex-grow" data-v-ee5441b4><!--[--><div class="bg-base-100" data-v-f2a8042b><div class="relative overflow-hidden" data-v-f2a8042b><div class="absolute inset-0 bg-gradient-to-b from-indigo-500/[0.03] via-transparent to-transparent pointer-events-none" data-v-f2a8042b></div><div class="container mx-auto px-4 sm:px-6 pt-12 pb-8 md:pt-16 md:pb-10 max-w-4xl relative" data-v-f2a8042b><nav class="flex items-center gap-1.5 text-xs text-base-content/40 mb-6 flex-wrap" data-v-f2a8042b><a class="hover:text-indigo-500 transition-colors" href="../../index.html" data-v-f2a8042b>Home</a><span data-v-f2a8042b>/</span><a class="hover:text-indigo-500 transition-colors" href="../../prompts.html" data-v-f2a8042b>Prompt Templates</a><span data-v-f2a8042b>/</span><a class="hover:text-indigo-500 transition-colors" href="../development.html" data-v-f2a8042b>Development</a><span data-v-f2a8042b>/</span><span class="text-base-content/60" data-v-f2a8042b>Docker &amp; Kubernetes Prompt Templates</span></nav><h1 class="text-2xl md:text-3xl font-bold text-base-content tracking-tight mb-3" data-v-f2a8042b>Docker &amp; Kubernetes Prompt Templates</h1><p class="text-sm text-base-content/50 max-w-2xl" data-v-f2a8042b>AI prompt templates for Docker and Kubernetes. Containerize applications and manage orchestration.</p></div></div><div class="container mx-auto px-4 sm:px-6 pb-12 max-w-4xl" data-v-f2a8042b><div class="space-y-10" data-v-f2a8042b><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-3" data-v-f2a8042b>Overview</h2><p class="text-sm text-base-content/60 leading-relaxed" data-v-f2a8042b>Containers package applications with their dependencies for consistent deployment anywhere. These prompts help you create efficient Docker images, configure Kubernetes deployments, and troubleshoot container issues. The goal is containers that are secure, efficient, and production-ready.</p></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Best Practices</h2><div class="space-y-2.5" data-v-f2a8042b><!--[--><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>1</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Specify your application&#39;s runtime requirements (language, dependencies, ports) for accurate Dockerfiles</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>2</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Mention your deployment environment (local, cloud, Kubernetes) for appropriate configurations</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>3</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Include security requirements, containers need to be hardened for production</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>4</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Describe your scaling needs so resource configurations are appropriate</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>5</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Share existing configurations when troubleshooting for accurate diagnosis</p></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Prompt Templates</h2><div class="space-y-4" data-v-f2a8042b><!--[--><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>1. Dockerfile Generator</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Create an improved Dockerfile for this application:
+
+**Application:**
+- Language/Runtime: [LANGUAGE AND VERSION]
+- Framework: [FRAMEWORK IF ANY]
+- Build command: [HOW TO BUILD]
+- Start command: [HOW TO RUN]
+
+**Dependencies:**
+- [BUILD-TIME DEPENDENCIES]
+- [RUNTIME DEPENDENCIES]
+
+**Requirements:**
+- Base image preference: [ALPINE / DEBIAN / DISTROLESS / etc.]
+- Multi-stage build: [YES / NO]
+- Final image size target: [IF ANY]
+- Security: [ROOT / NON-ROOT USER]
+
+**Files to include:**
+- [SOURCE CODE PATHS]
+- [CONFIG FILES]
+
+**Provide:**
+1. Improved Dockerfile with comments
+2..dockerignore file
+3. Build and run commands
+4. Image size estimate</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Application: Node.js/TypeScript API
+Runtime: Node.js 20
+Framework: Express
+Build: npm run build (compiles TypeScript)
+Start: node dist/index.js
+Dependencies: npm packages (some have native modules)
+Requirements: Alpine base, multi-stage, non-root user, &lt;200MB final image</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## Improved Dockerfile
+
+```dockerfile
+# ==================== BUILD STAGE ====================
+FROM node:20-alpine AS builder
+
+# Install build dependencies for native modules
+RUN apk add --no-cache python3 make g++
+
+WORKDIR /app
+
+# Copy package files first (better layer caching)
+COPY package*.json./
+
+# Install ALL dependencies (including devDependencies for build)
+RUN npm ci
+
+# Copy source code
+COPY tsconfig.json./
+COPY src./src
+
+# Build TypeScript
+RUN npm run build
+
+# Prune devDependencies
+RUN npm prune --production
+
+# ==================== PRODUCTION STAGE ====================
+FROM node:20-alpine AS production
+
+# Security: Run as non-root user
+RUN addgroup -g 1001 -S nodejs &amp;&amp; \
+ adduser -S nodejs -u 1001 -G nodejs
+
+WORKDIR /app
+
+# Copy only production artifacts
+COPY --from=builder --chown=nodejs:nodejs /app/node_modules./node_modules
+COPY --from=builder --chown=nodejs:nodejs /app/dist./dist
+COPY --from=builder --chown=nodejs:nodejs /app/package.json./
+
+# Security: Remove unnecessary files
+RUN rm -rf /app/node_modules/*/.git \
+ &amp;&amp; rm -rf /app/node_modules/*/test \
+ &amp;&amp; rm -rf /app/node_modules/*/docs
+
+# Switch to non-root user
+USER nodejs
+
+# Expose port (documentation)
+EXPOSE 3000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+ CMD node -e &quot;require(&#39;http&#39;).get(&#39;http://localhost:3000/health&#39;, (r) =&gt; process.exit(r.statusCode === 200 ? 0 : 1))&quot;
+
+# Start application
+CMD [&quot;node&quot;, &quot;dist/index.js&quot;]
+```
+
+##.dockerignore
+
+```
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+coverage
+
+# Development files
+.git
+.gitignore
+.env*
+!.env.example
+*.md
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# IDE
+.vscode
+.idea
+*.swp
+
+# Tests
+__tests__
+*.test.ts
+*.spec.ts
+jest.config.*
+
+# Logs
+*.log
+logs
+```
+
+## Build &amp; Run Commands
+
+```bash
+# Build image
+docker build -t my-api:latest.
+
+# Build with specific tag
+docker build -t my-api:v1.2.3.
+
+# Run container
+docker run -d \
+ --name my-api \
+ -p 3000:3000 \
+ -e NODE_ENV=production \
+ -e DATABASE_URL=postgres://... \
+ my-api:latest
+
+# Run with resource limits (production)
+docker run -d \
+ --name my-api \
+ -p 3000:3000 \
+ --memory=512m \
+ --cpus=0.5 \
+ my-api:latest
+```
+
+## Image Size Breakdown
+
+| Stage | Size | Contents |
+|-------|------|----------|
+| Builder | ~400MB | Full node_modules, TypeScript, build tools |
+| Production | ~150MB | Alpine + Node + production deps + dist |
+
+**Final image: ~150MB** (meets &lt;200MB target)</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When containerizing applications, improving existing Dockerfiles, or setting up new projects for container deployment</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Multi-stage builds can reduce image size by 70%+ by excluding build tools from final image</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Copy package.json before source code, changes to code won&#39;t invalidate npm install cache</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>2. Kubernetes Deployment</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Create Kubernetes manifests for this application:
+
+**Application:**
+- Name: [APP NAME]
+- Image: [DOCKER IMAGE]
+- Port: [CONTAINER PORT]
+
+**Requirements:**
+- Replicas: [NUMBER]
+- Resources: [CPU/MEMORY REQUESTS AND LIMITS]
+- Environment: [ENV VARS OR CONFIG MAPS]
+- Secrets: [WHAT SECRETS ARE NEEDED]
+
+**Exposure:**
+- Internal only: [YES / NO]
+- External access: [INGRESS / LOAD BALANCER / NODE PORT]
+- Domain: [IF EXTERNAL]
+
+**Health checks:**
+- Readiness: [ENDPOINT / PORT]
+- Liveness: [ENDPOINT / PORT]
+
+**Additional:**
+- [PERSISTENT STORAGE NEEDS]
+- [AUTOSCALING REQUIREMENTS]
+- [ANY OTHER REQUIREMENTS]</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Application: Web API
+Image: myregistry/api:v1.0.0
+Port: 3000
+Replicas: 3 (autoscale 3-10)
+Resources: 256Mi memory, 200m CPU
+Env: NODE_ENV=production, LOG_LEVEL=info
+Secrets: DATABASE_URL, API_KEY
+Exposure: External via Ingress, api.example.com
+Health: /health for both
+Additional: HPA based on CPU</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## Kubernetes Manifests
+
+### Namespace
+
+```yaml
+# namespace.yaml
+apiVersion: v1
+kind: Namespace
+metadata:
+ name: api
+ labels:
+ app.kubernetes.io/name: api
+```
+
+### Secret
+
+```yaml
+# secret.yaml
+apiVersion: v1
+kind: Secret
+metadata:
+ name: api-secrets
+ namespace: api
+type: Opaque
+stringData:
+ DATABASE_URL: &quot;postgresql://user:pass@host:5432/db&quot; # Replace or use sealed-secrets
+ API_KEY: &quot;your-api-key&quot; # Replace or use external secrets
+```
+
+### ConfigMap
+
+```yaml
+# configmap.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+ name: api-config
+ namespace: api
+data:
+ NODE_ENV: &quot;production&quot;
+ LOG_LEVEL: &quot;info&quot;
+```
+
+### Deployment
+
+```yaml
+# deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+ name: api
+ namespace: api
+ labels:
+ app.kubernetes.io/name: api
+ app.kubernetes.io/version: &quot;1.0.0&quot;
+spec:
+ replicas: 3
+ selector:
+ matchLabels:
+ app.kubernetes.io/name: api
+ template:
+ metadata:
+ labels:
+ app.kubernetes.io/name: api
+ annotations:
+ prometheus.io/scrape: &quot;true&quot;
+ prometheus.io/port: &quot;3000&quot;
+ spec:
+ # Security context
+ securityContext:
+ runAsNonRoot: true
+ runAsUser: 1001
+ fsGroup: 1001
+ 
+ containers:
+ - name: api
+ image: myregistry/api:v1.0.0
+ imagePullPolicy: IfNotPresent
+ 
+ ports:
+ - name: http
+ containerPort: 3000
+ protocol: TCP
+ 
+ # Environment from ConfigMap and Secret
+ envFrom:
+ - configMapRef:
+ name: api-config
+ - secretRef:
+ name: api-secrets
+ 
+ # Resource limits
+ resources:
+ requests:
+ memory: &quot;256Mi&quot;
+ cpu: &quot;200m&quot;
+ limits:
+ memory: &quot;512Mi&quot;
+ cpu: &quot;500m&quot;
+ 
+ # Probes
+ readinessProbe:
+ httpGet:
+ path: /health
+ port: http
+ initialDelaySeconds: 5
+ periodSeconds: 10
+ timeoutSeconds: 3
+ failureThreshold: 3
+ 
+ livenessProbe:
+ httpGet:
+ path: /health
+ port: http
+ initialDelaySeconds: 15
+ periodSeconds: 20
+ timeoutSeconds: 3
+ failureThreshold: 3
+ 
+ # Security context for container
+ securityContext:
+ allowPrivilegeEscalation: false
+ readOnlyRootFilesystem: true
+ capabilities:
+ drop:
+ - ALL
+ 
+ # Graceful shutdown
+ terminationGracePeriodSeconds: 30
+```
+
+### Service
+
+```yaml
+# service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+ name: api
+ namespace: api
+ labels:
+ app.kubernetes.io/name: api
+spec:
+ type: ClusterIP
+ ports:
+ - port: 80
+ targetPort: http
+ protocol: TCP
+ name: http
+ selector:
+ app.kubernetes.io/name: api
+```
+
+### Ingress
+
+```yaml
+# ingress.yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+ name: api
+ namespace: api
+ annotations:
+ kubernetes.io/ingress.class: nginx
+ cert-manager.io/cluster-issuer: letsencrypt-prod
+ nginx.ingress.kubernetes.io/ssl-redirect: &quot;true&quot;
+spec:
+ tls:
+ - hosts:
+ - api.example.com
+ secretName: api-tls
+ rules:
+ - host: api.example.com
+ http:
+ paths:
+ - path: /
+ pathType: Prefix
+ backend:
+ service:
+ name: api
+ port:
+ number: 80
+```
+
+### HorizontalPodAutoscaler
+
+```yaml
+# hpa.yaml
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+ name: api
+ namespace: api
+spec:
+ scaleTargetRef:
+ apiVersion: apps/v1
+ kind: Deployment
+ name: api
+ minReplicas: 3
+ maxReplicas: 10
+ metrics:
+ - type: Resource
+ resource:
+ name: cpu
+ target:
+ type: Use
+ averageUtilization: 70
+ behavior:
+ scaleDown:
+ stabilizationWindowSeconds: 300 # Wait 5 min before scaling down
+ policies:
+ - type: Percent
+ value: 50
+ periodSeconds: 60
+ scaleUp:
+ stabilizationWindowSeconds: 0 # Scale up immediately
+ policies:
+ - type: Percent
+ value: 100
+ periodSeconds: 15
+```
+
+### Apply Order
+
+```bash
+kubectl apply -f namespace.yaml
+kubectl apply -f secret.yaml
+kubectl apply -f configmap.yaml
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
+kubectl apply -f ingress.yaml
+kubectl apply -f hpa.yaml
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When deploying applications to Kubernetes, setting up new services, or creating deployment templates</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Always set resource requests AND limits, without them, a pod can consume all node resources</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>HPA stabilizationWindowSeconds prevents thrashing during traffic spikes</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>3. Docker Compose Setup</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Create a docker-compose configuration for local development:
+
+**Services needed:**
+- [SERVICE 1 - e.g. API application]
+- [SERVICE 2 - e.g. PostgreSQL database]
+- [SERVICE 3 - e.g. Redis cache]
+
+**Requirements:**
+- [HOT RELOAD FOR DEVELOPMENT]
+- [PERSISTENT DATA]
+- [NETWORK BETWEEN SERVICES]
+
+**Environment:**
+- [ENVIRONMENT VARIABLES NEEDED]
+
+**Provide:**
+1. docker-compose.yml
+2. Service-specific Dockerfiles if needed
+3..env.example file
+4. Usage instructions</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Services: Node.js API, PostgreSQL, Redis, MinIO (S3-compatible storage)
+Requirements: Hot reload for API, persistent DB data, all services on same network
+Environment: Database credentials, Redis URL, S3 credentials</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## Docker Compose Development Setup
+
+### docker-compose.yml
+
+```yaml
+version: &#39;3.8&#39;
+
+services:
+ # ==================== API ====================
+ api:
+ build:
+ context:.
+ dockerfile: Dockerfile.dev
+ ports:
+ - &quot;3000:3000&quot;
+ - &quot;9229:9229&quot; # Node.js debugger
+ volumes:
+ -.:/app
+ - /app/node_modules # Prevent overwriting node_modules
+ environment:
+ - NODE_ENV=development
+ - DATABASE_URL=postgresql://postgres:postgres@db:5432/myapp
+ - REDIS_URL=redis://redis:6379
+ - S3_ENDPOINT=http://minio:9000
+ - S3_ACCESS_KEY=minioadmin
+ - S3_SECRET_KEY=minioadmin
+ - S3_BUCKET=uploads
+ depends_on:
+ db:
+ condition: service_healthy
+ redis:
+ condition: service_started
+ minio:
+ condition: service_started
+ command: npm run dev
+ networks:
+ - app-network
+
+ # ==================== DATABASE ====================
+ db:
+ image: postgres:15-alpine
+ ports:
+ - &quot;5432:5432&quot;
+ environment:
+ - POSTGRES_USER=postgres
+ - POSTGRES_PASSWORD=postgres
+ - POSTGRES_DB=myapp
+ volumes:
+ - postgres_data:/var/lib/postgresql/data
+ -./scripts/init-db.sql:/docker-entrypoint-initdb.d/init.sql:ro
+ healthcheck:
+ test: [&quot;CMD-SHELL&quot;, &quot;pg_isready -U postgres&quot;]
+ interval: 5s
+ timeout: 5s
+ retries: 5
+ networks:
+ - app-network
+
+ # ==================== REDIS ====================
+ redis:
+ image: redis:7-alpine
+ ports:
+ - &quot;6379:6379&quot;
+ volumes:
+ - redis_data:/data
+ command: redis-server --appendonly yes
+ networks:
+ - app-network
+
+ # ==================== MINIO (S3) ====================
+ minio:
+ image: minio/minio:latest
+ ports:
+ - &quot;9000:9000&quot; # API
+ - &quot;9001:9001&quot; # Console
+ environment:
+ - MINIO_ROOT_USER=minioadmin
+ - MINIO_ROOT_PASSWORD=minioadmin
+ volumes:
+ - minio_data:/data
+ command: server /data --console-address &quot;:9001&quot;
+ networks:
+ - app-network
+
+ # ==================== MINIO SETUP ====================
+ minio-setup:
+ image: minio/mc:latest
+ depends_on:
+ - minio
+ entrypoint: &gt;
+ /bin/sh -c &quot;
+ sleep 5;
+ mc alias set local http://minio:9000 minioadmin minioadmin;
+ mc mb local/uploads --ignore-existing;
+ mc anonymous set public local/uploads;
+ exit 0;
+ &quot;
+ networks:
+ - app-network
+
+volumes:
+ postgres_data:
+ redis_data:
+ minio_data:
+
+networks:
+ app-network:
+ driver: bridge
+```
+
+### Dockerfile.dev (for hot reload)
+
+```dockerfile
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Install dependencies for native modules
+RUN apk add --no-cache python3 make g++
+
+# Install dependencies first (better caching)
+COPY package*.json./
+RUN npm install
+
+# Source code mounted as volume, not copied
+# This enables hot reload
+
+EXPOSE 3000 9229
+
+# Use nodemon for hot reload
+CMD [&quot;npm&quot;, &quot;run&quot;, &quot;dev&quot;]
+```
+
+###.env.example
+
+```bash
+# Database
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/myapp
+
+# Redis
+REDIS_URL=redis://localhost:6379
+
+# MinIO (S3-compatible)
+S3_ENDPOINT=http://localhost:9000
+S3_ACCESS_KEY=minioadmin
+S3_SECRET_KEY=minioadmin
+S3_BUCKET=uploads
+
+# Application
+NODE_ENV=development
+PORT=3000
+```
+
+### Usage
+
+```bash
+# Start all services
+docker-compose up -d
+
+# View logs
+docker-compose logs -f api
+
+# Stop all services
+docker-compose down
+
+# Stop and remove volumes (clean slate)
+docker-compose down -v
+
+# Rebuild API after package.json changes
+docker-compose up -d --build api
+
+# Run database migrations
+docker-compose exec api npm run db:migrate
+
+# Access database CLI
+docker-compose exec db psql -U postgres -d myapp
+
+# Access Redis CLI
+docker-compose exec redis redis-cli
+```
+
+### Access URLs
+
+| Service | URL |
+|---------|-----|
+| API | http://localhost:3000 |
+| PostgreSQL | localhost:5432 |
+| Redis | localhost:6379 |
+| MinIO Console | http://localhost:9001 |
+| MinIO API | http://localhost:9000 |</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When setting up local development environments, onboarding new developers, or creating reproducible dev setups</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Use healthchecks and depends_on conditions to ensure services start in order</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Mount source code as volume but exclude node_modules to avoid platform issues</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>4. Container Troubleshooting</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Help me troubleshoot this container issue:
+
+**Problem:**
+[DESCRIBE THE ISSUE]
+
+**Container/Pod info:**
+```
+[PASTE docker ps / kubectl get pods OUTPUT]
+```
+
+**Logs:**
+```
+[PASTE docker logs / kubectl logs OUTPUT]
+```
+
+**Configuration:**
+```yaml
+[PASTE RELEVANT CONFIG]
+```
+
+**What I&#39;ve tried:**
+- [ATTEMPT 1]
+- [ATTEMPT 2]
+
+**Diagnose:**
+1. Root cause
+2. Fix
+3. Prevention</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Problem: Pod keeps crashing with CrashLoopBackOff after 2-3 minutes
+Pod info: kubectl get pods shows 4 restarts
+Logs: Last line is &#39;Killed&#39; with no error message
+Config: Deployment with 256Mi memory limit
+Tried: Checked app logs, no errors before crash</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## Container Troubleshooting: CrashLoopBackOff
+
+### Root Cause Analysis
+
+The symptom &quot;Killed&quot; with no error message + crash after 2-3 minutes of running strongly indicates **OOMKilled** (Out of Memory).
+
+**Verification:**
+
+```bash
+# Check if OOMKilled
+kubectl describe pod &lt;pod-name&gt; | grep -A5 &quot;Last State&quot;
+
+# Expected output:
+# Last State: Terminated
+# Reason: OOMKilled
+# Exit Code: 137
+```
+
+```bash
+# Check current memory usage (if pod is running)
+kubectl top pod &lt;pod-name&gt;
+
+# Check events
+kubectl get events --field-selector involvedObject.name=&lt;pod-name&gt;
+```
+
+### The Problem
+
+Your 256Mi memory limit is being exceeded. The container starts, runs for a bit as memory increases, hits the limit, and Linux OOM killer terminates it.
+
+**Exit code 137** = 128 + 9 (SIGKILL) = OOMKilled
+
+### Immediate Fix
+
+**Option 1: Increase memory limit**
+
+```yaml
+resources:
+ requests:
+ memory: &quot;256Mi&quot; # What the scheduler uses
+ cpu: &quot;100m&quot;
+ limits:
+ memory: &quot;512Mi&quot; # Increase this
+ cpu: &quot;500m&quot;
+```
+
+**Option 2: If you can&#39;t increase limits, reduce app memory**
+
+```javascript
+// For Node.js: Limit heap size
+// In Dockerfile or command:
+CMD [&quot;node&quot;, &quot;--max-old-space-size=200&quot;, &quot;dist/index.js&quot;]
+```
+
+```java
+// For Java: Limit heap
+// In Dockerfile:
+ENV JAVA_OPTS=&quot;-Xmx200m -Xms200m&quot;
+CMD [&quot;java&quot;, &quot;$JAVA_OPTS&quot;, &quot;-jar&quot;, &quot;app.jar&quot;]
+```
+
+### Finding the Right Memory Limit
+
+```bash
+# Run locally and monitor
+docker run -d --name test myimage
+docker stats test
+
+# Watch memory over time
+watch -n 1 &#39;docker stats test --no-stream&#39;
+```
+
+**Set limits to:**
+- Request: Average memory usage
+- Limit: Peak memory usage + 20% buffer
+
+### Prevention
+
+1. **Add memory monitoring** to your application:
+ ```javascript
+ // Log memory usage periodically
+ setInterval(() =&gt; {
+ const used = process.memoryUsage();
+ console.log(&#39;Memory:&#39;, Math.round(used.heapUsed / 1024 / 1024), &#39;MB&#39;);
+ }, 60000);
+ ```
+
+2. **Set up alerts** in your monitoring:
+ ```yaml
+ # Prometheus alert
+ - alert: ContainerMemoryHigh
+ expr: container_memory_usage_bytes / container_spec_memory_limit_bytes &gt; 0.8
+ for: 5m
+ labels:
+ severity: warning
+ ```
+
+3. **Load test** before deploying:
+ ```bash
+ # Find memory ceiling
+ k6 run --vus 50 --duration 5m load-test.js
+ ```
+
+### Other Common CrashLoopBackOff Causes
+
+| Symptom | Likely Cause | Check |
+|---------|-------------|-------|
+| Exit 137 | OOMKilled | `describe pod`, increase memory |
+| Exit 1 | App error | `logs`, fix app bug |
+| Exit 0 repeatedly | App exits immediately | `logs`, check CMD |
+| No logs | Container can&#39;t start | `describe pod`, check image |
+| Probe failure | App too slow to start | Increase `initialDelaySeconds` |</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When containers crash, won&#39;t start, or behave unexpectedly in Docker or Kubernetes</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Exit code 137 (OOMKilled) and 143 (SIGTERM) are the most common, know what they mean</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>&#39;kubectl describe pod&#39; often has more info than &#39;kubectl logs&#39; for startup failures</span></li><!--]--></ul></div></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Common Mistakes to Avoid</h2><div class="space-y-2" data-v-f2a8042b><!--[--><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Running containers as root, always use a non-root user in production</p></div><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Not setting resource limits, a runaway container can crash the entire node</p></div><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Copying all files into Docker image instead of using.dockerignore, bloated images and leaked secrets</p></div><!--]--></div></section><!----><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Frequently Asked Questions</h2><div class="space-y-3" data-v-f2a8042b><!--[--><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>What are Docker &amp; Kubernetes Prompt Templates?</span><svg class="rotate-180 w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><div class="px-4 pb-4" data-v-f2a8042b><p class="text-sm text-base-content/50 leading-relaxed" data-v-f2a8042b>Containers package applications with their dependencies for consistent deployment anywhere. These prompts help you create efficient Docker images, configure Kubernetes deployments, and troubleshoot container issues. The goal is containers that are secure, efficient, and production-ready.</p></div></div><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>How do I use these prompt templates?</span><svg class="w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><!----></div><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>Can I modify these prompts?</span><svg class="w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><!----></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Related Templates</h2><div class="grid sm:grid-cols-2 md:grid-cols-3 gap-3" data-v-f2a8042b><!--[--><a class="card-elevated p-4 group cursor-pointer" href="code-review.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Code Review Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for thorough code reviews. Get comprehensive feedback on code quality, security, and best practices.</p></a><a class="card-elevated p-4 group cursor-pointer" href="debugging.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Debugging Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for debugging code. Identify issues, understand errors, and find solutions faster.</p></a><a class="card-elevated p-4 group cursor-pointer" href="code-documentation.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Code Documentation Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for writing code documentation. Create clear comments, READMEs, and API docs.</p></a><!--]--></div></section><section class="border-t border-base-content/[0.06] pt-8 text-center" data-v-f2a8042b><p class="text-sm text-base-content/50 mb-4" data-v-f2a8042b> Have your own prompt to optimize? </p><div class="flex flex-wrap justify-center gap-2.5" data-v-f2a8042b><a class="btn btn-primary btn-sm h-9 text-sm rounded-lg" href="../../index.html" data-v-f2a8042b> Try Prompt Optimizer </a><a class="btn btn-sm h-9 text-sm rounded-lg bg-transparent border border-base-content/10 text-base-content/50 hover:text-base-content hover:border-base-content/20 hover:bg-base-content/[0.03]" href="../development.html" data-v-f2a8042b> More Development Prompts </a></div></section></div></div></div><!--]--></main><!----><footer class="border-t border-base-content/[0.06] mt-auto" data-v-ee5441b4><div class="container mx-auto max-w-5xl px-4 sm:px-6 py-10" data-v-ee5441b4><div class="flex flex-col items-center gap-5" data-v-ee5441b4><div class="flex items-center gap-2" data-v-ee5441b4><div class="w-5 h-5 rounded-md bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center" data-v-ee5441b4><svg class="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" data-v-ee5441b4></path></svg></div><span class="text-xs font-medium text-base-content/50" data-v-ee5441b4>Prompt Optimizer</span></div><div class="flex flex-wrap justify-center items-center gap-x-5 gap-y-2 text-[13px] text-base-content/40" data-v-ee5441b4><a class="hover:text-base-content/70 transition-colors duration-150" href="../../blog.html" data-v-ee5441b4> Blog </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../prompts.html" data-v-ee5441b4> Prompts </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../about.html" data-v-ee5441b4> About </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../privacy.html" data-v-ee5441b4> Privacy </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../terms.html" data-v-ee5441b4> Terms </a><a href="https://www.buymeacoffee.com/promptoptimizer" target="_blank" rel="noopener noreferrer" class="hover:text-base-content/70 transition-colors duration-150 flex items-center gap-1" data-v-ee5441b4><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" data-v-ee5441b4></path></svg> Support </a></div><p class="text-xs text-base-content/30" data-v-ee5441b4> © 2026 Prompt Optimizer · Built by <a href="https://hafiz.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-base-content/50 transition-colors duration-150 underline underline-offset-2 decoration-base-content/20" data-v-ee5441b4> hafiz.dev </a></p></div></div></footer></div><!--]--></div><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"845f4307f2244140bc7ba9a8c1e5e21a","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+
+<!-- Mirrored from promptoptimizer.tools/prompts/development/docker-kubernetes by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Apr 2026 22:41:48 GMT -->
+</html>

@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from promptoptimizer.tools/prompts/development/api-integration by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Apr 2026 22:41:48 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="pf9zZtYti2duHlB02pP05wRznkj0ylO1LrAWTwSv">
+
+    <!-- SEO Meta Tags -->
+    <title inertia>
+        Prompt Optimizer - AI Prompt Optimization Tool | PromptOptimizer.tools
+    </title>
+    <meta name="description"
+        content="Free AI Prompt Optimizer - Improve Your AI Prompts Instantly. Supports ChatGPT, Claude, and all major AI models.">
+    <meta name="keywords"
+        content="prompt optimizer, AI prompt generator, prompt engineering tool, ChatGPT prompts, Claude prompts, AI prompt enhancement, free AI tools">
+    <meta name="author" content="Prompt Optimizer">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Prompt Optimizer - Free AI Prompt Optimization Tool">
+    <meta property="og:description" content="Optimize your AI prompts for better results. Free tool supporting ChatGPT, Claude, and all major AI models.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="api-integration.html">
+    <meta property="og:site_name" content="Prompt Optimizer">
+    <meta property="og:image" content="../../og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Prompt Optimizer - AI Prompt Optimization Tool">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prompt Optimizer - Free AI Prompt Optimization Tool">
+    <meta name="twitter:description" content="Optimize your AI prompts for better results. Free tool supporting ChatGPT, Claude, and all major AI models.">
+    <meta name="twitter:image" content="../../og-image.png">
+    <meta name="twitter:image:alt" content="Prompt Optimizer - AI Prompt Optimization Tool">
+
+    <!-- Canonical URL (Dynamic per page) -->
+    <link rel="canonical" href="api-integration.html">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.html">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.html">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../android-chrome-192x192.html">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../android-chrome-512x512.html">
+    <link rel="manifest" href="../../site.webmanifest">
+    <meta name="theme-color" content="#3b82f6">
+
+    <!-- Fonts (optional) -->
+    <link rel="preconnect" href="https://fonts.bunny.net/">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+
+    <!-- Structured Data (JSON-LD) -->
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"How to Use API Integration Prompt Templates","description":"AI prompt templates for API integrations. Connect and work with external services and APIs.","step":[{"@type":"HowToStep","name":"Choose a prompt template","text":"Select a prompt template that matches your use case from the options below."},{"@type":"HowToStep","name":"Customize the prompt","text":"Replace the placeholder text with your specific details and context."},{"@type":"HowToStep","name":"Use with AI","text":"Copy the customized prompt and use it with ChatGPT, Claude, or your preferred AI assistant."}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are API Integration Prompt Templates?","acceptedAnswer":{"@type":"Answer","text":"AI prompt templates for API integrations. Connect and work with external services and APIs."}},{"@type":"Question","name":"How do I use these prompt templates?","acceptedAnswer":{"@type":"Answer","text":"Copy the prompt template, customize it with your specific details, and paste it into ChatGPT, Claude, or any other AI assistant."}},{"@type":"Question","name":"Can I modify these prompts?","acceptedAnswer":{"@type":"Answer","text":"Yes! These templates are starting points. Feel free to modify them to better suit your specific needs and context."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://promptoptimizer.tools"},{"@type":"ListItem","position":2,"name":"Prompt Templates","item":"https://promptoptimizer.tools/prompts"},{"@type":"ListItem","position":3,"name":"Development","item":"https://promptoptimizer.tools/prompts/development"},{"@type":"ListItem","position":4,"name":"API Integration Prompt Templates","item":"https://promptoptimizer.tools/prompts/development/api-integration"}]}]}</script>
+    
+    <!-- Scripts -->
+    <script type="text/javascript">const Ziggy={"url":"https:\/\/promptoptimizer.tools","port":null,"defaults":{},"routes":{"filament.exports.download":{"uri":"filament\/exports\/{export}\/download","methods":["GET","HEAD"],"parameters":["export"],"bindings":{"export":"id"}},"filament.imports.failed-rows.download":{"uri":"filament\/imports\/{import}\/failed-rows\/download","methods":["GET","HEAD"],"parameters":["import"],"bindings":{"import":"id"}},"filament.admin.auth.login":{"uri":"admin\/login","methods":["GET","HEAD"]},"filament.admin.auth.logout":{"uri":"admin\/logout","methods":["POST"]},"filament.admin.pages.dashboard":{"uri":"admin","methods":["GET","HEAD"]},"filament.admin.pages.system-logs":{"uri":"admin\/system-logs","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.index":{"uri":"admin\/affiliate-programs","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.create":{"uri":"admin\/affiliate-programs\/create","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.edit":{"uri":"admin\/affiliate-programs\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.blog-generation-logs.index":{"uri":"admin\/blog-generation-logs","methods":["GET","HEAD"]},"filament.admin.resources.blog-generation-logs.view":{"uri":"admin\/blog-generation-logs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.blog-topics.index":{"uri":"admin\/blog-topics","methods":["GET","HEAD"]},"filament.admin.resources.blog-topics.create":{"uri":"admin\/blog-topics\/create","methods":["GET","HEAD"]},"filament.admin.resources.blog-topics.edit":{"uri":"admin\/blog-topics\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.failed-jobs.index":{"uri":"admin\/failed-jobs","methods":["GET","HEAD"]},"filament.admin.resources.failed-jobs.view":{"uri":"admin\/failed-jobs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.feedback.index":{"uri":"admin\/feedback","methods":["GET","HEAD"]},"filament.admin.resources.feedback.create":{"uri":"admin\/feedback\/create","methods":["GET","HEAD"]},"filament.admin.resources.feedback.edit":{"uri":"admin\/feedback\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.posts.index":{"uri":"admin\/posts","methods":["GET","HEAD"]},"filament.admin.resources.posts.create":{"uri":"admin\/posts\/create","methods":["GET","HEAD"]},"filament.admin.resources.posts.edit":{"uri":"admin\/posts\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.prompt-optimizations.index":{"uri":"admin\/prompt-optimizations","methods":["GET","HEAD"]},"filament.admin.resources.prompt-optimizations.create":{"uri":"admin\/prompt-optimizations\/create","methods":["GET","HEAD"]},"filament.admin.resources.prompt-optimizations.edit":{"uri":"admin\/prompt-optimizations\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.queued-jobs.index":{"uri":"admin\/queued-jobs","methods":["GET","HEAD"]},"filament.admin.resources.queued-jobs.view":{"uri":"admin\/queued-jobs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.usage-trackings.index":{"uri":"admin\/usage-trackings","methods":["GET","HEAD"]},"filament.admin.resources.usage-trackings.create":{"uri":"admin\/usage-trackings\/create","methods":["GET","HEAD"]},"filament.admin.resources.usage-trackings.edit":{"uri":"admin\/usage-trackings\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.users.index":{"uri":"admin\/users","methods":["GET","HEAD"]},"filament.admin.resources.users.create":{"uri":"admin\/users\/create","methods":["GET","HEAD"]},"filament.admin.resources.users.edit":{"uri":"admin\/users\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"livewire.upload-file":{"uri":"livewire\/upload-file","methods":["POST"]},"livewire.preview-file":{"uri":"livewire\/preview-file\/{filename}","methods":["GET","HEAD"],"parameters":["filename"]},"log-viewer.hosts":{"uri":"admin\/log-viewer\/api\/hosts","methods":["GET","HEAD"]},"log-viewer.folders":{"uri":"admin\/log-viewer\/api\/folders","methods":["GET","HEAD"]},"log-viewer.folders.request-download":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/download\/request","methods":["GET","HEAD"],"parameters":["folderIdentifier"]},"log-viewer.folders.clear-cache":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/clear-cache","methods":["POST"],"parameters":["folderIdentifier"]},"log-viewer.folders.delete":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}","methods":["DELETE"],"parameters":["folderIdentifier"]},"log-viewer.files":{"uri":"admin\/log-viewer\/api\/files","methods":["GET","HEAD"]},"log-viewer.files.request-download":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/download\/request","methods":["GET","HEAD"],"parameters":["fileIdentifier"]},"log-viewer.files.clear-cache":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/clear-cache","methods":["POST"],"parameters":["fileIdentifier"]},"log-viewer.files.delete":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}","methods":["DELETE"],"parameters":["fileIdentifier"]},"log-viewer.files.clear-cache-all":{"uri":"admin\/log-viewer\/api\/clear-cache-all","methods":["POST"]},"log-viewer.files.delete-multiple-files":{"uri":"admin\/log-viewer\/api\/delete-multiple-files","methods":["POST"]},"log-viewer.logs":{"uri":"admin\/log-viewer\/api\/logs","methods":["GET","HEAD"]},"log-viewer.folders.download":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/download","methods":["GET","HEAD"],"parameters":["folderIdentifier"]},"log-viewer.files.download":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/download","methods":["GET","HEAD"],"parameters":["fileIdentifier"]},"log-viewer.index":{"uri":"admin\/log-viewer\/{view?}","methods":["GET","HEAD"],"wheres":{"view":"(.*)"},"parameters":["view"]},"api.optimize-prompt":{"uri":"api\/optimize-prompt","methods":["POST"]},"api.generate-questions":{"uri":"api\/generate-questions","methods":["POST"]},"prompt.usage-stats":{"uri":"api\/usage-stats","methods":["GET","HEAD"]},"api.feedback":{"uri":"api\/feedback","methods":["POST"]},"home":{"uri":"\/","methods":["GET","HEAD"]},"prompt.optimize":{"uri":"optimize","methods":["POST"]},"prompt.questions":{"uri":"questions","methods":["POST"]},"admin.analytics":{"uri":"api\/analytics","methods":["GET","HEAD"]},"examples":{"uri":"examples","methods":["GET","HEAD"]},"guide":{"uri":"guide","methods":["GET","HEAD"]},"history":{"uri":"history","methods":["GET","HEAD"]},"privacy":{"uri":"privacy","methods":["GET","HEAD"]},"terms":{"uri":"terms","methods":["GET","HEAD"]},"about":{"uri":"about","methods":["GET","HEAD"]},"blog.index":{"uri":"blog","methods":["GET","HEAD"]},"blog.preview":{"uri":"blog\/preview\/{token}","methods":["GET","HEAD"],"parameters":["token"]},"blog.show":{"uri":"blog\/{slug}","methods":["GET","HEAD"],"wheres":{"slug":"^(?!images).*$"},"parameters":["slug"]},"prompts.index":{"uri":"prompts","methods":["GET","HEAD"]},"prompts.category":{"uri":"prompts\/{category}","methods":["GET","HEAD"],"parameters":["category"]},"prompts.show":{"uri":"prompts\/{category}\/{template}","methods":["GET","HEAD"],"parameters":["category","template"]},"sitemap":{"uri":"sitemap.xml","methods":["GET","HEAD"]},"storage.local":{"uri":"storage\/{path}","methods":["GET","HEAD"],"wheres":{"path":".*"},"parameters":["path"]},"livewire.update":{"uri":"livewire\/update","methods":["POST"]}}};!function(t,r){"object"==typeof exports&&"undefined"!=typeof module?module.exports=r():"function"==typeof define&&define.amd?define(r):(t||self).route=r()}(this,function(){function t(t,r){for(var n=0;n<r.length;n++){var e=r[n];e.enumerable=e.enumerable||!1,e.configurable=!0,"value"in e&&(e.writable=!0),Object.defineProperty(t,u(e.key),e)}}function r(r,n,e){return n&&t(r.prototype,n),e&&t(r,e),Object.defineProperty(r,"prototype",{writable:!1}),r}function n(){return n=Object.assign?Object.assign.bind():function(t){for(var r=1;r<arguments.length;r++){var n=arguments[r];for(var e in n)({}).hasOwnProperty.call(n,e)&&(t[e]=n[e])}return t},n.apply(null,arguments)}function e(t){return e=Object.setPrototypeOf?Object.getPrototypeOf.bind():function(t){return t.__proto__||Object.getPrototypeOf(t)},e(t)}function o(){try{var t=!Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){}))}catch(t){}return(o=function(){return!!t})()}function i(t,r){return i=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(t,r){return t.__proto__=r,t},i(t,r)}function u(t){var r=function(t){if("object"!=typeof t||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var n=r.call(t,"string");if("object"!=typeof n)return n;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t);return"symbol"==typeof r?r:r+""}function f(t){var r="function"==typeof Map?new Map:void 0;return f=function(t){if(null===t||!function(t){try{return-1!==Function.toString.call(t).indexOf("[native code]")}catch(r){return"function"==typeof t}}(t))return t;if("function"!=typeof t)throw new TypeError("Super expression must either be null or a function");if(void 0!==r){if(r.has(t))return r.get(t);r.set(t,n)}function n(){return function(t,r,n){if(o())return Reflect.construct.apply(null,arguments);var e=[null];e.push.apply(e,r);var u=new(t.bind.apply(t,e));return n&&i(u,n.prototype),u}(t,arguments,e(this).constructor)}return n.prototype=Object.create(t.prototype,{constructor:{value:n,enumerable:!1,writable:!0,configurable:!0}}),i(n,t)},f(t)}var a=String.prototype.replace,c=/%20/g,l="RFC3986",s={default:l,formatters:{RFC1738:function(t){return a.call(t,c,"+")},RFC3986:function(t){return String(t)}},RFC1738:"RFC1738",RFC3986:l},v=Object.prototype.hasOwnProperty,p=Array.isArray,y=function(){for(var t=[],r=0;r<256;++r)t.push("%"+((r<16?"0":"")+r.toString(16)).toUpperCase());return t}(),d=function(t,r){for(var n=r&&r.plainObjects?Object.create(null):{},e=0;e<t.length;++e)void 0!==t[e]&&(n[e]=t[e]);return n},b={arrayToObject:d,assign:function(t,r){return Object.keys(r).reduce(function(t,n){return t[n]=r[n],t},t)},combine:function(t,r){return[].concat(t,r)},compact:function(t){for(var r=[{obj:{o:t},prop:"o"}],n=[],e=0;e<r.length;++e)for(var o=r[e],i=o.obj[o.prop],u=Object.keys(i),f=0;f<u.length;++f){var a=u[f],c=i[a];"object"==typeof c&&null!==c&&-1===n.indexOf(c)&&(r.push({obj:i,prop:a}),n.push(c))}return function(t){for(;t.length>1;){var r=t.pop(),n=r.obj[r.prop];if(p(n)){for(var e=[],o=0;o<n.length;++o)void 0!==n[o]&&e.push(n[o]);r.obj[r.prop]=e}}}(r),t},decode:function(t,r,n){var e=t.replace(/\+/g," ");if("iso-8859-1"===n)return e.replace(/%[0-9a-f]{2}/gi,unescape);try{return decodeURIComponent(e)}catch(t){return e}},encode:function(t,r,n,e,o){if(0===t.length)return t;var i=t;if("symbol"==typeof t?i=Symbol.prototype.toString.call(t):"string"!=typeof t&&(i=String(t)),"iso-8859-1"===n)return escape(i).replace(/%u[0-9a-f]{4}/gi,function(t){return"%26%23"+parseInt(t.slice(2),16)+"%3B"});for(var u="",f=0;f<i.length;++f){var a=i.charCodeAt(f);45===a||46===a||95===a||126===a||a>=48&&a<=57||a>=65&&a<=90||a>=97&&a<=122||o===s.RFC1738&&(40===a||41===a)?u+=i.charAt(f):a<128?u+=y[a]:a<2048?u+=y[192|a>>6]+y[128|63&a]:a<55296||a>=57344?u+=y[224|a>>12]+y[128|a>>6&63]+y[128|63&a]:(a=65536+((1023&a)<<10|1023&i.charCodeAt(f+=1)),u+=y[240|a>>18]+y[128|a>>12&63]+y[128|a>>6&63]+y[128|63&a])}return u},isBuffer:function(t){return!(!t||"object"!=typeof t||!(t.constructor&&t.constructor.isBuffer&&t.constructor.isBuffer(t)))},isRegExp:function(t){return"[object RegExp]"===Object.prototype.toString.call(t)},maybeMap:function(t,r){if(p(t)){for(var n=[],e=0;e<t.length;e+=1)n.push(r(t[e]));return n}return r(t)},merge:function t(r,n,e){if(!n)return r;if("object"!=typeof n){if(p(r))r.push(n);else{if(!r||"object"!=typeof r)return[r,n];(e&&(e.plainObjects||e.allowPrototypes)||!v.call(Object.prototype,n))&&(r[n]=!0)}return r}if(!r||"object"!=typeof r)return[r].concat(n);var o=r;return p(r)&&!p(n)&&(o=d(r,e)),p(r)&&p(n)?(n.forEach(function(n,o){if(v.call(r,o)){var i=r[o];i&&"object"==typeof i&&n&&"object"==typeof n?r[o]=t(i,n,e):r.push(n)}else r[o]=n}),r):Object.keys(n).reduce(function(r,o){var i=n[o];return r[o]=v.call(r,o)?t(r[o],i,e):i,r},o)}},h=Object.prototype.hasOwnProperty,g={brackets:function(t){return t+"[]"},comma:"comma",indices:function(t,r){return t+"["+r+"]"},repeat:function(t){return t}},m=Array.isArray,j=String.prototype.split,w=Array.prototype.push,O=function(t,r){w.apply(t,m(r)?r:[r])},E=Date.prototype.toISOString,R=s.default,S={addQueryPrefix:!1,allowDots:!1,charset:"utf-8",charsetSentinel:!1,delimiter:"&",encode:!0,encoder:b.encode,encodeValuesOnly:!1,format:R,formatter:s.formatters[R],indices:!1,serializeDate:function(t){return E.call(t)},skipNulls:!1,strictNullHandling:!1},k=function t(r,n,e,o,i,u,f,a,c,l,s,v,p,y){var d,h=r;if("function"==typeof f?h=f(n,h):h instanceof Date?h=l(h):"comma"===e&&m(h)&&(h=b.maybeMap(h,function(t){return t instanceof Date?l(t):t})),null===h){if(o)return u&&!p?u(n,S.encoder,y,"key",s):n;h=""}if("string"==typeof(d=h)||"number"==typeof d||"boolean"==typeof d||"symbol"==typeof d||"bigint"==typeof d||b.isBuffer(h)){if(u){var g=p?n:u(n,S.encoder,y,"key",s);if("comma"===e&&p){for(var w=j.call(String(h),","),E="",R=0;R<w.length;++R)E+=(0===R?"":",")+v(u(w[R],S.encoder,y,"value",s));return[v(g)+"="+E]}return[v(g)+"="+v(u(h,S.encoder,y,"value",s))]}return[v(n)+"="+v(String(h))]}var k,T=[];if(void 0===h)return T;if("comma"===e&&m(h))k=[{value:h.length>0?h.join(",")||null:void 0}];else if(m(f))k=f;else{var $=Object.keys(h);k=a?$.sort(a):$}for(var x=0;x<k.length;++x){var N=k[x],C="object"==typeof N&&void 0!==N.value?N.value:h[N];if(!i||null!==C){var A=m(h)?"function"==typeof e?e(n,N):n:n+(c?"."+N:"["+N+"]");O(T,t(C,A,e,o,i,u,f,a,c,l,s,v,p,y))}}return T},T=Object.prototype.hasOwnProperty,$=Array.isArray,x={allowDots:!1,allowPrototypes:!1,arrayLimit:20,charset:"utf-8",charsetSentinel:!1,comma:!1,decoder:b.decode,delimiter:"&",depth:5,ignoreQueryPrefix:!1,interpretNumericEntities:!1,parameterLimit:1e3,parseArrays:!0,plainObjects:!1,strictNullHandling:!1},N=function(t){return t.replace(/&#(\d+);/g,function(t,r){return String.fromCharCode(parseInt(r,10))})},C=function(t,r){return t&&"string"==typeof t&&r.comma&&t.indexOf(",")>-1?t.split(","):t},A=function(t,r,n,e){if(t){var o=n.allowDots?t.replace(/\.([^.[]+)/g,"[$1]"):t,i=/(\[[^[\]]*])/g,u=n.depth>0&&/(\[[^[\]]*])/.exec(o),f=u?o.slice(0,u.index):o,a=[];if(f){if(!n.plainObjects&&T.call(Object.prototype,f)&&!n.allowPrototypes)return;a.push(f)}for(var c=0;n.depth>0&&null!==(u=i.exec(o))&&c<n.depth;){if(c+=1,!n.plainObjects&&T.call(Object.prototype,u[1].slice(1,-1))&&!n.allowPrototypes)return;a.push(u[1])}return u&&a.push("["+o.slice(u.index)+"]"),function(t,r,n,e){for(var o=e?r:C(r,n),i=t.length-1;i>=0;--i){var u,f=t[i];if("[]"===f&&n.parseArrays)u=[].concat(o);else{u=n.plainObjects?Object.create(null):{};var a="["===f.charAt(0)&&"]"===f.charAt(f.length-1)?f.slice(1,-1):f,c=parseInt(a,10);n.parseArrays||""!==a?!isNaN(c)&&f!==a&&String(c)===a&&c>=0&&n.parseArrays&&c<=n.arrayLimit?(u=[])[c]=o:"__proto__"!==a&&(u[a]=o):u={0:o}}o=u}return o}(a,r,n,e)}},D=function(t,r){var n=function(t){if(!t)return x;if(null!=t.decoder&&"function"!=typeof t.decoder)throw new TypeError("Decoder has to be a function.");if(void 0!==t.charset&&"utf-8"!==t.charset&&"iso-8859-1"!==t.charset)throw new TypeError("The charset option must be either utf-8, iso-8859-1, or undefined");return{allowDots:void 0===t.allowDots?x.allowDots:!!t.allowDots,allowPrototypes:"boolean"==typeof t.allowPrototypes?t.allowPrototypes:x.allowPrototypes,arrayLimit:"number"==typeof t.arrayLimit?t.arrayLimit:x.arrayLimit,charset:void 0===t.charset?x.charset:t.charset,charsetSentinel:"boolean"==typeof t.charsetSentinel?t.charsetSentinel:x.charsetSentinel,comma:"boolean"==typeof t.comma?t.comma:x.comma,decoder:"function"==typeof t.decoder?t.decoder:x.decoder,delimiter:"string"==typeof t.delimiter||b.isRegExp(t.delimiter)?t.delimiter:x.delimiter,depth:"number"==typeof t.depth||!1===t.depth?+t.depth:x.depth,ignoreQueryPrefix:!0===t.ignoreQueryPrefix,interpretNumericEntities:"boolean"==typeof t.interpretNumericEntities?t.interpretNumericEntities:x.interpretNumericEntities,parameterLimit:"number"==typeof t.parameterLimit?t.parameterLimit:x.parameterLimit,parseArrays:!1!==t.parseArrays,plainObjects:"boolean"==typeof t.plainObjects?t.plainObjects:x.plainObjects,strictNullHandling:"boolean"==typeof t.strictNullHandling?t.strictNullHandling:x.strictNullHandling}}(r);if(""===t||null==t)return n.plainObjects?Object.create(null):{};for(var e="string"==typeof t?function(t,r){var n,e={},o=(r.ignoreQueryPrefix?t.replace(/^\?/,""):t).split(r.delimiter,Infinity===r.parameterLimit?void 0:r.parameterLimit),i=-1,u=r.charset;if(r.charsetSentinel)for(n=0;n<o.length;++n)0===o[n].indexOf("utf8=")&&("utf8=%E2%9C%93"===o[n]?u="utf-8":"utf8=%26%2310003%3B"===o[n]&&(u="iso-8859-1"),i=n,n=o.length);for(n=0;n<o.length;++n)if(n!==i){var f,a,c=o[n],l=c.indexOf("]="),s=-1===l?c.indexOf("="):l+1;-1===s?(f=r.decoder(c,x.decoder,u,"key"),a=r.strictNullHandling?null:""):(f=r.decoder(c.slice(0,s),x.decoder,u,"key"),a=b.maybeMap(C(c.slice(s+1),r),function(t){return r.decoder(t,x.decoder,u,"value")})),a&&r.interpretNumericEntities&&"iso-8859-1"===u&&(a=N(a)),c.indexOf("[]=")>-1&&(a=$(a)?[a]:a),e[f]=T.call(e,f)?b.combine(e[f],a):a}return e}(t,n):t,o=n.plainObjects?Object.create(null):{},i=Object.keys(e),u=0;u<i.length;++u){var f=i[u],a=A(f,e[f],n,"string"==typeof t);o=b.merge(o,a,n)}return b.compact(o)},P=/*#__PURE__*/function(){function t(t,r,n){var e,o;this.name=t,this.definition=r,this.bindings=null!=(e=r.bindings)?e:{},this.wheres=null!=(o=r.wheres)?o:{},this.config=n}var n=t.prototype;return n.matchesUrl=function(t){var r,n=this;if(!this.definition.methods.includes("GET"))return!1;var e=this.template.replace(/[.*+$()[\]]/g,"\\$&").replace(/(\/?){([^}?]*)(\??)}/g,function(t,r,e,o){var i,u="(?<"+e+">"+((null==(i=n.wheres[e])?void 0:i.replace(/(^\^)|(\$$)/g,""))||"[^/?]+")+")";return o?"("+r+u+")?":""+r+u}).replace(/^\w+:\/\//,""),o=t.replace(/^\w+:\/\//,"").split("?"),i=o[0],u=o[1],f=null!=(r=new RegExp("^"+e+"/?$").exec(i))?r:new RegExp("^"+e+"/?$").exec(decodeURI(i));if(f){for(var a in f.groups)f.groups[a]="string"==typeof f.groups[a]?decodeURIComponent(f.groups[a]):f.groups[a];return{params:f.groups,query:D(u)}}return!1},n.compile=function(t){var r=this;return this.parameterSegments.length?this.template.replace(/{([^}?]+)(\??)}/g,function(n,e,o){var i,u;if(!o&&[null,void 0].includes(t[e]))throw new Error("Ziggy error: '"+e+"' parameter is required for route '"+r.name+"'.");if(r.wheres[e]&&!new RegExp("^"+(o?"("+r.wheres[e]+")?":r.wheres[e])+"$").test(null!=(u=t[e])?u:""))throw new Error("Ziggy error: '"+e+"' parameter '"+t[e]+"' does not match required format '"+r.wheres[e]+"' for route '"+r.name+"'.");return encodeURI(null!=(i=t[e])?i:"").replace(/%7C/g,"|").replace(/%25/g,"%").replace(/\$/g,"%24")}).replace(this.config.absolute?/(\.[^/]+?)(\/\/)/:/(^)(\/\/)/,"$1/").replace(/\/+$/,""):this.template},r(t,[{key:"template",get:function(){var t=(this.origin+"/"+this.definition.uri).replace(/\/+$/,"");return""===t?"/":t}},{key:"origin",get:function(){return this.config.absolute?this.definition.domain?""+this.config.url.match(/^\w+:\/\//)[0]+this.definition.domain+(this.config.port?":"+this.config.port:""):this.config.url:""}},{key:"parameterSegments",get:function(){var t,r;return null!=(t=null==(r=this.template.match(/{[^}?]+\??}/g))?void 0:r.map(function(t){return{name:t.replace(/{|\??}/g,""),required:!/\?}$/.test(t)}}))?t:[]}}])}(),F=/*#__PURE__*/function(t){function e(r,e,o,i){var u;if(void 0===o&&(o=!0),(u=t.call(this)||this).t=null!=i?i:"undefined"!=typeof Ziggy?Ziggy:null==globalThis?void 0:globalThis.Ziggy,u.t=n({},u.t,{absolute:o}),r){if(!u.t.routes[r])throw new Error("Ziggy error: route '"+r+"' is not in the route list.");u.i=new P(r,u.t.routes[r],u.t),u.u=u.l(e)}return u}var o,u;u=t,(o=e).prototype=Object.create(u.prototype),o.prototype.constructor=o,i(o,u);var f=e.prototype;return f.toString=function(){var t=this,r=Object.keys(this.u).filter(function(r){return!t.i.parameterSegments.some(function(t){return t.name===r})}).filter(function(t){return"_query"!==t}).reduce(function(r,e){var o;return n({},r,((o={})[e]=t.u[e],o))},{});return this.i.compile(this.u)+function(t,r){var n,e=t,o=function(t){if(!t)return S;if(null!=t.encoder&&"function"!=typeof t.encoder)throw new TypeError("Encoder has to be a function.");var r=t.charset||S.charset;if(void 0!==t.charset&&"utf-8"!==t.charset&&"iso-8859-1"!==t.charset)throw new TypeError("The charset option must be either utf-8, iso-8859-1, or undefined");var n=s.default;if(void 0!==t.format){if(!h.call(s.formatters,t.format))throw new TypeError("Unknown format option provided.");n=t.format}var e=s.formatters[n],o=S.filter;return("function"==typeof t.filter||m(t.filter))&&(o=t.filter),{addQueryPrefix:"boolean"==typeof t.addQueryPrefix?t.addQueryPrefix:S.addQueryPrefix,allowDots:void 0===t.allowDots?S.allowDots:!!t.allowDots,charset:r,charsetSentinel:"boolean"==typeof t.charsetSentinel?t.charsetSentinel:S.charsetSentinel,delimiter:void 0===t.delimiter?S.delimiter:t.delimiter,encode:"boolean"==typeof t.encode?t.encode:S.encode,encoder:"function"==typeof t.encoder?t.encoder:S.encoder,encodeValuesOnly:"boolean"==typeof t.encodeValuesOnly?t.encodeValuesOnly:S.encodeValuesOnly,filter:o,format:n,formatter:e,serializeDate:"function"==typeof t.serializeDate?t.serializeDate:S.serializeDate,skipNulls:"boolean"==typeof t.skipNulls?t.skipNulls:S.skipNulls,sort:"function"==typeof t.sort?t.sort:null,strictNullHandling:"boolean"==typeof t.strictNullHandling?t.strictNullHandling:S.strictNullHandling}}(r);"function"==typeof o.filter?e=(0,o.filter)("",e):m(o.filter)&&(n=o.filter);var i=[];if("object"!=typeof e||null===e)return"";var u=g[r&&r.arrayFormat in g?r.arrayFormat:r&&"indices"in r?r.indices?"indices":"repeat":"indices"];n||(n=Object.keys(e)),o.sort&&n.sort(o.sort);for(var f=0;f<n.length;++f){var a=n[f];o.skipNulls&&null===e[a]||O(i,k(e[a],a,u,o.strictNullHandling,o.skipNulls,o.encode?o.encoder:null,o.filter,o.sort,o.allowDots,o.serializeDate,o.format,o.formatter,o.encodeValuesOnly,o.charset))}var c=i.join(o.delimiter),l=!0===o.addQueryPrefix?"?":"";return o.charsetSentinel&&(l+="iso-8859-1"===o.charset?"utf8=%26%2310003%3B&":"utf8=%E2%9C%93&"),c.length>0?l+c:""}(n({},r,this.u._query),{addQueryPrefix:!0,arrayFormat:"indices",encodeValuesOnly:!0,skipNulls:!0,encoder:function(t,r){return"boolean"==typeof t?Number(t):r(t)}})},f.v=function(t){var r=this;t?this.t.absolute&&t.startsWith("../../index.html")&&(t=this.p().host+t):t=this.h();var e={},o=Object.entries(this.t.routes).find(function(n){return e=new P(n[0],n[1],r.t).matchesUrl(t)})||[void 0,void 0];return n({name:o[0]},e,{route:o[1]})},f.h=function(){var t=this.p(),r=t.pathname,n=t.search;return(this.t.absolute?t.host+r:r.replace(this.t.url.replace(/^\w*:\/\/[^/]+/,""),"").replace(/^\/+/,"/"))+n},f.current=function(t,r){var e=this.v(),o=e.name,i=e.params,u=e.query,f=e.route;if(!t)return o;var a=new RegExp("^"+t.replace(/\./g,"\\.").replace(/\*/g,".*")+"$").test(o);if([null,void 0].includes(r)||!a)return a;var c=new P(o,f,this.t);r=this.l(r,c);var l=n({},i,u);if(Object.values(r).every(function(t){return!t})&&!Object.values(l).some(function(t){return void 0!==t}))return!0;var s=function(t,r){return Object.entries(t).every(function(t){var n=t[0],e=t[1];return Array.isArray(e)&&Array.isArray(r[n])?e.every(function(t){return r[n].includes(t)}):"object"==typeof e&&"object"==typeof r[n]&&null!==e&&null!==r[n]?s(e,r[n]):r[n]==e})};return s(r,l)},f.p=function(){var t,r,n,e,o,i,u="undefined"!=typeof window?window.location:{},f=u.host,a=u.pathname,c=u.search;return{host:null!=(t=null==(r=this.t.location)?void 0:r.host)?t:void 0===f?"":f,pathname:null!=(n=null==(e=this.t.location)?void 0:e.pathname)?n:void 0===a?"":a,search:null!=(o=null==(i=this.t.location)?void 0:i.search)?o:void 0===c?"":c}},f.has=function(t){return this.t.routes.hasOwnProperty(t)},f.l=function(t,r){var e=this;void 0===t&&(t={}),void 0===r&&(r=this.i),null!=t||(t={}),t=["string","number"].includes(typeof t)?[t]:t;var o=r.parameterSegments.filter(function(t){return!e.t.defaults[t.name]});if(Array.isArray(t))t=t.reduce(function(t,r,e){var i,u;return n({},t,o[e]?((i={})[o[e].name]=r,i):"object"==typeof r?r:((u={})[r]="",u))},{});else if(1===o.length&&!t[o[0].name]&&(t.hasOwnProperty(Object.values(r.bindings)[0])||t.hasOwnProperty("id"))){var i;(i={})[o[0].name]=t,t=i}return n({},this.m(r),this.j(t,r))},f.m=function(t){var r=this;return t.parameterSegments.filter(function(t){return r.t.defaults[t.name]}).reduce(function(t,e,o){var i,u=e.name;return n({},t,((i={})[u]=r.t.defaults[u],i))},{})},f.j=function(t,r){var e=r.bindings,o=r.parameterSegments;return Object.entries(t).reduce(function(t,r){var i,u,f=r[0],a=r[1];if(!a||"object"!=typeof a||Array.isArray(a)||!o.some(function(t){return t.name===f}))return n({},t,((u={})[f]=a,u));if(!a.hasOwnProperty(e[f])){if(!a.hasOwnProperty("id"))throw new Error("Ziggy error: object passed as '"+f+"' parameter is missing route model binding key '"+e[f]+"'.");e[f]="id"}return n({},t,((i={})[f]=a[e[f]],i))},{})},f.valueOf=function(){return this.toString()},r(e,[{key:"params",get:function(){var t=this.v();return n({},t.params,t.query)}},{key:"routeParams",get:function(){return this.v().params}},{key:"queryParams",get:function(){return this.v().query}}])}(/*#__PURE__*/f(String));return function(t,r,n,e){var o=new F(t,r,n,e);return t?o.toString():o}});
+</script>    <link rel="preload" as="style" href="../../build/assets/app-Cq7E6EG6.css" /><link rel="modulepreload" href="../../build/assets/app-XqlMA_nN.js" /><link rel="stylesheet" href="../../build/assets/app-Cq7E6EG6.css" data-navigate-track="reload" /><script type="module" src="../../build/assets/app-XqlMA_nN.js" data-navigate-track="reload"></script>    <meta name="description" content="AI prompt templates for API integrations. Connect and work with external services and APIs." inertia>
+<meta name="keywords" content="API integration prompts, third-party API templates, integration prompts" inertia>
+<link rel="canonical" href="api-integration.html" inertia>
+<meta property="og:title" content="API Integration Prompts | AI Templates for Third-Party APIs" inertia>
+<meta property="og:description" content="AI prompt templates for API integrations. Connect and work with external services and APIs." inertia>
+<meta property="og:type" content="article" inertia>
+<meta property="og:url" content="https://promptoptimizer.tools/prompts/development/api-integration" inertia>
+<meta property="og:site_name" content="Prompt Optimizer" inertia>
+<meta name="twitter:card" content="summary_large_image" inertia>
+<meta name="twitter:title" content="API Integration Prompts | AI Templates for Third-Party APIs" inertia>
+<meta name="twitter:description" content="AI prompt templates for API integrations. Connect and work with external services and APIs." inertia>
+<meta name="twitter:site" content="@promptoptimizer" inertia>
+<title inertia>API Integration Prompts | AI Templates for Third-Party APIs - Prompt Optimizer</title>
+    <!-- Google Analytics (Production Only) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-G3R7DSECZG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-G3R7DSECZG');
+    </script>
+    
+    <!-- Google AdSense (Production Only) -->
+        <script async src="../../../pagead2.googlesyndication.com/pagead/js/fa81d.txt?client=ca-pub-7318220345640187"
+        crossorigin="anonymous"></script>
+    </head>
+
+<body class="font-sans antialiased">
+    <div id="app" data-page="{&quot;component&quot;:&quot;Prompts/Show&quot;,&quot;props&quot;:{&quot;errors&quot;:{},&quot;hasBlogPosts&quot;:true,&quot;ziggy&quot;:{&quot;url&quot;:&quot;https://promptoptimizer.tools&quot;,&quot;port&quot;:null,&quot;defaults&quot;:[],&quot;routes&quot;:{&quot;filament.exports.download&quot;:{&quot;uri&quot;:&quot;filament/exports/{export}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;export&quot;],&quot;bindings&quot;:{&quot;export&quot;:&quot;id&quot;}},&quot;filament.imports.failed-rows.download&quot;:{&quot;uri&quot;:&quot;filament/imports/{import}/failed-rows/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;import&quot;],&quot;bindings&quot;:{&quot;import&quot;:&quot;id&quot;}},&quot;filament.admin.auth.login&quot;:{&quot;uri&quot;:&quot;admin/login&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.auth.logout&quot;:{&quot;uri&quot;:&quot;admin/logout&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;filament.admin.pages.dashboard&quot;:{&quot;uri&quot;:&quot;admin&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.pages.system-logs&quot;:{&quot;uri&quot;:&quot;admin/system-logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.index&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.create&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.edit&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.blog-generation-logs.index&quot;:{&quot;uri&quot;:&quot;admin/blog-generation-logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-generation-logs.view&quot;:{&quot;uri&quot;:&quot;admin/blog-generation-logs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.blog-topics.index&quot;:{&quot;uri&quot;:&quot;admin/blog-topics&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-topics.create&quot;:{&quot;uri&quot;:&quot;admin/blog-topics/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-topics.edit&quot;:{&quot;uri&quot;:&quot;admin/blog-topics/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.failed-jobs.index&quot;:{&quot;uri&quot;:&quot;admin/failed-jobs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.failed-jobs.view&quot;:{&quot;uri&quot;:&quot;admin/failed-jobs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.feedback.index&quot;:{&quot;uri&quot;:&quot;admin/feedback&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.feedback.create&quot;:{&quot;uri&quot;:&quot;admin/feedback/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.feedback.edit&quot;:{&quot;uri&quot;:&quot;admin/feedback/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.posts.index&quot;:{&quot;uri&quot;:&quot;admin/posts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.posts.create&quot;:{&quot;uri&quot;:&quot;admin/posts/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.posts.edit&quot;:{&quot;uri&quot;:&quot;admin/posts/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.prompt-optimizations.index&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.prompt-optimizations.create&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.prompt-optimizations.edit&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.queued-jobs.index&quot;:{&quot;uri&quot;:&quot;admin/queued-jobs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.queued-jobs.view&quot;:{&quot;uri&quot;:&quot;admin/queued-jobs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.usage-trackings.index&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.usage-trackings.create&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.usage-trackings.edit&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.users.index&quot;:{&quot;uri&quot;:&quot;admin/users&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.users.create&quot;:{&quot;uri&quot;:&quot;admin/users/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.users.edit&quot;:{&quot;uri&quot;:&quot;admin/users/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;livewire.upload-file&quot;:{&quot;uri&quot;:&quot;livewire/upload-file&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;livewire.preview-file&quot;:{&quot;uri&quot;:&quot;livewire/preview-file/{filename}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;filename&quot;]},&quot;log-viewer.hosts&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/hosts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders.request-download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/download/request&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.folders.clear-cache&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/clear-cache&quot;,&quot;methods&quot;:[&quot;POST&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.folders.delete&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}&quot;,&quot;methods&quot;:[&quot;DELETE&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.files&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.files.request-download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/download/request&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.clear-cache&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/clear-cache&quot;,&quot;methods&quot;:[&quot;POST&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.delete&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}&quot;,&quot;methods&quot;:[&quot;DELETE&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.clear-cache-all&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/clear-cache-all&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;log-viewer.files.delete-multiple-files&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/delete-multiple-files&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;log-viewer.logs&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders.download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.files.download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.index&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/{view?}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;view&quot;:&quot;(.*)&quot;},&quot;parameters&quot;:[&quot;view&quot;]},&quot;api.optimize-prompt&quot;:{&quot;uri&quot;:&quot;api/optimize-prompt&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;api.generate-questions&quot;:{&quot;uri&quot;:&quot;api/generate-questions&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;prompt.usage-stats&quot;:{&quot;uri&quot;:&quot;api/usage-stats&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;api.feedback&quot;:{&quot;uri&quot;:&quot;api/feedback&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;home&quot;:{&quot;uri&quot;:&quot;/&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;prompt.optimize&quot;:{&quot;uri&quot;:&quot;optimize&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;prompt.questions&quot;:{&quot;uri&quot;:&quot;questions&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;admin.analytics&quot;:{&quot;uri&quot;:&quot;api/analytics&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;examples&quot;:{&quot;uri&quot;:&quot;examples&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;guide&quot;:{&quot;uri&quot;:&quot;guide&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;history&quot;:{&quot;uri&quot;:&quot;history&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;privacy&quot;:{&quot;uri&quot;:&quot;privacy&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;terms&quot;:{&quot;uri&quot;:&quot;terms&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;about&quot;:{&quot;uri&quot;:&quot;about&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;blog.index&quot;:{&quot;uri&quot;:&quot;blog&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;blog.preview&quot;:{&quot;uri&quot;:&quot;blog/preview/{token}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;token&quot;]},&quot;blog.show&quot;:{&quot;uri&quot;:&quot;blog/{slug}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;slug&quot;:&quot;^(?!images).*$&quot;},&quot;parameters&quot;:[&quot;slug&quot;]},&quot;prompts.index&quot;:{&quot;uri&quot;:&quot;prompts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;prompts.category&quot;:{&quot;uri&quot;:&quot;prompts/{category}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;category&quot;]},&quot;prompts.show&quot;:{&quot;uri&quot;:&quot;prompts/{category}/{template}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;category&quot;,&quot;template&quot;]},&quot;sitemap&quot;:{&quot;uri&quot;:&quot;sitemap.xml&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;storage.local&quot;:{&quot;uri&quot;:&quot;storage/{path}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;path&quot;:&quot;.*&quot;},&quot;parameters&quot;:[&quot;path&quot;]},&quot;livewire.update&quot;:{&quot;uri&quot;:&quot;livewire/update&quot;,&quot;methods&quot;:[&quot;POST&quot;]}},&quot;location&quot;:&quot;https://promptoptimizer.tools/prompts/development/api-integration&quot;},&quot;category&quot;:{&quot;slug&quot;:&quot;development&quot;,&quot;name&quot;:&quot;Development&quot;},&quot;template&quot;:{&quot;slug&quot;:&quot;api-integration&quot;,&quot;title&quot;:&quot;API Integration Prompt Templates&quot;,&quot;meta_title&quot;:&quot;API Integration Prompts | AI Templates for Third-Party APIs&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for API integrations. Connect and work with external services and APIs.&quot;,&quot;keywords&quot;:[&quot;API integration prompts&quot;,&quot;third-party API templates&quot;,&quot;integration prompts&quot;],&quot;overview&quot;:&quot;Integrating third-party APIs connects your application to external services, payments, email, analytics, and more. These prompts help you build solid integrations that handle authentication, rate limits, errors, and data transformation. The goal is integrations that work reliably in production, not just in happy-path testing.&quot;,&quot;best_practices&quot;:[&quot;Specify the API you&#39;re integrating (with version if relevant) for accurate implementation details&quot;,&quot;Include your authentication method and any SDK/library preferences&quot;,&quot;Describe your error handling requirements, retries, fallbacks, user notifications&quot;,&quot;Mention rate limits and how you plan to handle them&quot;,&quot;Include data transformation needs, how API data maps to your domain models&quot;],&quot;prompts&quot;:[{&quot;name&quot;:&quot;API Client Implementation&quot;,&quot;template&quot;:&quot;Create an API client for this service:\n\n**API:**\n- Service: [API NAME]\n- Base URL: [ENDPOINT]\n- Documentation: [LINK IF AVAILABLE]\n\n**Authentication:**\n- Method: [API KEY / OAUTH / JWT / etc.]\n- Token location: [HEADER / QUERY / BODY]\n\n**Operations needed:**\n- [OPERATION 1 - e.g. list users]\n- [OPERATION 2 - e.g. create payment]\n\n**Requirements:**\n- Language: [LANGUAGE]\n- Error handling: [RETRY STRATEGY]\n- Rate limiting: [LIMITS IF KNOWN]\n- Logging: [WHAT TO LOG]\n\n**Provide:**\n1. API client class/module\n2. Request/response types\n3. Error handling\n4. Usage examples&quot;,&quot;example_input&quot;:&quot;API: Stripe Payments API\nAuth: API key in Authorization header (Bearer)\nOperations: Create customer, create payment intent, list payments\nLanguage: TypeScript\nError handling: Retry on 5xx and rate limits, throw on 4xx\nRate limiting: 100 requests/second\nLogging: Log request/response for debugging&quot;,&quot;example_output&quot;:&quot;## Stripe API Client\n\n```typescript\n// stripe-client.ts\nimport Stripe from &#39;stripe&#39;;\n\n// Types\nexport interface CreateCustomerInput {\n email: string;\n name?: string;\n metadata?: Record&lt;string, string&gt;;\n}\n\nexport interface CreatePaymentIntentInput {\n amount: number; // in cents\n currency: string;\n customerId: string;\n metadata?: Record&lt;string, string&gt;;\n}\n\nexport interface PaymentListOptions {\n customerId?: string;\n limit?: number;\n startingAfter?: string;\n}\n\n// Client configuration\ninterface StripeClientConfig {\n apiKey: string;\n maxRetries?: number;\n timeout?: number;\n logRequests?: boolean;\n}\n\nexport class StripeClient {\n private stripe: Stripe;\n private config: Required&lt;StripeClientConfig&gt;;\n private logger: Console;\n\n constructor(config: StripeClientConfig) {\n this.config = {\n maxRetries: 3,\n timeout: 30000,\n logRequests: false...config,\n };\n\n this.stripe = new Stripe(config.apiKey, {\n apiVersion: &#39;2023-10-16&#39;,\n maxNetworkRetries: this.config.maxRetries,\n timeout: this.config.timeout,\n });\n\n this.logger = console;\n }\n\n // ==================== CUSTOMERS ====================\n\n async createCustomer(input: CreateCustomerInput): Promise&lt;Stripe.Customer&gt; {\n this.logRequest(&#39;createCustomer&#39;, input);\n\n try {\n const customer = await this.stripe.customers.create({\n email: input.email,\n name: input.name,\n metadata: input.metadata,\n });\n\n this.logResponse(&#39;createCustomer&#39;, customer);\n return customer;\n } catch (error) {\n throw this.handleError(&#39;createCustomer&#39;, error);\n }\n }\n\n async getCustomer(customerId: string): Promise&lt;Stripe.Customer | null&gt; {\n this.logRequest(&#39;getCustomer&#39;, { customerId });\n\n try {\n const customer = await this.stripe.customers.retrieve(customerId);\n \n if (customer.deleted) {\n return null;\n }\n \n this.logResponse(&#39;getCustomer&#39;, customer);\n return customer as Stripe.Customer;\n } catch (error) {\n if (this.isNotFoundError(error)) {\n return null;\n }\n throw this.handleError(&#39;getCustomer&#39;, error);\n }\n }\n\n // ==================== PAYMENT INTENTS ====================\n\n async createPaymentIntent(\n input: CreatePaymentIntentInput\n ): Promise&lt;Stripe.PaymentIntent&gt; {\n this.logRequest(&#39;createPaymentIntent&#39;, input);\n\n try {\n const paymentIntent = await this.stripe.paymentIntents.create({\n amount: input.amount,\n currency: input.currency,\n customer: input.customerId,\n metadata: input.metadata,\n automatic_payment_methods: {\n enabled: true,\n },\n });\n\n this.logResponse(&#39;createPaymentIntent&#39;, paymentIntent);\n return paymentIntent;\n } catch (error) {\n throw this.handleError(&#39;createPaymentIntent&#39;, error);\n }\n }\n\n async confirmPaymentIntent(\n paymentIntentId: string,\n paymentMethodId: string\n ): Promise&lt;Stripe.PaymentIntent&gt; {\n this.logRequest(&#39;confirmPaymentIntent&#39;, { paymentIntentId, paymentMethodId });\n\n try {\n const paymentIntent = await this.stripe.paymentIntents.confirm(\n paymentIntentId,\n {\n payment_method: paymentMethodId,\n }\n );\n\n this.logResponse(&#39;confirmPaymentIntent&#39;, paymentIntent);\n return paymentIntent;\n } catch (error) {\n throw this.handleError(&#39;confirmPaymentIntent&#39;, error);\n }\n }\n\n // ==================== PAYMENTS LIST ====================\n\n async listPayments(\n options: PaymentListOptions = {}\n ): Promise&lt;Stripe.ApiList&lt;Stripe.PaymentIntent&gt;&gt; {\n this.logRequest(&#39;listPayments&#39;, options);\n\n try {\n const payments = await this.stripe.paymentIntents.list({\n customer: options.customerId,\n limit: options.limit || 10,\n starting_after: options.startingAfter,\n });\n\n this.logResponse(&#39;listPayments&#39;, { count: payments.data.length });\n return payments;\n } catch (error) {\n throw this.handleError(&#39;listPayments&#39;, error);\n }\n }\n\n // ==================== ERROR HANDLING ====================\n\n private handleError(operation: string, error: unknown): StripeApiError {\n if (error instanceof Stripe.errors.StripeError) {\n const apiError = new StripeApiError(\n error.message,\n error.code || &#39;unknown&#39;,\n error.statusCode || 500,\n operation\n );\n\n this.logger.error(&#39;Stripe API error&#39;, {\n operation,\n code: error.code,\n statusCode: error.statusCode,\n message: error.message,\n requestId: error.requestId,\n });\n\n return apiError;\n }\n\n // Unknown error\n this.logger.error(&#39;Unknown Stripe error&#39;, { operation, error });\n return new StripeApiError(\n &#39;An unexpected error occurred&#39;,\n &#39;unknown_error&#39;,\n 500,\n operation\n );\n }\n\n private isNotFoundError(error: unknown): boolean {\n return (\n error instanceof Stripe.errors.StripeError &amp;&amp;\n error.statusCode === 404\n );\n }\n\n // ==================== LOGGING ====================\n\n private logRequest(operation: string, params: unknown): void {\n if (this.config.logRequests) {\n this.logger.debug(`Stripe ${operation} request`, {\n operation,\n params: this.sanitizeForLogging(params),\n });\n }\n }\n\n private logResponse(operation: string, response: unknown): void {\n if (this.config.logRequests) {\n this.logger.debug(`Stripe ${operation} response`, {\n operation,\n response: this.sanitizeForLogging(response),\n });\n }\n }\n\n private sanitizeForLogging(data: unknown): unknown {\n // Remove sensitive fields from logs\n if (typeof data =%3d%3d.html &#39;object&#39; &amp;&amp; data !== null) {\n const sanitized = {...data } as Record&lt;string, unknown&gt;;\n delete sanitized.client_secret;\n return sanitized;\n }\n return data;\n }\n}\n\n// Custom error class\nexport class StripeApiError extends Error {\n constructor(\n message: string,\n public code: string,\n public statusCode: number,\n public operation: string\n ) {\n super(message);\n this.name = &#39;StripeApiError&#39;;\n }\n\n isRetryable(): boolean {\n return this.statusCode &gt;= 500 || this.code === &#39;rate_limit&#39;;\n }\n}\n```\n\n### Usage Example\n\n```typescript\nimport { StripeClient, StripeApiError } from &#39;./stripe-client&#39;;\n\nconst stripe = new StripeClient({\n apiKey: process.env.STRIPE_SECRET_KEY!,\n logRequests: process.env.NODE_ENV === &#39;development&#39;,\n});\n\n// Create customer and payment\nasync function processPayment(email: string, amount: number) {\n try {\n // Create or get customer\n const customer = await stripe.createCustomer({ email });\n\n // Create payment intent\n const paymentIntent = await stripe.createPaymentIntent({\n amount: amount * 100, // Convert to cents\n currency: &#39;usd&#39;,\n customerId: customer.id,\n metadata: { orderId: &#39;order_123&#39; },\n });\n\n return {\n clientSecret: paymentIntent.client_secret,\n paymentIntentId: paymentIntent.id,\n };\n } catch (error) {\n if (error instanceof StripeApiError) {\n if (error.code === &#39;card_declined&#39;) {\n throw new PaymentDeclinedError(error.message);\n }\n }\n throw error;\n }\n}\n```&quot;,&quot;when_to_use&quot;:&quot;When integrating with external APIs, building SDK wrappers, or creating reusable API clients&quot;,&quot;pro_tips&quot;:[&quot;Use the official SDK when available, it handles auth, retries, and serialization correctly&quot;,&quot;Wrap SDK errors in your own error types for consistent error handling across your app&quot;]},{&quot;name&quot;:&quot;Webhook Handler&quot;,&quot;template&quot;:&quot;Create a webhook handler for this service:\n\n**Service:** [API NAME]\n**Events to handle:**\n- [EVENT 1 - e.g. payment.completed]\n- [EVENT 2 - e.g. subscription.cancelled]\n\n**Verification:**\n- Method: [SIGNATURE / SECRET / NONE]\n- Header: [WHERE SIGNATURE IS]\n\n**Requirements:**\n- Framework: [EXPRESS / FASTAPI / etc.]\n- Idempotency: [HOW TO HANDLE DUPLICATES]\n- Error handling: [WHAT HAPPENS ON FAILURE]\n\n**Provide:**\n1. Webhook endpoint\n2. Signature verification\n3. Event routing\n4. Idempotency handling\n5. Error responses&quot;,&quot;example_input&quot;:&quot;Service: Stripe\nEvents: payment_intent.succeeded, payment_intent.failed, customer.subscription.deleted\nVerification: Signature in Stripe-Signature header\nFramework: Express.js\nIdempotency: Store processed event IDs in Redis (24h TTL)\nError handling: Return 200 to Stripe, handle errors async&quot;,&quot;example_output&quot;:&quot;## Stripe Webhook Handler\n\n```typescript\n// webhook-handler.ts\nimport express, { Request, Response } from &#39;express&#39;;\nimport Stripe from &#39;stripe&#39;;\nimport { Redis } from &#39;ioredis&#39;;\n\nconst stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);\nconst redis = new Redis(process.env.REDIS_URL!);\nconst WEBHOOK_SECRET = process.env.STRIPE_WEBHOOK_SECRET!;\n\n// Important: Use raw body for signature verification\nconst router = express.Router();\n\nrouter.post(\n &#39;/webhooks/stripe&#39;,\n express.raw({ type: &#39;application/json&#39; }),\n async (req: Request, res: Response) =&gt; {\n const signature = req.headers[&#39;stripe-signature&#39;] as string;\n\n // 1. Verify signature\n let event: Stripe.Event;\n try {\n event = stripe.webhooks.constructEvent(\n req.body,\n signature,\n WEBHOOK_SECRET\n );\n } catch (err) {\n console.error(&#39;Webhook signature verification failed:&#39;, err);\n return res.status(400).send(&#39;Invalid signature&#39;);\n }\n\n // 2. Check idempotency (prevent duplicate processing)\n const idempotencyKey = `webhook:${event.id}`;\n const alreadyProcessed = await redis.get(idempotencyKey);\n \n if (alreadyProcessed) {\n console.log(`Webhook ${event.id} already processed, skipping`);\n return res.status(200).json({ received: true, duplicate: true });\n }\n\n // 3. Mark as processing (with short TTL in case of crash)\n await redis.setex(idempotencyKey, 60, &#39;processing&#39;);\n\n // 4. Handle event (async - don&#39;t block response)\n // Always return 200 to Stripe quickly, process async\n handleWebhookEvent(event)\n.then(async () =&gt; {\n // Mark as completed with 24h TTL\n await redis.setex(idempotencyKey, 86400, &#39;completed&#39;);\n })\n.catch(async (error) =&gt; {\n console.error(`Error processing webhook ${event.id}:`, error);\n // Remove idempotency key so it can be retried\n await redis.del(idempotencyKey);\n // Alert on-call\n await alertWebhookFailure(event, error);\n });\n\n // 5. Respond immediately\n return res.status(200).json({ received: true });\n }\n);\n\n// Event handler router\nasync function handleWebhookEvent(event: Stripe.Event): Promise&lt;void&gt; {\n console.log(`Processing webhook: ${event.type} (${event.id})`);\n\n switch (event.type) {\n case &#39;payment_intent.succeeded&#39;:\n await handlePaymentSucceeded(event.data.object as Stripe.PaymentIntent);\n break;\n\n case &#39;payment_intent.payment_failed&#39;:\n await handlePaymentFailed(event.data.object as Stripe.PaymentIntent);\n break;\n\n case &#39;customer.subscription.deleted&#39;:\n await handleSubscriptionCancelled(event.data.object as Stripe.Subscription);\n break;\n\n default:\n console.log(`Unhandled event type: ${event.type}`);\n }\n}\n\n// Individual event handlers\nasync function handlePaymentSucceeded(paymentIntent: Stripe.PaymentIntent): Promise&lt;void&gt; {\n const orderId = paymentIntent.metadata.orderId;\n \n if (!orderId) {\n console.warn(&#39;Payment succeeded but no orderId in metadata&#39;);\n return;\n }\n\n // Update order status\n await db.orders.update({\n where: { id: orderId },\n data: {\n status: &#39;paid&#39;,\n stripePaymentIntentId: paymentIntent.id,\n paidAt: new Date(),\n },\n });\n\n // Send confirmation email\n await emailService.sendOrderConfirmation(orderId);\n\n // Trigger fulfillment\n await fulfillmentService.initiate(orderId);\n\n console.log(`Order ${orderId} marked as paid`);\n}\n\nasync function handlePaymentFailed(paymentIntent: Stripe.PaymentIntent): Promise&lt;void&gt; {\n const orderId = paymentIntent.metadata.orderId;\n \n if (!orderId) return;\n\n const lastError = paymentIntent.last_payment_error;\n\n await db.orders.update({\n where: { id: orderId },\n data: {\n status: &#39;payment_failed&#39;,\n paymentFailureReason: lastError?.message || &#39;Unknown error&#39;,\n },\n });\n\n // Notify customer\n await emailService.sendPaymentFailedEmail(orderId, lastError?.message);\n\n console.log(`Order ${orderId} payment failed: ${lastError?.message}`);\n}\n\nasync function handleSubscriptionCancelled(subscription: Stripe.Subscription): Promise&lt;void&gt; {\n const userId = subscription.metadata.userId;\n \n if (!userId) {\n console.warn(&#39;Subscription cancelled but no userId in metadata&#39;);\n return;\n }\n\n // Update user subscription status\n await db.users.update({\n where: { id: userId },\n data: {\n subscriptionStatus: &#39;cancelled&#39;,\n subscriptionEndDate: new Date(subscription.current_period_end * 1000),\n },\n });\n\n // Send cancellation email\n await emailService.sendSubscriptionCancelledEmail(userId);\n\n console.log(`User ${userId} subscription cancelled`);\n}\n\n// Alerting for failed webhooks\nasync function alertWebhookFailure(event: Stripe.Event, error: Error): Promise&lt;void&gt; {\n await slack.send({\n channel: &#39;#alerts&#39;,\n text: `⚠️ Webhook processing failed\\nEvent: ${event.type}\\nID: ${event.id}\\nError: ${error.message}`,\n });\n}\n\nexport default router;\n```\n\n### Express App Setup\n\n```typescript\n// app.ts\nimport express from &#39;express&#39;;\nimport webhookRouter from &#39;./webhook-handler&#39;;\n\nconst app = express();\n\n// IMPORTANT: Webhook route must come BEFORE express.json() middleware\n// because it needs the raw body for signature verification\napp.use(&#39;/api&#39;, webhookRouter);\n\n// Regular JSON parsing for other routes\napp.use(express.json());\n\n//... other routes\n```\n\n### Testing Webhooks Locally\n\n```bash\n# Install Stripe CLI\nbrew install stripe/stripe-cli/stripe\n\n# Login\nstripe login\n\n# Forward webhooks to local server\nstripe listen --forward-to localhost:3000/api/webhooks/stripe\n\n# Trigger test events\nstripe trigger payment_intent.succeeded\n```&quot;,&quot;when_to_use&quot;:&quot;When receiving events from external services via webhooks, handling async notifications&quot;,&quot;pro_tips&quot;:[&quot;Always return 200 quickly and process async, webhook providers retry on timeouts&quot;,&quot;Store processed event IDs to handle duplicate deliveries (webhooks are at-least-once)&quot;]},{&quot;name&quot;:&quot;OAuth Integration&quot;,&quot;template&quot;:&quot;Implement OAuth authentication flow for this service:\n\n**Provider:** [GOOGLE / GITHUB / CUSTOM]\n**Flow type:** [AUTHORIZATION CODE / IMPLICIT / CLIENT CREDENTIALS]\n\n**Configuration:**\n- Client ID: [HOW TO OBTAIN]\n- Scopes needed: [PERMISSIONS REQUIRED]\n- Callback URL: [YOUR REDIRECT URI]\n\n**Requirements:**\n- Framework: [EXPRESS / NEXT.JS / etc.]\n- Token storage: [SESSION / DATABASE / etc.]\n- Refresh handling: [HOW TO REFRESH TOKENS]\n\n**Provide:**\n1. OAuth flow implementation\n2. Token management\n3. Protected route middleware\n4. User info fetching&quot;,&quot;example_input&quot;:&quot;Provider: GitHub\nFlow: Authorization Code with PKCE\nScopes: read:user, user:email\nFramework: Next.js 14 (App Router)\nToken storage: HTTP-only cookies + database\nRefresh: GitHub tokens don&#39;t expire, but need to handle revocation&quot;,&quot;example_output&quot;:&quot;## GitHub OAuth Implementation (Next.js 14)\n\n### Environment Setup\n\n```bash\n#.env.local\nGITHUB_CLIENT_ID=your_client_id\nGITHUB_CLIENT_SECRET=your_client_secret\nNEXTAUTH_URL=http://localhost:3000\nNEXTAUTH_SECRET=random_secret_at_least_32_chars\n```\n\n### Auth Configuration\n\n```typescript\n// lib/auth.ts\nimport { NextAuthOptions } from &#39;next-auth&#39;;\nimport GithubProvider from &#39;next-auth/providers/github&#39;;\nimport { PrismaAdapter } from &#39;@auth/prisma-adapter&#39;;\nimport { prisma } from &#39;./prisma&#39;;\n\nexport const authOptions: NextAuthOptions = {\n adapter: PrismaAdapter(prisma),\n providers: [\n GithubProvider({\n clientId: process.env.GITHUB_CLIENT_ID!,\n clientSecret: process.env.GITHUB_CLIENT_SECRET!,\n authorization: {\n params: {\n scope: &#39;read:user user:email&#39;,\n },\n },\n }),\n ],\n callbacks: {\n async jwt({ token, account, profile }) {\n // Initial sign in\n if (account) {\n token.accessToken = account.access_token;\n token.githubId = profile?.id;\n }\n return token;\n },\n async session({ session, token }) {\n // Add access token to session for API calls\n session.accessToken = token.accessToken as string;\n session.user.githubId = token.githubId as number;\n return session;\n },\n },\n pages: {\n signIn: &#39;/login&#39;,\n error: &#39;/auth/error&#39;,\n },\n session: {\n strategy: &#39;jwt&#39;,\n maxAge: 30 * 24 * 60 * 60, // 30 days\n },\n};\n```\n\n### API Route Handler\n\n```typescript\n// app/api/auth/[...nextauth]/route.ts\nimport NextAuth from &#39;next-auth&#39;;\nimport { authOptions } from &#39;@/lib/auth&#39;;\n\nconst handler = NextAuth(authOptions);\nexport { handler as GET, handler as POST };\n```\n\n### Session Types\n\n```typescript\n// types/next-auth.d.ts\nimport { DefaultSession } from &#39;next-auth&#39;;\n\ndeclare module &#39;next-auth&#39; {\n interface Session {\n accessToken: string;\n user: {\n githubId: number;\n } &amp; DefaultSession[&#39;user&#39;];\n }\n}\n\ndeclare module &#39;next-auth/jwt&#39; {\n interface JWT {\n accessToken?: string;\n githubId?: number;\n }\n}\n```\n\n### Server Component Usage\n\n```typescript\n// app/dashboard/page.tsx\nimport { getServerSession } from &#39;next-auth&#39;;\nimport { authOptions } from &#39;@/lib/auth&#39;;\nimport { redirect } from &#39;next/navigation&#39;;\n\nexport default async function DashboardPage() {\n const session = await getServerSession(authOptions);\n\n if (!session) {\n redirect(&#39;/login&#39;);\n }\n\n // Fetch user&#39;s GitHub repos using access token\n const repos = await fetchGitHubRepos(session.accessToken);\n\n return (\n &lt;div&gt;\n &lt;h1&gt;Welcome, {session.user.name}&lt;/h1&gt;\n &lt;p&gt;Your GitHub repos:&lt;/p&gt;\n &lt;ul&gt;\n {repos.map((repo) =&gt; (\n &lt;li key={repo.id}&gt;{repo.name}&lt;/li&gt;\n ))}\n &lt;/ul&gt;\n &lt;/div&gt;\n );\n}\n\nasync function fetchGitHubRepos(accessToken: string) {\n const response = await fetch(&#39;https://api.github.com/user/repos&#39;, {\n headers: {\n Authorization: `Bearer ${accessToken}`,\n Accept: &#39;application/vnd.github.v3+json&#39;,\n },\n next: { revalidate: 60 }, // Cache for 60 seconds\n });\n\n if (!response.ok) {\n throw new Error(&#39;Failed to fetch repos&#39;);\n }\n\n return response.json();\n}\n```\n\n### Client Component Usage\n\n```typescript\n// components/LoginButton.tsx\n&#39;use client&#39;;\n\nimport { signIn, signOut, useSession } from &#39;next-auth/react&#39;;\n\nexport function LoginButton() {\n const { data: session, status } = useSession();\n\n if (status === &#39;loading&#39;) {\n return &lt;button disabled&gt;Loading...&lt;/button&gt;;\n }\n\n if (session) {\n return (\n &lt;div className=\&quot;flex items-center gap-4\&quot;&gt;\n &lt;img\n src=%7bsession.user.html || &#39;&#39;}\n alt={session.user.name || &#39;&#39;}\n className=\&quot;w-8 h-8 rounded-full\&quot;\n /&gt;\n &lt;span&gt;{session.user.name}&lt;/span&gt;\n &lt;button onClick={() =&gt; signOut()}&gt;Sign out&lt;/button&gt;\n &lt;/div&gt;\n );\n }\n\n return (\n &lt;button onClick={() =&gt; signIn(&#39;github&#39;)}&gt;\n Sign in with GitHub\n &lt;/button&gt;\n );\n}\n```\n\n### Protected API Route\n\n```typescript\n// app/api/user/repos/route.ts\nimport { getServerSession } from &#39;next-auth&#39;;\nimport { authOptions } from &#39;@/lib/auth&#39;;\nimport { NextResponse } from &#39;next/server&#39;;\n\nexport async function GET() {\n const session = await getServerSession(authOptions);\n\n if (!session?.accessToken) {\n return NextResponse.json({ error: &#39;Unauthorized&#39; }, { status: 401 });\n }\n\n try {\n const response = await fetch(&#39;https://api.github.com/user/repos&#39;, {\n headers: {\n Authorization: `Bearer ${session.accessToken}`,\n },\n });\n\n if (!response.ok) {\n if (response.status === 401) {\n // Token might be revoked\n return NextResponse.json(\n { error: &#39;GitHub token invalid&#39; },\n { status: 401 }\n );\n }\n throw new Error(&#39;GitHub API error&#39;);\n }\n\n const repos = await response.json();\n return NextResponse.json(repos);\n } catch (error) {\n return NextResponse.json(\n { error: &#39;Failed to fetch repos&#39; },\n { status: 500 }\n );\n }\n}\n```\n\n### Token Revocation Handling\n\n```typescript\n// lib/github.ts\nexport async function checkTokenValidity(accessToken: string): Promise&lt;boolean&gt; {\n const response = await fetch(&#39;https://api.github.com/user&#39;, {\n headers: {\n Authorization: `Bearer ${accessToken}`,\n },\n });\n return response.ok;\n}\n\n// Middleware to check token on each request\nexport async function validateGitHubToken(\n accessToken: string\n): Promise&lt;boolean&gt; {\n const isValid = await checkTokenValidity(accessToken);\n \n if (!isValid) {\n // Token was revoked, sign user out\n // (handle this in your session callback)\n }\n \n return isValid;\n}\n```&quot;,&quot;when_to_use&quot;:&quot;When implementing &#39;Sign in with X&#39; functionality, accessing user data from external services&quot;,&quot;pro_tips&quot;:[&quot;Use NextAuth.js or similar libraries, OAuth has many security pitfalls if implemented from scratch&quot;,&quot;Always verify tokens haven&#39;t been revoked before making API calls with them&quot;]},{&quot;name&quot;:&quot;Rate Limit Handler&quot;,&quot;template&quot;:&quot;Implement rate limit handling for this API:\n\n**API:** [SERVICE NAME]\n**Rate limits:**\n- [LIMIT 1 - e.g. 100 requests/minute]\n- [LIMIT 2 - e.g. 1000 requests/day]\n\n**Headers returned:**\n- [HEADER 1 - e.g. X-RateLimit-Remaining]\n- [HEADER 2 - e.g. Retry-After]\n\n**Requirements:**\n- Respect limits proactively: [YES / NO]\n- Queuing strategy: [FIFO / PRIORITY / etc.]\n- Distributed: [SINGLE INSTANCE / MULTIPLE INSTANCES]\n\n**Provide:**\n1. Rate limiter implementation\n2. Request queue/throttling\n3. Retry logic\n4. Monitoring/alerting&quot;,&quot;example_input&quot;:&quot;API: OpenAI API\nLimits: 60 requests/minute, 90K tokens/minute\nHeaders: x-ratelimit-remaining-requests, x-ratelimit-reset-requests\nRequirements: Proactive limiting, priority queue (paid users first), distributed across 3 servers\nLanguage: TypeScript/Node.js&quot;,&quot;example_output&quot;:&quot;## OpenAI Rate Limit Handler\n\n```typescript\n// rate-limiter.ts\nimport { Redis } from &#39;ioredis&#39;;\nimport { EventEmitter } from &#39;events&#39;;\n\ninterface RateLimitConfig {\n requestsPerMinute: number;\n tokensPerMinute: number;\n redis: Redis;\n instanceId: string;\n}\n\ninterface QueuedRequest {\n id: string;\n priority: number; // Higher = more priority\n estimatedTokens: number;\n execute: () =&gt; Promise&lt;any&gt;;\n resolve: (value: any) =&gt; void;\n reject: (error: Error) =&gt; void;\n enqueuedAt: number;\n}\n\nexport class OpenAIRateLimiter extends EventEmitter {\n private config: RateLimitConfig;\n private queue: QueuedRequest[] = [];\n private processing = false;\n\n // Redis keys\n private readonly REQUEST_COUNT_KEY = &#39;openai:requests&#39;;\n private readonly TOKEN_COUNT_KEY = &#39;openai:tokens&#39;;\n\n constructor(config: RateLimitConfig) {\n super();\n this.config = {\n requestsPerMinute: 60,\n tokensPerMinute: 90000...config,\n };\n \n // Start queue processor\n this.processQueue();\n }\n\n /**\n * Queue a request to be executed respecting rate limits\n */\n async execute&lt;T&gt;(\n fn: () =&gt; Promise&lt;T&gt;,\n options: {\n priority?: number;\n estimatedTokens?: number;\n userId?: string;\n } = {}\n ): Promise&lt;T&gt; {\n const { priority = 5, estimatedTokens = 1000 } = options;\n\n return new Promise((resolve, reject) =&gt; {\n const request: QueuedRequest = {\n id: `${Date.now()}-${Math.random().toString(36).slice(2)}`,\n priority,\n estimatedTokens,\n execute: fn,\n resolve,\n reject,\n enqueuedAt: Date.now(),\n };\n\n // Insert by priority (higher priority = earlier in queue)\n const insertIndex = this.queue.findIndex(r =&gt; r.priority &lt; priority);\n if (insertIndex === -1) {\n this.queue.push(request);\n } else {\n this.queue.splice(insertIndex, 0, request);\n }\n\n this.emit(&#39;queued&#39;, { queueLength: this.queue.length, requestId: request.id });\n });\n }\n\n /**\n * Check if we can make a request now\n */\n private async canMakeRequest(estimatedTokens: number): Promise&lt;boolean&gt; {\n const multi = this.config.redis.multi();\n \n // Get current counts (sliding window)\n const now = Date.now();\n const windowStart = now - 60000; // 1 minute ago\n \n multi.zremrangebyscore(this.REQUEST_COUNT_KEY, &#39;-inf&#39;, windowStart);\n multi.zcard(this.REQUEST_COUNT_KEY);\n multi.zremrangebyscore(this.TOKEN_COUNT_KEY, &#39;-inf&#39;, windowStart);\n multi.zrangebyscore(this.TOKEN_COUNT_KEY, windowStart, &#39;+inf&#39;, &#39;WITHSCORES&#39;);\n\n const results = await multi.exec();\n const requestCount = results![1][1] as number;\n const tokenEntries = results![3][1] as string[];\n\n // Calculate token count from entries\n let tokenCount = 0;\n for (let i = 0; i &lt; tokenEntries.length; i += 2) {\n tokenCount += parseInt(tokenEntries[i]);\n }\n\n const canMakeRequest = \n requestCount &lt; this.config.requestsPerMinute &amp;&amp;\n tokenCount + estimatedTokens &lt;= this.config.tokensPerMinute;\n\n if (!canMakeRequest) {\n this.emit(&#39;rate-limited&#39;, {\n requestCount,\n tokenCount,\n requestLimit: this.config.requestsPerMinute,\n tokenLimit: this.config.tokensPerMinute,\n });\n }\n\n return canMakeRequest;\n }\n\n /**\n * Record a completed request\n */\n private async recordRequest(tokensUsed: number): Promise&lt;void&gt; {\n const now = Date.now();\n const multi = this.config.redis.multi();\n\n // Add to request count\n multi.zadd(this.REQUEST_COUNT_KEY, now, `${this.config.instanceId}:${now}`);\n multi.expire(this.REQUEST_COUNT_KEY, 120); // 2 min expiry\n\n // Add to token count\n multi.zadd(this.TOKEN_COUNT_KEY, now, `${tokensUsed}:${now}`);\n multi.expire(this.TOKEN_COUNT_KEY, 120);\n\n await multi.exec();\n }\n\n /**\n * Process queued requests\n */\n private async processQueue(): Promise&lt;void&gt; {\n while (true) {\n if (this.queue.length === 0) {\n await this.sleep(100);\n continue;\n }\n\n const request = this.queue[0];\n\n // Check if we can make request\n const canProceed = await this.canMakeRequest(request.estimatedTokens);\n\n if (!canProceed) {\n // Wait and retry\n await this.sleep(1000);\n continue;\n }\n\n // Remove from queue\n this.queue.shift();\n\n // Execute request\n try {\n const result = await this.executeWithRetry(request);\n request.resolve(result);\n } catch (error) {\n request.reject(error as Error);\n }\n }\n }\n\n /**\n * Execute request with retry on rate limit\n */\n private async executeWithRetry(request: QueuedRequest, attempt = 1): Promise&lt;any&gt; {\n try {\n const result = await request.execute();\n \n // Extract actual token usage from response\n const tokensUsed = result.usage?.total_tokens || request.estimatedTokens;\n await this.recordRequest(tokensUsed);\n\n this.emit(&#39;success&#39;, {\n requestId: request.id,\n tokensUsed,\n waitTime: Date.now() - request.enqueuedAt,\n });\n\n return result;\n } catch (error: any) {\n // Handle rate limit response\n if (error.status === 429) {\n const retryAfter = this.parseRetryAfter(error.headers);\n \n this.emit(&#39;rate-limit-hit&#39;, {\n requestId: request.id,\n retryAfter,\n attempt,\n });\n\n if (attempt &lt; 3) {\n await this.sleep(retryAfter * 1000);\n return this.executeWithRetry(request, attempt + 1);\n }\n }\n\n throw error;\n }\n }\n\n private parseRetryAfter(headers: any): number {\n // Try Retry-After header first\n const retryAfter = headers?.[&#39;retry-after&#39;];\n if (retryAfter) {\n return parseInt(retryAfter) || 60;\n }\n\n // Fall back to reset headers\n const resetRequests = headers?.[&#39;x-ratelimit-reset-requests&#39;];\n if (resetRequests) {\n // Parse \&quot;1m30s\&quot; format\n const match = resetRequests.match(/(\\d+)m?(\\d+)?s?/);\n if (match) {\n return (parseInt(match[1]) || 0) * 60 + (parseInt(match[2]) || 0);\n }\n }\n\n return 60; // Default 1 minute\n }\n\n private sleep(ms: number): Promise&lt;void&gt; {\n return new Promise(resolve =&gt; setTimeout(resolve, ms));\n }\n\n /**\n * Get current queue stats\n */\n getStats(): { queueLength: number; oldestWaitTime: number } {\n return {\n queueLength: this.queue.length,\n oldestWaitTime: this.queue.length &gt; 0 \n ? Date.now() - this.queue[0].enqueuedAt \n : 0,\n };\n }\n}\n```\n\n### Usage\n\n```typescript\nimport OpenAI from &#39;openai&#39;;\nimport { OpenAIRateLimiter } from &#39;./rate-limiter&#39;;\nimport { Redis } from &#39;ioredis&#39;;\n\nconst redis = new Redis(process.env.REDIS_URL!);\nconst openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });\n\nconst rateLimiter = new OpenAIRateLimiter({\n requestsPerMinute: 60,\n tokensPerMinute: 90000,\n redis,\n instanceId: process.env.INSTANCE_ID || &#39;default&#39;,\n});\n\n// Monitor rate limiter\nrateLimiter.on(&#39;rate-limited&#39;, (data) =&gt; {\n console.log(&#39;Approaching rate limit:&#39;, data);\n});\n\nrateLimiter.on(&#39;rate-limit-hit&#39;, (data) =&gt; {\n console.warn(&#39;Rate limit hit, retrying:&#39;, data);\n});\n\n// Use in application\nexport async function generateCompletion(\n prompt: string, \n userId: string,\n isPremium: boolean\n) {\n return rateLimiter.execute(\n () =&gt; openai.chat.completions.create({\n model: &#39;gpt-4&#39;,\n messages: [{ role: &#39;user&#39;, content: prompt }],\n }),\n {\n priority: isPremium ? 10 : 5, // Premium users get priority\n estimatedTokens: prompt.length / 4 + 500, // Rough estimate\n userId,\n }\n );\n}\n```&quot;,&quot;when_to_use&quot;:&quot;When integrating with APIs that have rate limits, especially when multiple instances share limits&quot;,&quot;pro_tips&quot;:[&quot;Use Redis for distributed rate limiting, in-memory counters don&#39;t work across instances&quot;,&quot;Estimate tokens conservatively, then track actual usage to refine estimates&quot;]}],&quot;common_mistakes&quot;:[&quot;Not handling rate limits, your integration breaks under load or gets blocked&quot;,&quot;Ignoring webhook signature verification, security vulnerability for spoofed events&quot;,&quot;Storing API keys in code instead of environment variables, security risk&quot;]},&quot;relatedTemplates&quot;:[{&quot;slug&quot;:&quot;code-review&quot;,&quot;title&quot;:&quot;Code Review Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for thorough code reviews. Get comprehensive feedback on code quality, security, and best practices.&quot;},{&quot;slug&quot;:&quot;debugging&quot;,&quot;title&quot;:&quot;Debugging Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for debugging code. Identify issues, understand errors, and find solutions faster.&quot;},{&quot;slug&quot;:&quot;code-documentation&quot;,&quot;title&quot;:&quot;Code Documentation Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for writing code documentation. Create clear comments, READMEs, and API docs.&quot;}],&quot;meta&quot;:{&quot;title&quot;:&quot;API Integration Prompts | AI Templates for Third-Party APIs&quot;,&quot;description&quot;:&quot;AI prompt templates for API integrations. Connect and work with external services and APIs.&quot;,&quot;keywords&quot;:&quot;API integration prompts, third-party API templates, integration prompts&quot;},&quot;structuredData&quot;:{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@graph&quot;:[{&quot;@type&quot;:&quot;HowTo&quot;,&quot;name&quot;:&quot;How to Use API Integration Prompt Templates&quot;,&quot;description&quot;:&quot;AI prompt templates for API integrations. Connect and work with external services and APIs.&quot;,&quot;step&quot;:[{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Choose a prompt template&quot;,&quot;text&quot;:&quot;Select a prompt template that matches your use case from the options below.&quot;},{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Customize the prompt&quot;,&quot;text&quot;:&quot;Replace the placeholder text with your specific details and context.&quot;},{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Use with AI&quot;,&quot;text&quot;:&quot;Copy the customized prompt and use it with ChatGPT, Claude, or your preferred AI assistant.&quot;}]},{&quot;@type&quot;:&quot;FAQPage&quot;,&quot;mainEntity&quot;:[{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;What are API Integration Prompt Templates?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;AI prompt templates for API integrations. Connect and work with external services and APIs.&quot;}},{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;How do I use these prompt templates?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Copy the prompt template, customize it with your specific details, and paste it into ChatGPT, Claude, or any other AI assistant.&quot;}},{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Can I modify these prompts?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Yes! These templates are starting points. Feel free to modify them to better suit your specific needs and context.&quot;}}]},{&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;name&quot;:&quot;Home&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;name&quot;:&quot;Prompt Templates&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:3,&quot;name&quot;:&quot;Development&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts/development&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:4,&quot;name&quot;:&quot;API Integration Prompt Templates&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts/development/api-integration&quot;}]}]}},&quot;url&quot;:&quot;/prompts/development/api-integration&quot;,&quot;version&quot;:&quot;4c9e5890c649374684b1786beb91f079&quot;,&quot;clearHistory&quot;:false,&quot;encryptHistory&quot;:false}"><!--[--><!----><div class="min-h-screen bg-base-100 flex flex-col" data-v-f2a8042b data-v-ee5441b4><header class="sticky top-0 z-40 bg-base-100/80 backdrop-blur-lg border-b border-base-content/[0.06]" data-v-ee5441b4><div class="container mx-auto max-w-5xl px-4 sm:px-6" data-v-ee5441b4><nav class="flex items-center justify-between h-14" data-v-ee5441b4><a class="flex items-center gap-2 group" href="../../index.html" data-v-ee5441b4><div class="w-7 h-7 rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center shadow-sm shadow-indigo-500/20 group-hover:shadow-md group-hover:shadow-indigo-500/25 transition-shadow duration-200" data-v-ee5441b4><svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" data-v-ee5441b4></path></svg></div><span class="text-sm font-semibold text-base-content" data-v-ee5441b4>Prompt Optimizer</span></a><div class="hidden sm:flex items-center gap-0.5" data-v-ee5441b4><a class="text-[13px] text-base-content/60 hover:text-base-content transition-colors duration-150 px-3 py-1.5 rounded-lg hover:bg-base-content/[0.04]" href="../../blog.html" data-v-ee5441b4> Blog </a><a class="text-[13px] text-base-content/60 hover:text-base-content transition-colors duration-150 px-3 py-1.5 rounded-lg hover:bg-base-content/[0.04]" href="../../prompts.html" data-v-ee5441b4> Prompts </a><!----><a href="https://www.buymeacoffee.com/promptoptimizer" target="_blank" rel="noopener noreferrer" class="text-[13px] text-base-content/40 hover:text-base-content/60 transition-colors duration-150 px-2 py-1.5" title="Buy me a coffee" data-v-ee5441b4><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" data-v-ee5441b4></path></svg></a><div class="w-px h-4 bg-base-content/10 mx-1" data-v-ee5441b4></div><button class="text-base-content/40 hover:text-base-content/70 transition-colors duration-150 p-1.5 rounded-lg hover:bg-base-content/[0.04] cursor-pointer" title="Switch to dark mode" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><circle cx="12" cy="12" r="5" data-v-ee5441b4></circle><line x1="12" y1="1" x2="12" y2="3" data-v-ee5441b4></line><line x1="12" y1="21" x2="12" y2="23" data-v-ee5441b4></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" data-v-ee5441b4></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" data-v-ee5441b4></line><line x1="1" y1="12" x2="3" y2="12" data-v-ee5441b4></line><line x1="21" y1="12" x2="23" y2="12" data-v-ee5441b4></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" data-v-ee5441b4></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" data-v-ee5441b4></line></svg></button></div><div class="flex items-center gap-1 sm:hidden" data-v-ee5441b4><button class="text-base-content/40 hover:text-base-content/70 transition-colors duration-150 p-2 rounded-lg cursor-pointer" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><circle cx="12" cy="12" r="5" data-v-ee5441b4></circle><line x1="12" y1="1" x2="12" y2="3" data-v-ee5441b4></line><line x1="12" y1="21" x2="12" y2="23" data-v-ee5441b4></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" data-v-ee5441b4></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" data-v-ee5441b4></line><line x1="1" y1="12" x2="3" y2="12" data-v-ee5441b4></line><line x1="21" y1="12" x2="23" y2="12" data-v-ee5441b4></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" data-v-ee5441b4></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" data-v-ee5441b4></line></svg></button><div class="dropdown dropdown-end" data-v-ee5441b4><label tabindex="0" class="p-2 rounded-lg text-base-content/40 hover:text-base-content/70 hover:bg-base-content/[0.04] cursor-pointer transition-colors duration-150" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" data-v-ee5441b4></path></svg></label><ul tabindex="0" class="dropdown-content menu p-1.5 shadow-lg bg-base-100 border border-base-content/[0.08] rounded-xl w-44 mt-2" data-v-ee5441b4><li data-v-ee5441b4><a class="text-sm py-2 rounded-lg" href="../../blog.html" data-v-ee5441b4>Blog</a></li><li data-v-ee5441b4><a class="text-sm py-2 rounded-lg" href="../../prompts.html" data-v-ee5441b4>Prompts</a></li><!----></ul></div></div></nav></div></header><main class="flex-grow" data-v-ee5441b4><!--[--><div class="bg-base-100" data-v-f2a8042b><div class="relative overflow-hidden" data-v-f2a8042b><div class="absolute inset-0 bg-gradient-to-b from-indigo-500/[0.03] via-transparent to-transparent pointer-events-none" data-v-f2a8042b></div><div class="container mx-auto px-4 sm:px-6 pt-12 pb-8 md:pt-16 md:pb-10 max-w-4xl relative" data-v-f2a8042b><nav class="flex items-center gap-1.5 text-xs text-base-content/40 mb-6 flex-wrap" data-v-f2a8042b><a class="hover:text-indigo-500 transition-colors" href="../../index.html" data-v-f2a8042b>Home</a><span data-v-f2a8042b>/</span><a class="hover:text-indigo-500 transition-colors" href="../../prompts.html" data-v-f2a8042b>Prompt Templates</a><span data-v-f2a8042b>/</span><a class="hover:text-indigo-500 transition-colors" href="../development.html" data-v-f2a8042b>Development</a><span data-v-f2a8042b>/</span><span class="text-base-content/60" data-v-f2a8042b>API Integration Prompt Templates</span></nav><h1 class="text-2xl md:text-3xl font-bold text-base-content tracking-tight mb-3" data-v-f2a8042b>API Integration Prompt Templates</h1><p class="text-sm text-base-content/50 max-w-2xl" data-v-f2a8042b>AI prompt templates for API integrations. Connect and work with external services and APIs.</p></div></div><div class="container mx-auto px-4 sm:px-6 pb-12 max-w-4xl" data-v-f2a8042b><div class="space-y-10" data-v-f2a8042b><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-3" data-v-f2a8042b>Overview</h2><p class="text-sm text-base-content/60 leading-relaxed" data-v-f2a8042b>Integrating third-party APIs connects your application to external services, payments, email, analytics, and more. These prompts help you build solid integrations that handle authentication, rate limits, errors, and data transformation. The goal is integrations that work reliably in production, not just in happy-path testing.</p></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Best Practices</h2><div class="space-y-2.5" data-v-f2a8042b><!--[--><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>1</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Specify the API you&#39;re integrating (with version if relevant) for accurate implementation details</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>2</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Include your authentication method and any SDK/library preferences</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>3</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Describe your error handling requirements, retries, fallbacks, user notifications</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>4</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Mention rate limits and how you plan to handle them</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>5</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Include data transformation needs, how API data maps to your domain models</p></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Prompt Templates</h2><div class="space-y-4" data-v-f2a8042b><!--[--><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>1. API Client Implementation</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Create an API client for this service:
+
+**API:**
+- Service: [API NAME]
+- Base URL: [ENDPOINT]
+- Documentation: [LINK IF AVAILABLE]
+
+**Authentication:**
+- Method: [API KEY / OAUTH / JWT / etc.]
+- Token location: [HEADER / QUERY / BODY]
+
+**Operations needed:**
+- [OPERATION 1 - e.g. list users]
+- [OPERATION 2 - e.g. create payment]
+
+**Requirements:**
+- Language: [LANGUAGE]
+- Error handling: [RETRY STRATEGY]
+- Rate limiting: [LIMITS IF KNOWN]
+- Logging: [WHAT TO LOG]
+
+**Provide:**
+1. API client class/module
+2. Request/response types
+3. Error handling
+4. Usage examples</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>API: Stripe Payments API
+Auth: API key in Authorization header (Bearer)
+Operations: Create customer, create payment intent, list payments
+Language: TypeScript
+Error handling: Retry on 5xx and rate limits, throw on 4xx
+Rate limiting: 100 requests/second
+Logging: Log request/response for debugging</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## Stripe API Client
+
+```typescript
+// stripe-client.ts
+import Stripe from &#39;stripe&#39;;
+
+// Types
+export interface CreateCustomerInput {
+ email: string;
+ name?: string;
+ metadata?: Record&lt;string, string&gt;;
+}
+
+export interface CreatePaymentIntentInput {
+ amount: number; // in cents
+ currency: string;
+ customerId: string;
+ metadata?: Record&lt;string, string&gt;;
+}
+
+export interface PaymentListOptions {
+ customerId?: string;
+ limit?: number;
+ startingAfter?: string;
+}
+
+// Client configuration
+interface StripeClientConfig {
+ apiKey: string;
+ maxRetries?: number;
+ timeout?: number;
+ logRequests?: boolean;
+}
+
+export class StripeClient {
+ private stripe: Stripe;
+ private config: Required&lt;StripeClientConfig&gt;;
+ private logger: Console;
+
+ constructor(config: StripeClientConfig) {
+ this.config = {
+ maxRetries: 3,
+ timeout: 30000,
+ logRequests: false...config,
+ };
+
+ this.stripe = new Stripe(config.apiKey, {
+ apiVersion: &#39;2023-10-16&#39;,
+ maxNetworkRetries: this.config.maxRetries,
+ timeout: this.config.timeout,
+ });
+
+ this.logger = console;
+ }
+
+ // ==================== CUSTOMERS ====================
+
+ async createCustomer(input: CreateCustomerInput): Promise&lt;Stripe.Customer&gt; {
+ this.logRequest(&#39;createCustomer&#39;, input);
+
+ try {
+ const customer = await this.stripe.customers.create({
+ email: input.email,
+ name: input.name,
+ metadata: input.metadata,
+ });
+
+ this.logResponse(&#39;createCustomer&#39;, customer);
+ return customer;
+ } catch (error) {
+ throw this.handleError(&#39;createCustomer&#39;, error);
+ }
+ }
+
+ async getCustomer(customerId: string): Promise&lt;Stripe.Customer | null&gt; {
+ this.logRequest(&#39;getCustomer&#39;, { customerId });
+
+ try {
+ const customer = await this.stripe.customers.retrieve(customerId);
+ 
+ if (customer.deleted) {
+ return null;
+ }
+ 
+ this.logResponse(&#39;getCustomer&#39;, customer);
+ return customer as Stripe.Customer;
+ } catch (error) {
+ if (this.isNotFoundError(error)) {
+ return null;
+ }
+ throw this.handleError(&#39;getCustomer&#39;, error);
+ }
+ }
+
+ // ==================== PAYMENT INTENTS ====================
+
+ async createPaymentIntent(
+ input: CreatePaymentIntentInput
+ ): Promise&lt;Stripe.PaymentIntent&gt; {
+ this.logRequest(&#39;createPaymentIntent&#39;, input);
+
+ try {
+ const paymentIntent = await this.stripe.paymentIntents.create({
+ amount: input.amount,
+ currency: input.currency,
+ customer: input.customerId,
+ metadata: input.metadata,
+ automatic_payment_methods: {
+ enabled: true,
+ },
+ });
+
+ this.logResponse(&#39;createPaymentIntent&#39;, paymentIntent);
+ return paymentIntent;
+ } catch (error) {
+ throw this.handleError(&#39;createPaymentIntent&#39;, error);
+ }
+ }
+
+ async confirmPaymentIntent(
+ paymentIntentId: string,
+ paymentMethodId: string
+ ): Promise&lt;Stripe.PaymentIntent&gt; {
+ this.logRequest(&#39;confirmPaymentIntent&#39;, { paymentIntentId, paymentMethodId });
+
+ try {
+ const paymentIntent = await this.stripe.paymentIntents.confirm(
+ paymentIntentId,
+ {
+ payment_method: paymentMethodId,
+ }
+ );
+
+ this.logResponse(&#39;confirmPaymentIntent&#39;, paymentIntent);
+ return paymentIntent;
+ } catch (error) {
+ throw this.handleError(&#39;confirmPaymentIntent&#39;, error);
+ }
+ }
+
+ // ==================== PAYMENTS LIST ====================
+
+ async listPayments(
+ options: PaymentListOptions = {}
+ ): Promise&lt;Stripe.ApiList&lt;Stripe.PaymentIntent&gt;&gt; {
+ this.logRequest(&#39;listPayments&#39;, options);
+
+ try {
+ const payments = await this.stripe.paymentIntents.list({
+ customer: options.customerId,
+ limit: options.limit || 10,
+ starting_after: options.startingAfter,
+ });
+
+ this.logResponse(&#39;listPayments&#39;, { count: payments.data.length });
+ return payments;
+ } catch (error) {
+ throw this.handleError(&#39;listPayments&#39;, error);
+ }
+ }
+
+ // ==================== ERROR HANDLING ====================
+
+ private handleError(operation: string, error: unknown): StripeApiError {
+ if (error instanceof Stripe.errors.StripeError) {
+ const apiError = new StripeApiError(
+ error.message,
+ error.code || &#39;unknown&#39;,
+ error.statusCode || 500,
+ operation
+ );
+
+ this.logger.error(&#39;Stripe API error&#39;, {
+ operation,
+ code: error.code,
+ statusCode: error.statusCode,
+ message: error.message,
+ requestId: error.requestId,
+ });
+
+ return apiError;
+ }
+
+ // Unknown error
+ this.logger.error(&#39;Unknown Stripe error&#39;, { operation, error });
+ return new StripeApiError(
+ &#39;An unexpected error occurred&#39;,
+ &#39;unknown_error&#39;,
+ 500,
+ operation
+ );
+ }
+
+ private isNotFoundError(error: unknown): boolean {
+ return (
+ error instanceof Stripe.errors.StripeError &amp;&amp;
+ error.statusCode === 404
+ );
+ }
+
+ // ==================== LOGGING ====================
+
+ private logRequest(operation: string, params: unknown): void {
+ if (this.config.logRequests) {
+ this.logger.debug(`Stripe ${operation} request`, {
+ operation,
+ params: this.sanitizeForLogging(params),
+ });
+ }
+ }
+
+ private logResponse(operation: string, response: unknown): void {
+ if (this.config.logRequests) {
+ this.logger.debug(`Stripe ${operation} response`, {
+ operation,
+ response: this.sanitizeForLogging(response),
+ });
+ }
+ }
+
+ private sanitizeForLogging(data: unknown): unknown {
+ // Remove sensitive fields from logs
+ if (typeof data === &#39;object&#39; &amp;&amp; data !== null) {
+ const sanitized = {...data } as Record&lt;string, unknown&gt;;
+ delete sanitized.client_secret;
+ return sanitized;
+ }
+ return data;
+ }
+}
+
+// Custom error class
+export class StripeApiError extends Error {
+ constructor(
+ message: string,
+ public code: string,
+ public statusCode: number,
+ public operation: string
+ ) {
+ super(message);
+ this.name = &#39;StripeApiError&#39;;
+ }
+
+ isRetryable(): boolean {
+ return this.statusCode &gt;= 500 || this.code === &#39;rate_limit&#39;;
+ }
+}
+```
+
+### Usage Example
+
+```typescript
+import { StripeClient, StripeApiError } from &#39;./stripe-client&#39;;
+
+const stripe = new StripeClient({
+ apiKey: process.env.STRIPE_SECRET_KEY!,
+ logRequests: process.env.NODE_ENV === &#39;development&#39;,
+});
+
+// Create customer and payment
+async function processPayment(email: string, amount: number) {
+ try {
+ // Create or get customer
+ const customer = await stripe.createCustomer({ email });
+
+ // Create payment intent
+ const paymentIntent = await stripe.createPaymentIntent({
+ amount: amount * 100, // Convert to cents
+ currency: &#39;usd&#39;,
+ customerId: customer.id,
+ metadata: { orderId: &#39;order_123&#39; },
+ });
+
+ return {
+ clientSecret: paymentIntent.client_secret,
+ paymentIntentId: paymentIntent.id,
+ };
+ } catch (error) {
+ if (error instanceof StripeApiError) {
+ if (error.code === &#39;card_declined&#39;) {
+ throw new PaymentDeclinedError(error.message);
+ }
+ }
+ throw error;
+ }
+}
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When integrating with external APIs, building SDK wrappers, or creating reusable API clients</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Use the official SDK when available, it handles auth, retries, and serialization correctly</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Wrap SDK errors in your own error types for consistent error handling across your app</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>2. Webhook Handler</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Create a webhook handler for this service:
+
+**Service:** [API NAME]
+**Events to handle:**
+- [EVENT 1 - e.g. payment.completed]
+- [EVENT 2 - e.g. subscription.cancelled]
+
+**Verification:**
+- Method: [SIGNATURE / SECRET / NONE]
+- Header: [WHERE SIGNATURE IS]
+
+**Requirements:**
+- Framework: [EXPRESS / FASTAPI / etc.]
+- Idempotency: [HOW TO HANDLE DUPLICATES]
+- Error handling: [WHAT HAPPENS ON FAILURE]
+
+**Provide:**
+1. Webhook endpoint
+2. Signature verification
+3. Event routing
+4. Idempotency handling
+5. Error responses</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Service: Stripe
+Events: payment_intent.succeeded, payment_intent.failed, customer.subscription.deleted
+Verification: Signature in Stripe-Signature header
+Framework: Express.js
+Idempotency: Store processed event IDs in Redis (24h TTL)
+Error handling: Return 200 to Stripe, handle errors async</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## Stripe Webhook Handler
+
+```typescript
+// webhook-handler.ts
+import express, { Request, Response } from &#39;express&#39;;
+import Stripe from &#39;stripe&#39;;
+import { Redis } from &#39;ioredis&#39;;
+
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
+const redis = new Redis(process.env.REDIS_URL!);
+const WEBHOOK_SECRET = process.env.STRIPE_WEBHOOK_SECRET!;
+
+// Important: Use raw body for signature verification
+const router = express.Router();
+
+router.post(
+ &#39;/webhooks/stripe&#39;,
+ express.raw({ type: &#39;application/json&#39; }),
+ async (req: Request, res: Response) =&gt; {
+ const signature = req.headers[&#39;stripe-signature&#39;] as string;
+
+ // 1. Verify signature
+ let event: Stripe.Event;
+ try {
+ event = stripe.webhooks.constructEvent(
+ req.body,
+ signature,
+ WEBHOOK_SECRET
+ );
+ } catch (err) {
+ console.error(&#39;Webhook signature verification failed:&#39;, err);
+ return res.status(400).send(&#39;Invalid signature&#39;);
+ }
+
+ // 2. Check idempotency (prevent duplicate processing)
+ const idempotencyKey = `webhook:${event.id}`;
+ const alreadyProcessed = await redis.get(idempotencyKey);
+ 
+ if (alreadyProcessed) {
+ console.log(`Webhook ${event.id} already processed, skipping`);
+ return res.status(200).json({ received: true, duplicate: true });
+ }
+
+ // 3. Mark as processing (with short TTL in case of crash)
+ await redis.setex(idempotencyKey, 60, &#39;processing&#39;);
+
+ // 4. Handle event (async - don&#39;t block response)
+ // Always return 200 to Stripe quickly, process async
+ handleWebhookEvent(event)
+.then(async () =&gt; {
+ // Mark as completed with 24h TTL
+ await redis.setex(idempotencyKey, 86400, &#39;completed&#39;);
+ })
+.catch(async (error) =&gt; {
+ console.error(`Error processing webhook ${event.id}:`, error);
+ // Remove idempotency key so it can be retried
+ await redis.del(idempotencyKey);
+ // Alert on-call
+ await alertWebhookFailure(event, error);
+ });
+
+ // 5. Respond immediately
+ return res.status(200).json({ received: true });
+ }
+);
+
+// Event handler router
+async function handleWebhookEvent(event: Stripe.Event): Promise&lt;void&gt; {
+ console.log(`Processing webhook: ${event.type} (${event.id})`);
+
+ switch (event.type) {
+ case &#39;payment_intent.succeeded&#39;:
+ await handlePaymentSucceeded(event.data.object as Stripe.PaymentIntent);
+ break;
+
+ case &#39;payment_intent.payment_failed&#39;:
+ await handlePaymentFailed(event.data.object as Stripe.PaymentIntent);
+ break;
+
+ case &#39;customer.subscription.deleted&#39;:
+ await handleSubscriptionCancelled(event.data.object as Stripe.Subscription);
+ break;
+
+ default:
+ console.log(`Unhandled event type: ${event.type}`);
+ }
+}
+
+// Individual event handlers
+async function handlePaymentSucceeded(paymentIntent: Stripe.PaymentIntent): Promise&lt;void&gt; {
+ const orderId = paymentIntent.metadata.orderId;
+ 
+ if (!orderId) {
+ console.warn(&#39;Payment succeeded but no orderId in metadata&#39;);
+ return;
+ }
+
+ // Update order status
+ await db.orders.update({
+ where: { id: orderId },
+ data: {
+ status: &#39;paid&#39;,
+ stripePaymentIntentId: paymentIntent.id,
+ paidAt: new Date(),
+ },
+ });
+
+ // Send confirmation email
+ await emailService.sendOrderConfirmation(orderId);
+
+ // Trigger fulfillment
+ await fulfillmentService.initiate(orderId);
+
+ console.log(`Order ${orderId} marked as paid`);
+}
+
+async function handlePaymentFailed(paymentIntent: Stripe.PaymentIntent): Promise&lt;void&gt; {
+ const orderId = paymentIntent.metadata.orderId;
+ 
+ if (!orderId) return;
+
+ const lastError = paymentIntent.last_payment_error;
+
+ await db.orders.update({
+ where: { id: orderId },
+ data: {
+ status: &#39;payment_failed&#39;,
+ paymentFailureReason: lastError?.message || &#39;Unknown error&#39;,
+ },
+ });
+
+ // Notify customer
+ await emailService.sendPaymentFailedEmail(orderId, lastError?.message);
+
+ console.log(`Order ${orderId} payment failed: ${lastError?.message}`);
+}
+
+async function handleSubscriptionCancelled(subscription: Stripe.Subscription): Promise&lt;void&gt; {
+ const userId = subscription.metadata.userId;
+ 
+ if (!userId) {
+ console.warn(&#39;Subscription cancelled but no userId in metadata&#39;);
+ return;
+ }
+
+ // Update user subscription status
+ await db.users.update({
+ where: { id: userId },
+ data: {
+ subscriptionStatus: &#39;cancelled&#39;,
+ subscriptionEndDate: new Date(subscription.current_period_end * 1000),
+ },
+ });
+
+ // Send cancellation email
+ await emailService.sendSubscriptionCancelledEmail(userId);
+
+ console.log(`User ${userId} subscription cancelled`);
+}
+
+// Alerting for failed webhooks
+async function alertWebhookFailure(event: Stripe.Event, error: Error): Promise&lt;void&gt; {
+ await slack.send({
+ channel: &#39;#alerts&#39;,
+ text: `⚠️ Webhook processing failed\nEvent: ${event.type}\nID: ${event.id}\nError: ${error.message}`,
+ });
+}
+
+export default router;
+```
+
+### Express App Setup
+
+```typescript
+// app.ts
+import express from &#39;express&#39;;
+import webhookRouter from &#39;./webhook-handler&#39;;
+
+const app = express();
+
+// IMPORTANT: Webhook route must come BEFORE express.json() middleware
+// because it needs the raw body for signature verification
+app.use(&#39;/api&#39;, webhookRouter);
+
+// Regular JSON parsing for other routes
+app.use(express.json());
+
+//... other routes
+```
+
+### Testing Webhooks Locally
+
+```bash
+# Install Stripe CLI
+brew install stripe/stripe-cli/stripe
+
+# Login
+stripe login
+
+# Forward webhooks to local server
+stripe listen --forward-to localhost:3000/api/webhooks/stripe
+
+# Trigger test events
+stripe trigger payment_intent.succeeded
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When receiving events from external services via webhooks, handling async notifications</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Always return 200 quickly and process async, webhook providers retry on timeouts</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Store processed event IDs to handle duplicate deliveries (webhooks are at-least-once)</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>3. OAuth Integration</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Implement OAuth authentication flow for this service:
+
+**Provider:** [GOOGLE / GITHUB / CUSTOM]
+**Flow type:** [AUTHORIZATION CODE / IMPLICIT / CLIENT CREDENTIALS]
+
+**Configuration:**
+- Client ID: [HOW TO OBTAIN]
+- Scopes needed: [PERMISSIONS REQUIRED]
+- Callback URL: [YOUR REDIRECT URI]
+
+**Requirements:**
+- Framework: [EXPRESS / NEXT.JS / etc.]
+- Token storage: [SESSION / DATABASE / etc.]
+- Refresh handling: [HOW TO REFRESH TOKENS]
+
+**Provide:**
+1. OAuth flow implementation
+2. Token management
+3. Protected route middleware
+4. User info fetching</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Provider: GitHub
+Flow: Authorization Code with PKCE
+Scopes: read:user, user:email
+Framework: Next.js 14 (App Router)
+Token storage: HTTP-only cookies + database
+Refresh: GitHub tokens don&#39;t expire, but need to handle revocation</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## GitHub OAuth Implementation (Next.js 14)
+
+### Environment Setup
+
+```bash
+#.env.local
+GITHUB_CLIENT_ID=your_client_id
+GITHUB_CLIENT_SECRET=your_client_secret
+NEXTAUTH_URL=http://localhost:3000
+NEXTAUTH_SECRET=random_secret_at_least_32_chars
+```
+
+### Auth Configuration
+
+```typescript
+// lib/auth.ts
+import { NextAuthOptions } from &#39;next-auth&#39;;
+import GithubProvider from &#39;next-auth/providers/github&#39;;
+import { PrismaAdapter } from &#39;@auth/prisma-adapter&#39;;
+import { prisma } from &#39;./prisma&#39;;
+
+export const authOptions: NextAuthOptions = {
+ adapter: PrismaAdapter(prisma),
+ providers: [
+ GithubProvider({
+ clientId: process.env.GITHUB_CLIENT_ID!,
+ clientSecret: process.env.GITHUB_CLIENT_SECRET!,
+ authorization: {
+ params: {
+ scope: &#39;read:user user:email&#39;,
+ },
+ },
+ }),
+ ],
+ callbacks: {
+ async jwt({ token, account, profile }) {
+ // Initial sign in
+ if (account) {
+ token.accessToken = account.access_token;
+ token.githubId = profile?.id;
+ }
+ return token;
+ },
+ async session({ session, token }) {
+ // Add access token to session for API calls
+ session.accessToken = token.accessToken as string;
+ session.user.githubId = token.githubId as number;
+ return session;
+ },
+ },
+ pages: {
+ signIn: &#39;/login&#39;,
+ error: &#39;/auth/error&#39;,
+ },
+ session: {
+ strategy: &#39;jwt&#39;,
+ maxAge: 30 * 24 * 60 * 60, // 30 days
+ },
+};
+```
+
+### API Route Handler
+
+```typescript
+// app/api/auth/[...nextauth]/route.ts
+import NextAuth from &#39;next-auth&#39;;
+import { authOptions } from &#39;@/lib/auth&#39;;
+
+const handler = NextAuth(authOptions);
+export { handler as GET, handler as POST };
+```
+
+### Session Types
+
+```typescript
+// types/next-auth.d.ts
+import { DefaultSession } from &#39;next-auth&#39;;
+
+declare module &#39;next-auth&#39; {
+ interface Session {
+ accessToken: string;
+ user: {
+ githubId: number;
+ } &amp; DefaultSession[&#39;user&#39;];
+ }
+}
+
+declare module &#39;next-auth/jwt&#39; {
+ interface JWT {
+ accessToken?: string;
+ githubId?: number;
+ }
+}
+```
+
+### Server Component Usage
+
+```typescript
+// app/dashboard/page.tsx
+import { getServerSession } from &#39;next-auth&#39;;
+import { authOptions } from &#39;@/lib/auth&#39;;
+import { redirect } from &#39;next/navigation&#39;;
+
+export default async function DashboardPage() {
+ const session = await getServerSession(authOptions);
+
+ if (!session) {
+ redirect(&#39;/login&#39;);
+ }
+
+ // Fetch user&#39;s GitHub repos using access token
+ const repos = await fetchGitHubRepos(session.accessToken);
+
+ return (
+ &lt;div&gt;
+ &lt;h1&gt;Welcome, {session.user.name}&lt;/h1&gt;
+ &lt;p&gt;Your GitHub repos:&lt;/p&gt;
+ &lt;ul&gt;
+ {repos.map((repo) =&gt; (
+ &lt;li key={repo.id}&gt;{repo.name}&lt;/li&gt;
+ ))}
+ &lt;/ul&gt;
+ &lt;/div&gt;
+ );
+}
+
+async function fetchGitHubRepos(accessToken: string) {
+ const response = await fetch(&#39;https://api.github.com/user/repos&#39;, {
+ headers: {
+ Authorization: `Bearer ${accessToken}`,
+ Accept: &#39;application/vnd.github.v3+json&#39;,
+ },
+ next: { revalidate: 60 }, // Cache for 60 seconds
+ });
+
+ if (!response.ok) {
+ throw new Error(&#39;Failed to fetch repos&#39;);
+ }
+
+ return response.json();
+}
+```
+
+### Client Component Usage
+
+```typescript
+// components/LoginButton.tsx
+&#39;use client&#39;;
+
+import { signIn, signOut, useSession } from &#39;next-auth/react&#39;;
+
+export function LoginButton() {
+ const { data: session, status } = useSession();
+
+ if (status === &#39;loading&#39;) {
+ return &lt;button disabled&gt;Loading...&lt;/button&gt;;
+ }
+
+ if (session) {
+ return (
+ &lt;div className=&quot;flex items-center gap-4&quot;&gt;
+ &lt;img
+ src={session.user.image || &#39;&#39;}
+ alt={session.user.name || &#39;&#39;}
+ className=&quot;w-8 h-8 rounded-full&quot;
+ /&gt;
+ &lt;span&gt;{session.user.name}&lt;/span&gt;
+ &lt;button onClick={() =&gt; signOut()}&gt;Sign out&lt;/button&gt;
+ &lt;/div&gt;
+ );
+ }
+
+ return (
+ &lt;button onClick={() =&gt; signIn(&#39;github&#39;)}&gt;
+ Sign in with GitHub
+ &lt;/button&gt;
+ );
+}
+```
+
+### Protected API Route
+
+```typescript
+// app/api/user/repos/route.ts
+import { getServerSession } from &#39;next-auth&#39;;
+import { authOptions } from &#39;@/lib/auth&#39;;
+import { NextResponse } from &#39;next/server&#39;;
+
+export async function GET() {
+ const session = await getServerSession(authOptions);
+
+ if (!session?.accessToken) {
+ return NextResponse.json({ error: &#39;Unauthorized&#39; }, { status: 401 });
+ }
+
+ try {
+ const response = await fetch(&#39;https://api.github.com/user/repos&#39;, {
+ headers: {
+ Authorization: `Bearer ${session.accessToken}`,
+ },
+ });
+
+ if (!response.ok) {
+ if (response.status === 401) {
+ // Token might be revoked
+ return NextResponse.json(
+ { error: &#39;GitHub token invalid&#39; },
+ { status: 401 }
+ );
+ }
+ throw new Error(&#39;GitHub API error&#39;);
+ }
+
+ const repos = await response.json();
+ return NextResponse.json(repos);
+ } catch (error) {
+ return NextResponse.json(
+ { error: &#39;Failed to fetch repos&#39; },
+ { status: 500 }
+ );
+ }
+}
+```
+
+### Token Revocation Handling
+
+```typescript
+// lib/github.ts
+export async function checkTokenValidity(accessToken: string): Promise&lt;boolean&gt; {
+ const response = await fetch(&#39;https://api.github.com/user&#39;, {
+ headers: {
+ Authorization: `Bearer ${accessToken}`,
+ },
+ });
+ return response.ok;
+}
+
+// Middleware to check token on each request
+export async function validateGitHubToken(
+ accessToken: string
+): Promise&lt;boolean&gt; {
+ const isValid = await checkTokenValidity(accessToken);
+ 
+ if (!isValid) {
+ // Token was revoked, sign user out
+ // (handle this in your session callback)
+ }
+ 
+ return isValid;
+}
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When implementing &#39;Sign in with X&#39; functionality, accessing user data from external services</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Use NextAuth.js or similar libraries, OAuth has many security pitfalls if implemented from scratch</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Always verify tokens haven&#39;t been revoked before making API calls with them</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>4. Rate Limit Handler</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Implement rate limit handling for this API:
+
+**API:** [SERVICE NAME]
+**Rate limits:**
+- [LIMIT 1 - e.g. 100 requests/minute]
+- [LIMIT 2 - e.g. 1000 requests/day]
+
+**Headers returned:**
+- [HEADER 1 - e.g. X-RateLimit-Remaining]
+- [HEADER 2 - e.g. Retry-After]
+
+**Requirements:**
+- Respect limits proactively: [YES / NO]
+- Queuing strategy: [FIFO / PRIORITY / etc.]
+- Distributed: [SINGLE INSTANCE / MULTIPLE INSTANCES]
+
+**Provide:**
+1. Rate limiter implementation
+2. Request queue/throttling
+3. Retry logic
+4. Monitoring/alerting</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>API: OpenAI API
+Limits: 60 requests/minute, 90K tokens/minute
+Headers: x-ratelimit-remaining-requests, x-ratelimit-reset-requests
+Requirements: Proactive limiting, priority queue (paid users first), distributed across 3 servers
+Language: TypeScript/Node.js</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>## OpenAI Rate Limit Handler
+
+```typescript
+// rate-limiter.ts
+import { Redis } from &#39;ioredis&#39;;
+import { EventEmitter } from &#39;events&#39;;
+
+interface RateLimitConfig {
+ requestsPerMinute: number;
+ tokensPerMinute: number;
+ redis: Redis;
+ instanceId: string;
+}
+
+interface QueuedRequest {
+ id: string;
+ priority: number; // Higher = more priority
+ estimatedTokens: number;
+ execute: () =&gt; Promise&lt;any&gt;;
+ resolve: (value: any) =&gt; void;
+ reject: (error: Error) =&gt; void;
+ enqueuedAt: number;
+}
+
+export class OpenAIRateLimiter extends EventEmitter {
+ private config: RateLimitConfig;
+ private queue: QueuedRequest[] = [];
+ private processing = false;
+
+ // Redis keys
+ private readonly REQUEST_COUNT_KEY = &#39;openai:requests&#39;;
+ private readonly TOKEN_COUNT_KEY = &#39;openai:tokens&#39;;
+
+ constructor(config: RateLimitConfig) {
+ super();
+ this.config = {
+ requestsPerMinute: 60,
+ tokensPerMinute: 90000...config,
+ };
+ 
+ // Start queue processor
+ this.processQueue();
+ }
+
+ /**
+ * Queue a request to be executed respecting rate limits
+ */
+ async execute&lt;T&gt;(
+ fn: () =&gt; Promise&lt;T&gt;,
+ options: {
+ priority?: number;
+ estimatedTokens?: number;
+ userId?: string;
+ } = {}
+ ): Promise&lt;T&gt; {
+ const { priority = 5, estimatedTokens = 1000 } = options;
+
+ return new Promise((resolve, reject) =&gt; {
+ const request: QueuedRequest = {
+ id: `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+ priority,
+ estimatedTokens,
+ execute: fn,
+ resolve,
+ reject,
+ enqueuedAt: Date.now(),
+ };
+
+ // Insert by priority (higher priority = earlier in queue)
+ const insertIndex = this.queue.findIndex(r =&gt; r.priority &lt; priority);
+ if (insertIndex === -1) {
+ this.queue.push(request);
+ } else {
+ this.queue.splice(insertIndex, 0, request);
+ }
+
+ this.emit(&#39;queued&#39;, { queueLength: this.queue.length, requestId: request.id });
+ });
+ }
+
+ /**
+ * Check if we can make a request now
+ */
+ private async canMakeRequest(estimatedTokens: number): Promise&lt;boolean&gt; {
+ const multi = this.config.redis.multi();
+ 
+ // Get current counts (sliding window)
+ const now = Date.now();
+ const windowStart = now - 60000; // 1 minute ago
+ 
+ multi.zremrangebyscore(this.REQUEST_COUNT_KEY, &#39;-inf&#39;, windowStart);
+ multi.zcard(this.REQUEST_COUNT_KEY);
+ multi.zremrangebyscore(this.TOKEN_COUNT_KEY, &#39;-inf&#39;, windowStart);
+ multi.zrangebyscore(this.TOKEN_COUNT_KEY, windowStart, &#39;+inf&#39;, &#39;WITHSCORES&#39;);
+
+ const results = await multi.exec();
+ const requestCount = results![1][1] as number;
+ const tokenEntries = results![3][1] as string[];
+
+ // Calculate token count from entries
+ let tokenCount = 0;
+ for (let i = 0; i &lt; tokenEntries.length; i += 2) {
+ tokenCount += parseInt(tokenEntries[i]);
+ }
+
+ const canMakeRequest = 
+ requestCount &lt; this.config.requestsPerMinute &amp;&amp;
+ tokenCount + estimatedTokens &lt;= this.config.tokensPerMinute;
+
+ if (!canMakeRequest) {
+ this.emit(&#39;rate-limited&#39;, {
+ requestCount,
+ tokenCount,
+ requestLimit: this.config.requestsPerMinute,
+ tokenLimit: this.config.tokensPerMinute,
+ });
+ }
+
+ return canMakeRequest;
+ }
+
+ /**
+ * Record a completed request
+ */
+ private async recordRequest(tokensUsed: number): Promise&lt;void&gt; {
+ const now = Date.now();
+ const multi = this.config.redis.multi();
+
+ // Add to request count
+ multi.zadd(this.REQUEST_COUNT_KEY, now, `${this.config.instanceId}:${now}`);
+ multi.expire(this.REQUEST_COUNT_KEY, 120); // 2 min expiry
+
+ // Add to token count
+ multi.zadd(this.TOKEN_COUNT_KEY, now, `${tokensUsed}:${now}`);
+ multi.expire(this.TOKEN_COUNT_KEY, 120);
+
+ await multi.exec();
+ }
+
+ /**
+ * Process queued requests
+ */
+ private async processQueue(): Promise&lt;void&gt; {
+ while (true) {
+ if (this.queue.length === 0) {
+ await this.sleep(100);
+ continue;
+ }
+
+ const request = this.queue[0];
+
+ // Check if we can make request
+ const canProceed = await this.canMakeRequest(request.estimatedTokens);
+
+ if (!canProceed) {
+ // Wait and retry
+ await this.sleep(1000);
+ continue;
+ }
+
+ // Remove from queue
+ this.queue.shift();
+
+ // Execute request
+ try {
+ const result = await this.executeWithRetry(request);
+ request.resolve(result);
+ } catch (error) {
+ request.reject(error as Error);
+ }
+ }
+ }
+
+ /**
+ * Execute request with retry on rate limit
+ */
+ private async executeWithRetry(request: QueuedRequest, attempt = 1): Promise&lt;any&gt; {
+ try {
+ const result = await request.execute();
+ 
+ // Extract actual token usage from response
+ const tokensUsed = result.usage?.total_tokens || request.estimatedTokens;
+ await this.recordRequest(tokensUsed);
+
+ this.emit(&#39;success&#39;, {
+ requestId: request.id,
+ tokensUsed,
+ waitTime: Date.now() - request.enqueuedAt,
+ });
+
+ return result;
+ } catch (error: any) {
+ // Handle rate limit response
+ if (error.status === 429) {
+ const retryAfter = this.parseRetryAfter(error.headers);
+ 
+ this.emit(&#39;rate-limit-hit&#39;, {
+ requestId: request.id,
+ retryAfter,
+ attempt,
+ });
+
+ if (attempt &lt; 3) {
+ await this.sleep(retryAfter * 1000);
+ return this.executeWithRetry(request, attempt + 1);
+ }
+ }
+
+ throw error;
+ }
+ }
+
+ private parseRetryAfter(headers: any): number {
+ // Try Retry-After header first
+ const retryAfter = headers?.[&#39;retry-after&#39;];
+ if (retryAfter) {
+ return parseInt(retryAfter) || 60;
+ }
+
+ // Fall back to reset headers
+ const resetRequests = headers?.[&#39;x-ratelimit-reset-requests&#39;];
+ if (resetRequests) {
+ // Parse &quot;1m30s&quot; format
+ const match = resetRequests.match(/(\d+)m?(\d+)?s?/);
+ if (match) {
+ return (parseInt(match[1]) || 0) * 60 + (parseInt(match[2]) || 0);
+ }
+ }
+
+ return 60; // Default 1 minute
+ }
+
+ private sleep(ms: number): Promise&lt;void&gt; {
+ return new Promise(resolve =&gt; setTimeout(resolve, ms));
+ }
+
+ /**
+ * Get current queue stats
+ */
+ getStats(): { queueLength: number; oldestWaitTime: number } {
+ return {
+ queueLength: this.queue.length,
+ oldestWaitTime: this.queue.length &gt; 0 
+ ? Date.now() - this.queue[0].enqueuedAt 
+ : 0,
+ };
+ }
+}
+```
+
+### Usage
+
+```typescript
+import OpenAI from &#39;openai&#39;;
+import { OpenAIRateLimiter } from &#39;./rate-limiter&#39;;
+import { Redis } from &#39;ioredis&#39;;
+
+const redis = new Redis(process.env.REDIS_URL!);
+const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
+
+const rateLimiter = new OpenAIRateLimiter({
+ requestsPerMinute: 60,
+ tokensPerMinute: 90000,
+ redis,
+ instanceId: process.env.INSTANCE_ID || &#39;default&#39;,
+});
+
+// Monitor rate limiter
+rateLimiter.on(&#39;rate-limited&#39;, (data) =&gt; {
+ console.log(&#39;Approaching rate limit:&#39;, data);
+});
+
+rateLimiter.on(&#39;rate-limit-hit&#39;, (data) =&gt; {
+ console.warn(&#39;Rate limit hit, retrying:&#39;, data);
+});
+
+// Use in application
+export async function generateCompletion(
+ prompt: string, 
+ userId: string,
+ isPremium: boolean
+) {
+ return rateLimiter.execute(
+ () =&gt; openai.chat.completions.create({
+ model: &#39;gpt-4&#39;,
+ messages: [{ role: &#39;user&#39;, content: prompt }],
+ }),
+ {
+ priority: isPremium ? 10 : 5, // Premium users get priority
+ estimatedTokens: prompt.length / 4 + 500, // Rough estimate
+ userId,
+ }
+ );
+}
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When integrating with APIs that have rate limits, especially when multiple instances share limits</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Use Redis for distributed rate limiting, in-memory counters don&#39;t work across instances</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Estimate tokens conservatively, then track actual usage to refine estimates</span></li><!--]--></ul></div></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Common Mistakes to Avoid</h2><div class="space-y-2" data-v-f2a8042b><!--[--><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Not handling rate limits, your integration breaks under load or gets blocked</p></div><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Ignoring webhook signature verification, security vulnerability for spoofed events</p></div><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Storing API keys in code instead of environment variables, security risk</p></div><!--]--></div></section><!----><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Frequently Asked Questions</h2><div class="space-y-3" data-v-f2a8042b><!--[--><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>What are API Integration Prompt Templates?</span><svg class="rotate-180 w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><div class="px-4 pb-4" data-v-f2a8042b><p class="text-sm text-base-content/50 leading-relaxed" data-v-f2a8042b>Integrating third-party APIs connects your application to external services, payments, email, analytics, and more. These prompts help you build solid integrations that handle authentication, rate limits, errors, and data transformation. The goal is integrations that work reliably in production, not just in happy-path testing.</p></div></div><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>How do I use these prompt templates?</span><svg class="w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><!----></div><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>Can I modify these prompts?</span><svg class="w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><!----></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Related Templates</h2><div class="grid sm:grid-cols-2 md:grid-cols-3 gap-3" data-v-f2a8042b><!--[--><a class="card-elevated p-4 group cursor-pointer" href="code-review.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Code Review Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for thorough code reviews. Get comprehensive feedback on code quality, security, and best practices.</p></a><a class="card-elevated p-4 group cursor-pointer" href="debugging.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Debugging Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for debugging code. Identify issues, understand errors, and find solutions faster.</p></a><a class="card-elevated p-4 group cursor-pointer" href="code-documentation.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Code Documentation Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for writing code documentation. Create clear comments, READMEs, and API docs.</p></a><!--]--></div></section><section class="border-t border-base-content/[0.06] pt-8 text-center" data-v-f2a8042b><p class="text-sm text-base-content/50 mb-4" data-v-f2a8042b> Have your own prompt to optimize? </p><div class="flex flex-wrap justify-center gap-2.5" data-v-f2a8042b><a class="btn btn-primary btn-sm h-9 text-sm rounded-lg" href="../../index.html" data-v-f2a8042b> Try Prompt Optimizer </a><a class="btn btn-sm h-9 text-sm rounded-lg bg-transparent border border-base-content/10 text-base-content/50 hover:text-base-content hover:border-base-content/20 hover:bg-base-content/[0.03]" href="../development.html" data-v-f2a8042b> More Development Prompts </a></div></section></div></div></div><!--]--></main><!----><footer class="border-t border-base-content/[0.06] mt-auto" data-v-ee5441b4><div class="container mx-auto max-w-5xl px-4 sm:px-6 py-10" data-v-ee5441b4><div class="flex flex-col items-center gap-5" data-v-ee5441b4><div class="flex items-center gap-2" data-v-ee5441b4><div class="w-5 h-5 rounded-md bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center" data-v-ee5441b4><svg class="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" data-v-ee5441b4></path></svg></div><span class="text-xs font-medium text-base-content/50" data-v-ee5441b4>Prompt Optimizer</span></div><div class="flex flex-wrap justify-center items-center gap-x-5 gap-y-2 text-[13px] text-base-content/40" data-v-ee5441b4><a class="hover:text-base-content/70 transition-colors duration-150" href="../../blog.html" data-v-ee5441b4> Blog </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../prompts.html" data-v-ee5441b4> Prompts </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../about.html" data-v-ee5441b4> About </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../privacy.html" data-v-ee5441b4> Privacy </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../terms.html" data-v-ee5441b4> Terms </a><a href="https://www.buymeacoffee.com/promptoptimizer" target="_blank" rel="noopener noreferrer" class="hover:text-base-content/70 transition-colors duration-150 flex items-center gap-1" data-v-ee5441b4><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" data-v-ee5441b4></path></svg> Support </a></div><p class="text-xs text-base-content/30" data-v-ee5441b4> © 2026 Prompt Optimizer · Built by <a href="https://hafiz.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-base-content/50 transition-colors duration-150 underline underline-offset-2 decoration-base-content/20" data-v-ee5441b4> hafiz.dev </a></p></div></div></footer></div><!--]--></div><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"845f4307f2244140bc7ba9a8c1e5e21a","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+
+<!-- Mirrored from promptoptimizer.tools/prompts/development/api-integration by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Apr 2026 22:41:49 GMT -->
+</html>

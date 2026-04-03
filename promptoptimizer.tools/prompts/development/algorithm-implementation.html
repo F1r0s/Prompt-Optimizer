@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from promptoptimizer.tools/prompts/development/algorithm-implementation by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Apr 2026 22:41:54 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="pf9zZtYti2duHlB02pP05wRznkj0ylO1LrAWTwSv">
+
+    <!-- SEO Meta Tags -->
+    <title inertia>
+        Prompt Optimizer - AI Prompt Optimization Tool | PromptOptimizer.tools
+    </title>
+    <meta name="description"
+        content="Free AI Prompt Optimizer - Improve Your AI Prompts Instantly. Supports ChatGPT, Claude, and all major AI models.">
+    <meta name="keywords"
+        content="prompt optimizer, AI prompt generator, prompt engineering tool, ChatGPT prompts, Claude prompts, AI prompt enhancement, free AI tools">
+    <meta name="author" content="Prompt Optimizer">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Prompt Optimizer - Free AI Prompt Optimization Tool">
+    <meta property="og:description" content="Optimize your AI prompts for better results. Free tool supporting ChatGPT, Claude, and all major AI models.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="algorithm-implementation.html">
+    <meta property="og:site_name" content="Prompt Optimizer">
+    <meta property="og:image" content="../../og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Prompt Optimizer - AI Prompt Optimization Tool">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prompt Optimizer - Free AI Prompt Optimization Tool">
+    <meta name="twitter:description" content="Optimize your AI prompts for better results. Free tool supporting ChatGPT, Claude, and all major AI models.">
+    <meta name="twitter:image" content="../../og-image.png">
+    <meta name="twitter:image:alt" content="Prompt Optimizer - AI Prompt Optimization Tool">
+
+    <!-- Canonical URL (Dynamic per page) -->
+    <link rel="canonical" href="algorithm-implementation.html">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.html">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.html">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../android-chrome-192x192.html">
+    <link rel="icon" type="image/png" sizes="512x512" href="../../android-chrome-512x512.html">
+    <link rel="manifest" href="../../site.webmanifest">
+    <meta name="theme-color" content="#3b82f6">
+
+    <!-- Fonts (optional) -->
+    <link rel="preconnect" href="https://fonts.bunny.net/">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&amp;display=swap" rel="stylesheet" />
+
+    <!-- Structured Data (JSON-LD) -->
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"How to Use Algorithm Implementation Prompt Templates","description":"AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures.","step":[{"@type":"HowToStep","name":"Choose a prompt template","text":"Select a prompt template that matches your use case from the options below."},{"@type":"HowToStep","name":"Customize the prompt","text":"Replace the placeholder text with your specific details and context."},{"@type":"HowToStep","name":"Use with AI","text":"Copy the customized prompt and use it with ChatGPT, Claude, or your preferred AI assistant."}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are Algorithm Implementation Prompt Templates?","acceptedAnswer":{"@type":"Answer","text":"AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures."}},{"@type":"Question","name":"How do I use these prompt templates?","acceptedAnswer":{"@type":"Answer","text":"Copy the prompt template, customize it with your specific details, and paste it into ChatGPT, Claude, or any other AI assistant."}},{"@type":"Question","name":"Can I modify these prompts?","acceptedAnswer":{"@type":"Answer","text":"Yes! These templates are starting points. Feel free to modify them to better suit your specific needs and context."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://promptoptimizer.tools"},{"@type":"ListItem","position":2,"name":"Prompt Templates","item":"https://promptoptimizer.tools/prompts"},{"@type":"ListItem","position":3,"name":"Development","item":"https://promptoptimizer.tools/prompts/development"},{"@type":"ListItem","position":4,"name":"Algorithm Implementation Prompt Templates","item":"https://promptoptimizer.tools/prompts/development/algorithm-implementation"}]}]}</script>
+    
+    <!-- Scripts -->
+    <script type="text/javascript">const Ziggy={"url":"https:\/\/promptoptimizer.tools","port":null,"defaults":{},"routes":{"filament.exports.download":{"uri":"filament\/exports\/{export}\/download","methods":["GET","HEAD"],"parameters":["export"],"bindings":{"export":"id"}},"filament.imports.failed-rows.download":{"uri":"filament\/imports\/{import}\/failed-rows\/download","methods":["GET","HEAD"],"parameters":["import"],"bindings":{"import":"id"}},"filament.admin.auth.login":{"uri":"admin\/login","methods":["GET","HEAD"]},"filament.admin.auth.logout":{"uri":"admin\/logout","methods":["POST"]},"filament.admin.pages.dashboard":{"uri":"admin","methods":["GET","HEAD"]},"filament.admin.pages.system-logs":{"uri":"admin\/system-logs","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.index":{"uri":"admin\/affiliate-programs","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.create":{"uri":"admin\/affiliate-programs\/create","methods":["GET","HEAD"]},"filament.admin.resources.affiliate-programs.edit":{"uri":"admin\/affiliate-programs\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.blog-generation-logs.index":{"uri":"admin\/blog-generation-logs","methods":["GET","HEAD"]},"filament.admin.resources.blog-generation-logs.view":{"uri":"admin\/blog-generation-logs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.blog-topics.index":{"uri":"admin\/blog-topics","methods":["GET","HEAD"]},"filament.admin.resources.blog-topics.create":{"uri":"admin\/blog-topics\/create","methods":["GET","HEAD"]},"filament.admin.resources.blog-topics.edit":{"uri":"admin\/blog-topics\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.failed-jobs.index":{"uri":"admin\/failed-jobs","methods":["GET","HEAD"]},"filament.admin.resources.failed-jobs.view":{"uri":"admin\/failed-jobs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.feedback.index":{"uri":"admin\/feedback","methods":["GET","HEAD"]},"filament.admin.resources.feedback.create":{"uri":"admin\/feedback\/create","methods":["GET","HEAD"]},"filament.admin.resources.feedback.edit":{"uri":"admin\/feedback\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.posts.index":{"uri":"admin\/posts","methods":["GET","HEAD"]},"filament.admin.resources.posts.create":{"uri":"admin\/posts\/create","methods":["GET","HEAD"]},"filament.admin.resources.posts.edit":{"uri":"admin\/posts\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.prompt-optimizations.index":{"uri":"admin\/prompt-optimizations","methods":["GET","HEAD"]},"filament.admin.resources.prompt-optimizations.create":{"uri":"admin\/prompt-optimizations\/create","methods":["GET","HEAD"]},"filament.admin.resources.prompt-optimizations.edit":{"uri":"admin\/prompt-optimizations\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.queued-jobs.index":{"uri":"admin\/queued-jobs","methods":["GET","HEAD"]},"filament.admin.resources.queued-jobs.view":{"uri":"admin\/queued-jobs\/{record}","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.usage-trackings.index":{"uri":"admin\/usage-trackings","methods":["GET","HEAD"]},"filament.admin.resources.usage-trackings.create":{"uri":"admin\/usage-trackings\/create","methods":["GET","HEAD"]},"filament.admin.resources.usage-trackings.edit":{"uri":"admin\/usage-trackings\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"filament.admin.resources.users.index":{"uri":"admin\/users","methods":["GET","HEAD"]},"filament.admin.resources.users.create":{"uri":"admin\/users\/create","methods":["GET","HEAD"]},"filament.admin.resources.users.edit":{"uri":"admin\/users\/{record}\/edit","methods":["GET","HEAD"],"parameters":["record"]},"livewire.upload-file":{"uri":"livewire\/upload-file","methods":["POST"]},"livewire.preview-file":{"uri":"livewire\/preview-file\/{filename}","methods":["GET","HEAD"],"parameters":["filename"]},"log-viewer.hosts":{"uri":"admin\/log-viewer\/api\/hosts","methods":["GET","HEAD"]},"log-viewer.folders":{"uri":"admin\/log-viewer\/api\/folders","methods":["GET","HEAD"]},"log-viewer.folders.request-download":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/download\/request","methods":["GET","HEAD"],"parameters":["folderIdentifier"]},"log-viewer.folders.clear-cache":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/clear-cache","methods":["POST"],"parameters":["folderIdentifier"]},"log-viewer.folders.delete":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}","methods":["DELETE"],"parameters":["folderIdentifier"]},"log-viewer.files":{"uri":"admin\/log-viewer\/api\/files","methods":["GET","HEAD"]},"log-viewer.files.request-download":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/download\/request","methods":["GET","HEAD"],"parameters":["fileIdentifier"]},"log-viewer.files.clear-cache":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/clear-cache","methods":["POST"],"parameters":["fileIdentifier"]},"log-viewer.files.delete":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}","methods":["DELETE"],"parameters":["fileIdentifier"]},"log-viewer.files.clear-cache-all":{"uri":"admin\/log-viewer\/api\/clear-cache-all","methods":["POST"]},"log-viewer.files.delete-multiple-files":{"uri":"admin\/log-viewer\/api\/delete-multiple-files","methods":["POST"]},"log-viewer.logs":{"uri":"admin\/log-viewer\/api\/logs","methods":["GET","HEAD"]},"log-viewer.folders.download":{"uri":"admin\/log-viewer\/api\/folders\/{folderIdentifier}\/download","methods":["GET","HEAD"],"parameters":["folderIdentifier"]},"log-viewer.files.download":{"uri":"admin\/log-viewer\/api\/files\/{fileIdentifier}\/download","methods":["GET","HEAD"],"parameters":["fileIdentifier"]},"log-viewer.index":{"uri":"admin\/log-viewer\/{view?}","methods":["GET","HEAD"],"wheres":{"view":"(.*)"},"parameters":["view"]},"api.optimize-prompt":{"uri":"api\/optimize-prompt","methods":["POST"]},"api.generate-questions":{"uri":"api\/generate-questions","methods":["POST"]},"prompt.usage-stats":{"uri":"api\/usage-stats","methods":["GET","HEAD"]},"api.feedback":{"uri":"api\/feedback","methods":["POST"]},"home":{"uri":"\/","methods":["GET","HEAD"]},"prompt.optimize":{"uri":"optimize","methods":["POST"]},"prompt.questions":{"uri":"questions","methods":["POST"]},"admin.analytics":{"uri":"api\/analytics","methods":["GET","HEAD"]},"examples":{"uri":"examples","methods":["GET","HEAD"]},"guide":{"uri":"guide","methods":["GET","HEAD"]},"history":{"uri":"history","methods":["GET","HEAD"]},"privacy":{"uri":"privacy","methods":["GET","HEAD"]},"terms":{"uri":"terms","methods":["GET","HEAD"]},"about":{"uri":"about","methods":["GET","HEAD"]},"blog.index":{"uri":"blog","methods":["GET","HEAD"]},"blog.preview":{"uri":"blog\/preview\/{token}","methods":["GET","HEAD"],"parameters":["token"]},"blog.show":{"uri":"blog\/{slug}","methods":["GET","HEAD"],"wheres":{"slug":"^(?!images).*$"},"parameters":["slug"]},"prompts.index":{"uri":"prompts","methods":["GET","HEAD"]},"prompts.category":{"uri":"prompts\/{category}","methods":["GET","HEAD"],"parameters":["category"]},"prompts.show":{"uri":"prompts\/{category}\/{template}","methods":["GET","HEAD"],"parameters":["category","template"]},"sitemap":{"uri":"sitemap.xml","methods":["GET","HEAD"]},"storage.local":{"uri":"storage\/{path}","methods":["GET","HEAD"],"wheres":{"path":".*"},"parameters":["path"]},"livewire.update":{"uri":"livewire\/update","methods":["POST"]}}};!function(t,r){"object"==typeof exports&&"undefined"!=typeof module?module.exports=r():"function"==typeof define&&define.amd?define(r):(t||self).route=r()}(this,function(){function t(t,r){for(var n=0;n<r.length;n++){var e=r[n];e.enumerable=e.enumerable||!1,e.configurable=!0,"value"in e&&(e.writable=!0),Object.defineProperty(t,u(e.key),e)}}function r(r,n,e){return n&&t(r.prototype,n),e&&t(r,e),Object.defineProperty(r,"prototype",{writable:!1}),r}function n(){return n=Object.assign?Object.assign.bind():function(t){for(var r=1;r<arguments.length;r++){var n=arguments[r];for(var e in n)({}).hasOwnProperty.call(n,e)&&(t[e]=n[e])}return t},n.apply(null,arguments)}function e(t){return e=Object.setPrototypeOf?Object.getPrototypeOf.bind():function(t){return t.__proto__||Object.getPrototypeOf(t)},e(t)}function o(){try{var t=!Boolean.prototype.valueOf.call(Reflect.construct(Boolean,[],function(){}))}catch(t){}return(o=function(){return!!t})()}function i(t,r){return i=Object.setPrototypeOf?Object.setPrototypeOf.bind():function(t,r){return t.__proto__=r,t},i(t,r)}function u(t){var r=function(t){if("object"!=typeof t||!t)return t;var r=t[Symbol.toPrimitive];if(void 0!==r){var n=r.call(t,"string");if("object"!=typeof n)return n;throw new TypeError("@@toPrimitive must return a primitive value.")}return String(t)}(t);return"symbol"==typeof r?r:r+""}function f(t){var r="function"==typeof Map?new Map:void 0;return f=function(t){if(null===t||!function(t){try{return-1!==Function.toString.call(t).indexOf("[native code]")}catch(r){return"function"==typeof t}}(t))return t;if("function"!=typeof t)throw new TypeError("Super expression must either be null or a function");if(void 0!==r){if(r.has(t))return r.get(t);r.set(t,n)}function n(){return function(t,r,n){if(o())return Reflect.construct.apply(null,arguments);var e=[null];e.push.apply(e,r);var u=new(t.bind.apply(t,e));return n&&i(u,n.prototype),u}(t,arguments,e(this).constructor)}return n.prototype=Object.create(t.prototype,{constructor:{value:n,enumerable:!1,writable:!0,configurable:!0}}),i(n,t)},f(t)}var a=String.prototype.replace,c=/%20/g,l="RFC3986",s={default:l,formatters:{RFC1738:function(t){return a.call(t,c,"+")},RFC3986:function(t){return String(t)}},RFC1738:"RFC1738",RFC3986:l},v=Object.prototype.hasOwnProperty,p=Array.isArray,y=function(){for(var t=[],r=0;r<256;++r)t.push("%"+((r<16?"0":"")+r.toString(16)).toUpperCase());return t}(),d=function(t,r){for(var n=r&&r.plainObjects?Object.create(null):{},e=0;e<t.length;++e)void 0!==t[e]&&(n[e]=t[e]);return n},b={arrayToObject:d,assign:function(t,r){return Object.keys(r).reduce(function(t,n){return t[n]=r[n],t},t)},combine:function(t,r){return[].concat(t,r)},compact:function(t){for(var r=[{obj:{o:t},prop:"o"}],n=[],e=0;e<r.length;++e)for(var o=r[e],i=o.obj[o.prop],u=Object.keys(i),f=0;f<u.length;++f){var a=u[f],c=i[a];"object"==typeof c&&null!==c&&-1===n.indexOf(c)&&(r.push({obj:i,prop:a}),n.push(c))}return function(t){for(;t.length>1;){var r=t.pop(),n=r.obj[r.prop];if(p(n)){for(var e=[],o=0;o<n.length;++o)void 0!==n[o]&&e.push(n[o]);r.obj[r.prop]=e}}}(r),t},decode:function(t,r,n){var e=t.replace(/\+/g," ");if("iso-8859-1"===n)return e.replace(/%[0-9a-f]{2}/gi,unescape);try{return decodeURIComponent(e)}catch(t){return e}},encode:function(t,r,n,e,o){if(0===t.length)return t;var i=t;if("symbol"==typeof t?i=Symbol.prototype.toString.call(t):"string"!=typeof t&&(i=String(t)),"iso-8859-1"===n)return escape(i).replace(/%u[0-9a-f]{4}/gi,function(t){return"%26%23"+parseInt(t.slice(2),16)+"%3B"});for(var u="",f=0;f<i.length;++f){var a=i.charCodeAt(f);45===a||46===a||95===a||126===a||a>=48&&a<=57||a>=65&&a<=90||a>=97&&a<=122||o===s.RFC1738&&(40===a||41===a)?u+=i.charAt(f):a<128?u+=y[a]:a<2048?u+=y[192|a>>6]+y[128|63&a]:a<55296||a>=57344?u+=y[224|a>>12]+y[128|a>>6&63]+y[128|63&a]:(a=65536+((1023&a)<<10|1023&i.charCodeAt(f+=1)),u+=y[240|a>>18]+y[128|a>>12&63]+y[128|a>>6&63]+y[128|63&a])}return u},isBuffer:function(t){return!(!t||"object"!=typeof t||!(t.constructor&&t.constructor.isBuffer&&t.constructor.isBuffer(t)))},isRegExp:function(t){return"[object RegExp]"===Object.prototype.toString.call(t)},maybeMap:function(t,r){if(p(t)){for(var n=[],e=0;e<t.length;e+=1)n.push(r(t[e]));return n}return r(t)},merge:function t(r,n,e){if(!n)return r;if("object"!=typeof n){if(p(r))r.push(n);else{if(!r||"object"!=typeof r)return[r,n];(e&&(e.plainObjects||e.allowPrototypes)||!v.call(Object.prototype,n))&&(r[n]=!0)}return r}if(!r||"object"!=typeof r)return[r].concat(n);var o=r;return p(r)&&!p(n)&&(o=d(r,e)),p(r)&&p(n)?(n.forEach(function(n,o){if(v.call(r,o)){var i=r[o];i&&"object"==typeof i&&n&&"object"==typeof n?r[o]=t(i,n,e):r.push(n)}else r[o]=n}),r):Object.keys(n).reduce(function(r,o){var i=n[o];return r[o]=v.call(r,o)?t(r[o],i,e):i,r},o)}},h=Object.prototype.hasOwnProperty,g={brackets:function(t){return t+"[]"},comma:"comma",indices:function(t,r){return t+"["+r+"]"},repeat:function(t){return t}},m=Array.isArray,j=String.prototype.split,w=Array.prototype.push,O=function(t,r){w.apply(t,m(r)?r:[r])},E=Date.prototype.toISOString,R=s.default,S={addQueryPrefix:!1,allowDots:!1,charset:"utf-8",charsetSentinel:!1,delimiter:"&",encode:!0,encoder:b.encode,encodeValuesOnly:!1,format:R,formatter:s.formatters[R],indices:!1,serializeDate:function(t){return E.call(t)},skipNulls:!1,strictNullHandling:!1},k=function t(r,n,e,o,i,u,f,a,c,l,s,v,p,y){var d,h=r;if("function"==typeof f?h=f(n,h):h instanceof Date?h=l(h):"comma"===e&&m(h)&&(h=b.maybeMap(h,function(t){return t instanceof Date?l(t):t})),null===h){if(o)return u&&!p?u(n,S.encoder,y,"key",s):n;h=""}if("string"==typeof(d=h)||"number"==typeof d||"boolean"==typeof d||"symbol"==typeof d||"bigint"==typeof d||b.isBuffer(h)){if(u){var g=p?n:u(n,S.encoder,y,"key",s);if("comma"===e&&p){for(var w=j.call(String(h),","),E="",R=0;R<w.length;++R)E+=(0===R?"":",")+v(u(w[R],S.encoder,y,"value",s));return[v(g)+"="+E]}return[v(g)+"="+v(u(h,S.encoder,y,"value",s))]}return[v(n)+"="+v(String(h))]}var k,T=[];if(void 0===h)return T;if("comma"===e&&m(h))k=[{value:h.length>0?h.join(",")||null:void 0}];else if(m(f))k=f;else{var $=Object.keys(h);k=a?$.sort(a):$}for(var x=0;x<k.length;++x){var N=k[x],C="object"==typeof N&&void 0!==N.value?N.value:h[N];if(!i||null!==C){var A=m(h)?"function"==typeof e?e(n,N):n:n+(c?"."+N:"["+N+"]");O(T,t(C,A,e,o,i,u,f,a,c,l,s,v,p,y))}}return T},T=Object.prototype.hasOwnProperty,$=Array.isArray,x={allowDots:!1,allowPrototypes:!1,arrayLimit:20,charset:"utf-8",charsetSentinel:!1,comma:!1,decoder:b.decode,delimiter:"&",depth:5,ignoreQueryPrefix:!1,interpretNumericEntities:!1,parameterLimit:1e3,parseArrays:!0,plainObjects:!1,strictNullHandling:!1},N=function(t){return t.replace(/&#(\d+);/g,function(t,r){return String.fromCharCode(parseInt(r,10))})},C=function(t,r){return t&&"string"==typeof t&&r.comma&&t.indexOf(",")>-1?t.split(","):t},A=function(t,r,n,e){if(t){var o=n.allowDots?t.replace(/\.([^.[]+)/g,"[$1]"):t,i=/(\[[^[\]]*])/g,u=n.depth>0&&/(\[[^[\]]*])/.exec(o),f=u?o.slice(0,u.index):o,a=[];if(f){if(!n.plainObjects&&T.call(Object.prototype,f)&&!n.allowPrototypes)return;a.push(f)}for(var c=0;n.depth>0&&null!==(u=i.exec(o))&&c<n.depth;){if(c+=1,!n.plainObjects&&T.call(Object.prototype,u[1].slice(1,-1))&&!n.allowPrototypes)return;a.push(u[1])}return u&&a.push("["+o.slice(u.index)+"]"),function(t,r,n,e){for(var o=e?r:C(r,n),i=t.length-1;i>=0;--i){var u,f=t[i];if("[]"===f&&n.parseArrays)u=[].concat(o);else{u=n.plainObjects?Object.create(null):{};var a="["===f.charAt(0)&&"]"===f.charAt(f.length-1)?f.slice(1,-1):f,c=parseInt(a,10);n.parseArrays||""!==a?!isNaN(c)&&f!==a&&String(c)===a&&c>=0&&n.parseArrays&&c<=n.arrayLimit?(u=[])[c]=o:"__proto__"!==a&&(u[a]=o):u={0:o}}o=u}return o}(a,r,n,e)}},D=function(t,r){var n=function(t){if(!t)return x;if(null!=t.decoder&&"function"!=typeof t.decoder)throw new TypeError("Decoder has to be a function.");if(void 0!==t.charset&&"utf-8"!==t.charset&&"iso-8859-1"!==t.charset)throw new TypeError("The charset option must be either utf-8, iso-8859-1, or undefined");return{allowDots:void 0===t.allowDots?x.allowDots:!!t.allowDots,allowPrototypes:"boolean"==typeof t.allowPrototypes?t.allowPrototypes:x.allowPrototypes,arrayLimit:"number"==typeof t.arrayLimit?t.arrayLimit:x.arrayLimit,charset:void 0===t.charset?x.charset:t.charset,charsetSentinel:"boolean"==typeof t.charsetSentinel?t.charsetSentinel:x.charsetSentinel,comma:"boolean"==typeof t.comma?t.comma:x.comma,decoder:"function"==typeof t.decoder?t.decoder:x.decoder,delimiter:"string"==typeof t.delimiter||b.isRegExp(t.delimiter)?t.delimiter:x.delimiter,depth:"number"==typeof t.depth||!1===t.depth?+t.depth:x.depth,ignoreQueryPrefix:!0===t.ignoreQueryPrefix,interpretNumericEntities:"boolean"==typeof t.interpretNumericEntities?t.interpretNumericEntities:x.interpretNumericEntities,parameterLimit:"number"==typeof t.parameterLimit?t.parameterLimit:x.parameterLimit,parseArrays:!1!==t.parseArrays,plainObjects:"boolean"==typeof t.plainObjects?t.plainObjects:x.plainObjects,strictNullHandling:"boolean"==typeof t.strictNullHandling?t.strictNullHandling:x.strictNullHandling}}(r);if(""===t||null==t)return n.plainObjects?Object.create(null):{};for(var e="string"==typeof t?function(t,r){var n,e={},o=(r.ignoreQueryPrefix?t.replace(/^\?/,""):t).split(r.delimiter,Infinity===r.parameterLimit?void 0:r.parameterLimit),i=-1,u=r.charset;if(r.charsetSentinel)for(n=0;n<o.length;++n)0===o[n].indexOf("utf8=")&&("utf8=%E2%9C%93"===o[n]?u="utf-8":"utf8=%26%2310003%3B"===o[n]&&(u="iso-8859-1"),i=n,n=o.length);for(n=0;n<o.length;++n)if(n!==i){var f,a,c=o[n],l=c.indexOf("]="),s=-1===l?c.indexOf("="):l+1;-1===s?(f=r.decoder(c,x.decoder,u,"key"),a=r.strictNullHandling?null:""):(f=r.decoder(c.slice(0,s),x.decoder,u,"key"),a=b.maybeMap(C(c.slice(s+1),r),function(t){return r.decoder(t,x.decoder,u,"value")})),a&&r.interpretNumericEntities&&"iso-8859-1"===u&&(a=N(a)),c.indexOf("[]=")>-1&&(a=$(a)?[a]:a),e[f]=T.call(e,f)?b.combine(e[f],a):a}return e}(t,n):t,o=n.plainObjects?Object.create(null):{},i=Object.keys(e),u=0;u<i.length;++u){var f=i[u],a=A(f,e[f],n,"string"==typeof t);o=b.merge(o,a,n)}return b.compact(o)},P=/*#__PURE__*/function(){function t(t,r,n){var e,o;this.name=t,this.definition=r,this.bindings=null!=(e=r.bindings)?e:{},this.wheres=null!=(o=r.wheres)?o:{},this.config=n}var n=t.prototype;return n.matchesUrl=function(t){var r,n=this;if(!this.definition.methods.includes("GET"))return!1;var e=this.template.replace(/[.*+$()[\]]/g,"\\$&").replace(/(\/?){([^}?]*)(\??)}/g,function(t,r,e,o){var i,u="(?<"+e+">"+((null==(i=n.wheres[e])?void 0:i.replace(/(^\^)|(\$$)/g,""))||"[^/?]+")+")";return o?"("+r+u+")?":""+r+u}).replace(/^\w+:\/\//,""),o=t.replace(/^\w+:\/\//,"").split("?"),i=o[0],u=o[1],f=null!=(r=new RegExp("^"+e+"/?$").exec(i))?r:new RegExp("^"+e+"/?$").exec(decodeURI(i));if(f){for(var a in f.groups)f.groups[a]="string"==typeof f.groups[a]?decodeURIComponent(f.groups[a]):f.groups[a];return{params:f.groups,query:D(u)}}return!1},n.compile=function(t){var r=this;return this.parameterSegments.length?this.template.replace(/{([^}?]+)(\??)}/g,function(n,e,o){var i,u;if(!o&&[null,void 0].includes(t[e]))throw new Error("Ziggy error: '"+e+"' parameter is required for route '"+r.name+"'.");if(r.wheres[e]&&!new RegExp("^"+(o?"("+r.wheres[e]+")?":r.wheres[e])+"$").test(null!=(u=t[e])?u:""))throw new Error("Ziggy error: '"+e+"' parameter '"+t[e]+"' does not match required format '"+r.wheres[e]+"' for route '"+r.name+"'.");return encodeURI(null!=(i=t[e])?i:"").replace(/%7C/g,"|").replace(/%25/g,"%").replace(/\$/g,"%24")}).replace(this.config.absolute?/(\.[^/]+?)(\/\/)/:/(^)(\/\/)/,"$1/").replace(/\/+$/,""):this.template},r(t,[{key:"template",get:function(){var t=(this.origin+"/"+this.definition.uri).replace(/\/+$/,"");return""===t?"/":t}},{key:"origin",get:function(){return this.config.absolute?this.definition.domain?""+this.config.url.match(/^\w+:\/\//)[0]+this.definition.domain+(this.config.port?":"+this.config.port:""):this.config.url:""}},{key:"parameterSegments",get:function(){var t,r;return null!=(t=null==(r=this.template.match(/{[^}?]+\??}/g))?void 0:r.map(function(t){return{name:t.replace(/{|\??}/g,""),required:!/\?}$/.test(t)}}))?t:[]}}])}(),F=/*#__PURE__*/function(t){function e(r,e,o,i){var u;if(void 0===o&&(o=!0),(u=t.call(this)||this).t=null!=i?i:"undefined"!=typeof Ziggy?Ziggy:null==globalThis?void 0:globalThis.Ziggy,u.t=n({},u.t,{absolute:o}),r){if(!u.t.routes[r])throw new Error("Ziggy error: route '"+r+"' is not in the route list.");u.i=new P(r,u.t.routes[r],u.t),u.u=u.l(e)}return u}var o,u;u=t,(o=e).prototype=Object.create(u.prototype),o.prototype.constructor=o,i(o,u);var f=e.prototype;return f.toString=function(){var t=this,r=Object.keys(this.u).filter(function(r){return!t.i.parameterSegments.some(function(t){return t.name===r})}).filter(function(t){return"_query"!==t}).reduce(function(r,e){var o;return n({},r,((o={})[e]=t.u[e],o))},{});return this.i.compile(this.u)+function(t,r){var n,e=t,o=function(t){if(!t)return S;if(null!=t.encoder&&"function"!=typeof t.encoder)throw new TypeError("Encoder has to be a function.");var r=t.charset||S.charset;if(void 0!==t.charset&&"utf-8"!==t.charset&&"iso-8859-1"!==t.charset)throw new TypeError("The charset option must be either utf-8, iso-8859-1, or undefined");var n=s.default;if(void 0!==t.format){if(!h.call(s.formatters,t.format))throw new TypeError("Unknown format option provided.");n=t.format}var e=s.formatters[n],o=S.filter;return("function"==typeof t.filter||m(t.filter))&&(o=t.filter),{addQueryPrefix:"boolean"==typeof t.addQueryPrefix?t.addQueryPrefix:S.addQueryPrefix,allowDots:void 0===t.allowDots?S.allowDots:!!t.allowDots,charset:r,charsetSentinel:"boolean"==typeof t.charsetSentinel?t.charsetSentinel:S.charsetSentinel,delimiter:void 0===t.delimiter?S.delimiter:t.delimiter,encode:"boolean"==typeof t.encode?t.encode:S.encode,encoder:"function"==typeof t.encoder?t.encoder:S.encoder,encodeValuesOnly:"boolean"==typeof t.encodeValuesOnly?t.encodeValuesOnly:S.encodeValuesOnly,filter:o,format:n,formatter:e,serializeDate:"function"==typeof t.serializeDate?t.serializeDate:S.serializeDate,skipNulls:"boolean"==typeof t.skipNulls?t.skipNulls:S.skipNulls,sort:"function"==typeof t.sort?t.sort:null,strictNullHandling:"boolean"==typeof t.strictNullHandling?t.strictNullHandling:S.strictNullHandling}}(r);"function"==typeof o.filter?e=(0,o.filter)("",e):m(o.filter)&&(n=o.filter);var i=[];if("object"!=typeof e||null===e)return"";var u=g[r&&r.arrayFormat in g?r.arrayFormat:r&&"indices"in r?r.indices?"indices":"repeat":"indices"];n||(n=Object.keys(e)),o.sort&&n.sort(o.sort);for(var f=0;f<n.length;++f){var a=n[f];o.skipNulls&&null===e[a]||O(i,k(e[a],a,u,o.strictNullHandling,o.skipNulls,o.encode?o.encoder:null,o.filter,o.sort,o.allowDots,o.serializeDate,o.format,o.formatter,o.encodeValuesOnly,o.charset))}var c=i.join(o.delimiter),l=!0===o.addQueryPrefix?"?":"";return o.charsetSentinel&&(l+="iso-8859-1"===o.charset?"utf8=%26%2310003%3B&":"utf8=%E2%9C%93&"),c.length>0?l+c:""}(n({},r,this.u._query),{addQueryPrefix:!0,arrayFormat:"indices",encodeValuesOnly:!0,skipNulls:!0,encoder:function(t,r){return"boolean"==typeof t?Number(t):r(t)}})},f.v=function(t){var r=this;t?this.t.absolute&&t.startsWith("../../index.html")&&(t=this.p().host+t):t=this.h();var e={},o=Object.entries(this.t.routes).find(function(n){return e=new P(n[0],n[1],r.t).matchesUrl(t)})||[void 0,void 0];return n({name:o[0]},e,{route:o[1]})},f.h=function(){var t=this.p(),r=t.pathname,n=t.search;return(this.t.absolute?t.host+r:r.replace(this.t.url.replace(/^\w*:\/\/[^/]+/,""),"").replace(/^\/+/,"/"))+n},f.current=function(t,r){var e=this.v(),o=e.name,i=e.params,u=e.query,f=e.route;if(!t)return o;var a=new RegExp("^"+t.replace(/\./g,"\\.").replace(/\*/g,".*")+"$").test(o);if([null,void 0].includes(r)||!a)return a;var c=new P(o,f,this.t);r=this.l(r,c);var l=n({},i,u);if(Object.values(r).every(function(t){return!t})&&!Object.values(l).some(function(t){return void 0!==t}))return!0;var s=function(t,r){return Object.entries(t).every(function(t){var n=t[0],e=t[1];return Array.isArray(e)&&Array.isArray(r[n])?e.every(function(t){return r[n].includes(t)}):"object"==typeof e&&"object"==typeof r[n]&&null!==e&&null!==r[n]?s(e,r[n]):r[n]==e})};return s(r,l)},f.p=function(){var t,r,n,e,o,i,u="undefined"!=typeof window?window.location:{},f=u.host,a=u.pathname,c=u.search;return{host:null!=(t=null==(r=this.t.location)?void 0:r.host)?t:void 0===f?"":f,pathname:null!=(n=null==(e=this.t.location)?void 0:e.pathname)?n:void 0===a?"":a,search:null!=(o=null==(i=this.t.location)?void 0:i.search)?o:void 0===c?"":c}},f.has=function(t){return this.t.routes.hasOwnProperty(t)},f.l=function(t,r){var e=this;void 0===t&&(t={}),void 0===r&&(r=this.i),null!=t||(t={}),t=["string","number"].includes(typeof t)?[t]:t;var o=r.parameterSegments.filter(function(t){return!e.t.defaults[t.name]});if(Array.isArray(t))t=t.reduce(function(t,r,e){var i,u;return n({},t,o[e]?((i={})[o[e].name]=r,i):"object"==typeof r?r:((u={})[r]="",u))},{});else if(1===o.length&&!t[o[0].name]&&(t.hasOwnProperty(Object.values(r.bindings)[0])||t.hasOwnProperty("id"))){var i;(i={})[o[0].name]=t,t=i}return n({},this.m(r),this.j(t,r))},f.m=function(t){var r=this;return t.parameterSegments.filter(function(t){return r.t.defaults[t.name]}).reduce(function(t,e,o){var i,u=e.name;return n({},t,((i={})[u]=r.t.defaults[u],i))},{})},f.j=function(t,r){var e=r.bindings,o=r.parameterSegments;return Object.entries(t).reduce(function(t,r){var i,u,f=r[0],a=r[1];if(!a||"object"!=typeof a||Array.isArray(a)||!o.some(function(t){return t.name===f}))return n({},t,((u={})[f]=a,u));if(!a.hasOwnProperty(e[f])){if(!a.hasOwnProperty("id"))throw new Error("Ziggy error: object passed as '"+f+"' parameter is missing route model binding key '"+e[f]+"'.");e[f]="id"}return n({},t,((i={})[f]=a[e[f]],i))},{})},f.valueOf=function(){return this.toString()},r(e,[{key:"params",get:function(){var t=this.v();return n({},t.params,t.query)}},{key:"routeParams",get:function(){return this.v().params}},{key:"queryParams",get:function(){return this.v().query}}])}(/*#__PURE__*/f(String));return function(t,r,n,e){var o=new F(t,r,n,e);return t?o.toString():o}});
+</script>    <link rel="preload" as="style" href="../../build/assets/app-Cq7E6EG6.css" /><link rel="modulepreload" href="../../build/assets/app-XqlMA_nN.js" /><link rel="stylesheet" href="../../build/assets/app-Cq7E6EG6.css" data-navigate-track="reload" /><script type="module" src="../../build/assets/app-XqlMA_nN.js" data-navigate-track="reload"></script>    <meta name="description" content="AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures." inertia>
+<meta name="keywords" content="algorithm prompts, data structure templates, implementation prompts" inertia>
+<link rel="canonical" href="algorithm-implementation.html" inertia>
+<meta property="og:title" content="Algorithm Prompts | AI Templates for Data Structures & Algorithms" inertia>
+<meta property="og:description" content="AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures." inertia>
+<meta property="og:type" content="article" inertia>
+<meta property="og:url" content="https://promptoptimizer.tools/prompts/development/algorithm-implementation" inertia>
+<meta property="og:site_name" content="Prompt Optimizer" inertia>
+<meta name="twitter:card" content="summary_large_image" inertia>
+<meta name="twitter:title" content="Algorithm Prompts | AI Templates for Data Structures & Algorithms" inertia>
+<meta name="twitter:description" content="AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures." inertia>
+<meta name="twitter:site" content="@promptoptimizer" inertia>
+<title inertia>Algorithm Prompts | AI Templates for Data Structures & Algorithms - Prompt Optimizer</title>
+    <!-- Google Analytics (Production Only) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-G3R7DSECZG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-G3R7DSECZG');
+    </script>
+    
+    <!-- Google AdSense (Production Only) -->
+        <script async src="../../../pagead2.googlesyndication.com/pagead/js/fa81d.txt?client=ca-pub-7318220345640187"
+        crossorigin="anonymous"></script>
+    </head>
+
+<body class="font-sans antialiased">
+    <div id="app" data-page="{&quot;component&quot;:&quot;Prompts/Show&quot;,&quot;props&quot;:{&quot;errors&quot;:{},&quot;hasBlogPosts&quot;:true,&quot;ziggy&quot;:{&quot;url&quot;:&quot;https://promptoptimizer.tools&quot;,&quot;port&quot;:null,&quot;defaults&quot;:[],&quot;routes&quot;:{&quot;filament.exports.download&quot;:{&quot;uri&quot;:&quot;filament/exports/{export}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;export&quot;],&quot;bindings&quot;:{&quot;export&quot;:&quot;id&quot;}},&quot;filament.imports.failed-rows.download&quot;:{&quot;uri&quot;:&quot;filament/imports/{import}/failed-rows/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;import&quot;],&quot;bindings&quot;:{&quot;import&quot;:&quot;id&quot;}},&quot;filament.admin.auth.login&quot;:{&quot;uri&quot;:&quot;admin/login&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.auth.logout&quot;:{&quot;uri&quot;:&quot;admin/logout&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;filament.admin.pages.dashboard&quot;:{&quot;uri&quot;:&quot;admin&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.pages.system-logs&quot;:{&quot;uri&quot;:&quot;admin/system-logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.index&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.create&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.affiliate-programs.edit&quot;:{&quot;uri&quot;:&quot;admin/affiliate-programs/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.blog-generation-logs.index&quot;:{&quot;uri&quot;:&quot;admin/blog-generation-logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-generation-logs.view&quot;:{&quot;uri&quot;:&quot;admin/blog-generation-logs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.blog-topics.index&quot;:{&quot;uri&quot;:&quot;admin/blog-topics&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-topics.create&quot;:{&quot;uri&quot;:&quot;admin/blog-topics/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.blog-topics.edit&quot;:{&quot;uri&quot;:&quot;admin/blog-topics/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.failed-jobs.index&quot;:{&quot;uri&quot;:&quot;admin/failed-jobs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.failed-jobs.view&quot;:{&quot;uri&quot;:&quot;admin/failed-jobs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.feedback.index&quot;:{&quot;uri&quot;:&quot;admin/feedback&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.feedback.create&quot;:{&quot;uri&quot;:&quot;admin/feedback/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.feedback.edit&quot;:{&quot;uri&quot;:&quot;admin/feedback/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.posts.index&quot;:{&quot;uri&quot;:&quot;admin/posts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.posts.create&quot;:{&quot;uri&quot;:&quot;admin/posts/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.posts.edit&quot;:{&quot;uri&quot;:&quot;admin/posts/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.prompt-optimizations.index&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.prompt-optimizations.create&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.prompt-optimizations.edit&quot;:{&quot;uri&quot;:&quot;admin/prompt-optimizations/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.queued-jobs.index&quot;:{&quot;uri&quot;:&quot;admin/queued-jobs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.queued-jobs.view&quot;:{&quot;uri&quot;:&quot;admin/queued-jobs/{record}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.usage-trackings.index&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.usage-trackings.create&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.usage-trackings.edit&quot;:{&quot;uri&quot;:&quot;admin/usage-trackings/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;filament.admin.resources.users.index&quot;:{&quot;uri&quot;:&quot;admin/users&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.users.create&quot;:{&quot;uri&quot;:&quot;admin/users/create&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;filament.admin.resources.users.edit&quot;:{&quot;uri&quot;:&quot;admin/users/{record}/edit&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;record&quot;]},&quot;livewire.upload-file&quot;:{&quot;uri&quot;:&quot;livewire/upload-file&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;livewire.preview-file&quot;:{&quot;uri&quot;:&quot;livewire/preview-file/{filename}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;filename&quot;]},&quot;log-viewer.hosts&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/hosts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders.request-download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/download/request&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.folders.clear-cache&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/clear-cache&quot;,&quot;methods&quot;:[&quot;POST&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.folders.delete&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}&quot;,&quot;methods&quot;:[&quot;DELETE&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.files&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.files.request-download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/download/request&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.clear-cache&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/clear-cache&quot;,&quot;methods&quot;:[&quot;POST&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.delete&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}&quot;,&quot;methods&quot;:[&quot;DELETE&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.files.clear-cache-all&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/clear-cache-all&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;log-viewer.files.delete-multiple-files&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/delete-multiple-files&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;log-viewer.logs&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/logs&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;log-viewer.folders.download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/folders/{folderIdentifier}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;folderIdentifier&quot;]},&quot;log-viewer.files.download&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/api/files/{fileIdentifier}/download&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;fileIdentifier&quot;]},&quot;log-viewer.index&quot;:{&quot;uri&quot;:&quot;admin/log-viewer/{view?}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;view&quot;:&quot;(.*)&quot;},&quot;parameters&quot;:[&quot;view&quot;]},&quot;api.optimize-prompt&quot;:{&quot;uri&quot;:&quot;api/optimize-prompt&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;api.generate-questions&quot;:{&quot;uri&quot;:&quot;api/generate-questions&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;prompt.usage-stats&quot;:{&quot;uri&quot;:&quot;api/usage-stats&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;api.feedback&quot;:{&quot;uri&quot;:&quot;api/feedback&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;home&quot;:{&quot;uri&quot;:&quot;/&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;prompt.optimize&quot;:{&quot;uri&quot;:&quot;optimize&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;prompt.questions&quot;:{&quot;uri&quot;:&quot;questions&quot;,&quot;methods&quot;:[&quot;POST&quot;]},&quot;admin.analytics&quot;:{&quot;uri&quot;:&quot;api/analytics&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;examples&quot;:{&quot;uri&quot;:&quot;examples&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;guide&quot;:{&quot;uri&quot;:&quot;guide&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;history&quot;:{&quot;uri&quot;:&quot;history&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;privacy&quot;:{&quot;uri&quot;:&quot;privacy&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;terms&quot;:{&quot;uri&quot;:&quot;terms&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;about&quot;:{&quot;uri&quot;:&quot;about&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;blog.index&quot;:{&quot;uri&quot;:&quot;blog&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;blog.preview&quot;:{&quot;uri&quot;:&quot;blog/preview/{token}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;token&quot;]},&quot;blog.show&quot;:{&quot;uri&quot;:&quot;blog/{slug}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;slug&quot;:&quot;^(?!images).*$&quot;},&quot;parameters&quot;:[&quot;slug&quot;]},&quot;prompts.index&quot;:{&quot;uri&quot;:&quot;prompts&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;prompts.category&quot;:{&quot;uri&quot;:&quot;prompts/{category}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;category&quot;]},&quot;prompts.show&quot;:{&quot;uri&quot;:&quot;prompts/{category}/{template}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;parameters&quot;:[&quot;category&quot;,&quot;template&quot;]},&quot;sitemap&quot;:{&quot;uri&quot;:&quot;sitemap.xml&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;]},&quot;storage.local&quot;:{&quot;uri&quot;:&quot;storage/{path}&quot;,&quot;methods&quot;:[&quot;GET&quot;,&quot;HEAD&quot;],&quot;wheres&quot;:{&quot;path&quot;:&quot;.*&quot;},&quot;parameters&quot;:[&quot;path&quot;]},&quot;livewire.update&quot;:{&quot;uri&quot;:&quot;livewire/update&quot;,&quot;methods&quot;:[&quot;POST&quot;]}},&quot;location&quot;:&quot;https://promptoptimizer.tools/prompts/development/algorithm-implementation&quot;},&quot;category&quot;:{&quot;slug&quot;:&quot;development&quot;,&quot;name&quot;:&quot;Development&quot;},&quot;template&quot;:{&quot;slug&quot;:&quot;algorithm-implementation&quot;,&quot;title&quot;:&quot;Algorithm Implementation Prompt Templates&quot;,&quot;meta_title&quot;:&quot;Algorithm Prompts | AI Templates for Data Structures &amp; Algorithms&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures.&quot;,&quot;keywords&quot;:[&quot;algorithm prompts&quot;,&quot;data structure templates&quot;,&quot;implementation prompts&quot;],&quot;overview&quot;:&quot;Algorithm implementation prompts help you write efficient, correct implementations of data structures and algorithms. These templates cover sorting, searching, graph algorithms, flexible programming, and custom data structures with proper time/space complexity analysis.&quot;,&quot;best_practices&quot;:[&quot;Specify the programming language and any constraints (memory limits, time limits, input size ranges)&quot;,&quot;Describe the expected time and space complexity requirements upfront&quot;,&quot;Include edge cases that must be handled (empty inputs, duplicates, negative numbers)&quot;,&quot;Mention if you need an iterative vs recursive solution, or in-place vs using extra space&quot;,&quot;Provide sample inputs and expected outputs to verify correctness&quot;],&quot;prompts&quot;:[{&quot;name&quot;:&quot;Data Structure Implementation&quot;,&quot;template&quot;:&quot;Implement a [DATA_STRUCTURE] in [LANGUAGE] with the following operations:\n\nRequired operations:\n[OPERATIONS_LIST]\n\nConstraints:\n- [TIME_COMPLEXITY_REQUIREMENTS]\n- [SPACE_REQUIREMENTS]\n\nAdditional requirements:\n- [ADDITIONAL_REQUIREMENTS]\n\nInclude time complexity analysis for each operation.&quot;,&quot;example_input&quot;:&quot;Implement a LRU (Least Recently Used) Cache in Python with the following operations:\n\nRequired operations:\n- get(key): Return the value if key exists, otherwise return -1\n- put(key, value): Insert or update the value. Evict LRU item if at capacity\n\nConstraints:\n- Both operations must be O(1) time complexity\n- Space complexity O(capacity)\n\nAdditional requirements:\n- Thread-safe implementation\n- Support for TTL (time-to-live) per entry\n- Callback function when items are evicted&quot;,&quot;example_output&quot;:&quot;```python\nimport threading\nimport time\nfrom typing import TypeVar, Generic, Optional, Callable, Dict\nfrom dataclasses import dataclass\n\nK = TypeVar(&#39;K&#39;)\nV = TypeVar(&#39;V&#39;)\n\n@dataclass\nclass CacheEntry(Generic[K, V]):\n \&quot;\&quot;\&quot;Doubly-linked list node with TTL support.\&quot;\&quot;\&quot;\n key: K\n value: V\n prev: Optional[&#39;CacheEntry[K, V]&#39;] = None\n next: Optional[&#39;CacheEntry[K, V]&#39;] = None\n expires_at: Optional[float] = None # Unix timestamp\n \n def is_expired(self) -&gt; bool:\n if self.expires_at is None:\n return False\n return time.time() &gt; self.expires_at\n\n\nclass LRUCache(Generic[K, V]):\n \&quot;\&quot;\&quot;\n Thread-safe LRU Cache with O(1) get/put operations.\n \n Implementation uses a hash map + doubly-linked list:\n - Hash map: O(1) key lookup\n - Doubly-linked list: O(1) insertion/removal for LRU ordering\n \n Time Complexity:\n - get(key): O(1)\n - put(key, value): O(1)\n \n Space Complexity: O(capacity)\n \&quot;\&quot;\&quot;\n \n def __init__(\n self,\n capacity: int,\n default_ttl: Optional[float] = None,\n on_evict: Optional[Callable[[K, V], None]] = None\n ):\n \&quot;\&quot;\&quot;\n Args:\n capacity: Maximum number of items in cache\n default_ttl: Default time-to-live in seconds (None = no expiry)\n on_evict: Callback function called when item is evicted\n \&quot;\&quot;\&quot;\n if capacity &lt;= 0:\n raise ValueError(\&quot;Capacity must be positive\&quot;)\n \n self._capacity = capacity\n self._default_ttl = default_ttl\n self._on_evict = on_evict\n \n # Hash map for O(1) lookup\n self._cache: Dict[K, CacheEntry[K, V]] = {}\n \n # Dummy head and tail for easier list manipulation\n self._head: CacheEntry[K, V] = CacheEntry(None, None) # type: ignore\n self._tail: CacheEntry[K, V] = CacheEntry(None, None) # type: ignore\n self._head.next = self._tail\n self._tail.prev = self._head\n \n # Thread safety\n self._lock = threading.RLock()\n \n def get(self, key: K) -&gt; Optional[V]:\n \&quot;\&quot;\&quot;\n Get value by key. Returns None if not found or expired.\n \n Time Complexity: O(1)\n \&quot;\&quot;\&quot;\n with self._lock:\n if key not in self._cache:\n return None\n \n entry = self._cache[key]\n \n # Check TTL expiration\n if entry.is_expired():\n self._remove_entry(entry)\n self._notify_eviction(entry)\n return None\n \n # Move to front (most recently used)\n self._move_to_front(entry)\n return entry.value\n \n def put(\n self,\n key: K,\n value: V,\n ttl: Optional[float] = None\n ) -&gt; None:\n \&quot;\&quot;\&quot;\n Insert or update a key-value pair.\n \n Time Complexity: O(1)\n \n Args:\n key: Cache key\n value: Cache value\n ttl: Time-to-live in seconds (None = use default_ttl)\n \&quot;\&quot;\&quot;\n with self._lock:\n # Calculate expiration time\n effective_ttl = ttl if ttl is not None else self._default_ttl\n expires_at = time.time() + effective_ttl if effective_ttl else None\n \n # Update existing entry\n if key in self._cache:\n entry = self._cache[key]\n entry.value = value\n entry.expires_at = expires_at\n self._move_to_front(entry)\n return\n \n # Create new entry\n entry = CacheEntry(\n key=key,\n value=value,\n expires_at=expires_at\n )\n \n # Evict if at capacity\n if len(self._cache) &gt;= self._capacity:\n self._evict_lru()\n \n # Add to cache and front of list\n self._cache[key] = entry\n self._add_to_front(entry)\n \n def delete(self, key: K) -&gt; bool:\n \&quot;\&quot;\&quot;\n Explicitly remove a key from cache.\n \n Time Complexity: O(1)\n Returns: True if key existed and was removed\n \&quot;\&quot;\&quot;\n with self._lock:\n if key not in self._cache:\n return False\n \n entry = self._cache[key]\n self._remove_entry(entry)\n return True\n \n def clear(self) -&gt; None:\n \&quot;\&quot;\&quot;Remove all entries from cache. O(n)\&quot;\&quot;\&quot;\n with self._lock:\n self._cache.clear()\n self._head.next = self._tail\n self._tail.prev = self._head\n \n def _add_to_front(self, entry: CacheEntry[K, V]) -&gt; None:\n \&quot;\&quot;\&quot;Add entry right after head. O(1)\&quot;\&quot;\&quot;\n entry.prev = self._head\n entry.next = self._head.next\n self._head.next.prev = entry\n self._head.next = entry\n \n def _remove_entry(self, entry: CacheEntry[K, V]) -&gt; None:\n \&quot;\&quot;\&quot;Remove entry from list and cache. O(1)\&quot;\&quot;\&quot;\n # Remove from doubly-linked list\n entry.prev.next = entry.next\n entry.next.prev = entry.prev\n \n # Remove from hash map\n del self._cache[entry.key]\n \n def _move_to_front(self, entry: CacheEntry[K, V]) -&gt; None:\n \&quot;\&quot;\&quot;Move existing entry to front of list. O(1)\&quot;\&quot;\&quot;\n # Remove from current position\n entry.prev.next = entry.next\n entry.next.prev = entry.prev\n \n # Add to front\n self._add_to_front(entry)\n \n def _evict_lru(self) -&gt; None:\n \&quot;\&quot;\&quot;Remove least recently used entry (before tail). O(1)\&quot;\&quot;\&quot;\n lru_entry = self._tail.prev\n \n if lru_entry is self._head:\n return # Empty cache\n \n self._remove_entry(lru_entry)\n self._notify_eviction(lru_entry)\n \n def _notify_eviction(self, entry: CacheEntry[K, V]) -&gt; None:\n \&quot;\&quot;\&quot;Call eviction callback if registered.\&quot;\&quot;\&quot;\n if self._on_evict:\n try:\n self._on_evict(entry.key, entry.value)\n except Exception:\n pass # Don&#39;t let callback errors break cache\n \n @property\n def size(self) -&gt; int:\n \&quot;\&quot;\&quot;Current number of items in cache.\&quot;\&quot;\&quot;\n with self._lock:\n return len(self._cache)\n \n @property\n def capacity(self) -&gt; int:\n \&quot;\&quot;\&quot;Maximum cache capacity.\&quot;\&quot;\&quot;\n return self._capacity\n \n def __contains__(self, key: K) -&gt; bool:\n \&quot;\&quot;\&quot;Check if key exists (without updating LRU order).\&quot;\&quot;\&quot;\n with self._lock:\n if key not in self._cache:\n return False\n return not self._cache[key].is_expired()\n \n def __len__(self) -&gt; int:\n return self.size\n\n\n# Usage example\nif __name__ == \&quot;__main__\&quot;:\n evicted_items = []\n \n cache = LRUCache[str, int](\n capacity=3,\n default_ttl=60.0, # 60 seconds default TTL\n on_evict=lambda k, v: evicted_items.append((k, v))\n )\n \n # Basic operations\n cache.put(\&quot;a\&quot;, 1)\n cache.put(\&quot;b\&quot;, 2)\n cache.put(\&quot;c\&quot;, 3)\n \n print(cache.get(\&quot;a\&quot;)) # 1 - \&quot;a\&quot; is now most recently used\n \n cache.put(\&quot;d\&quot;, 4) # Evicts \&quot;b\&quot; (LRU)\n print(evicted_items) # [(&#39;b&#39;, 2)]\n \n print(cache.get(\&quot;b\&quot;)) # None - was evicted\n print(cache.get(\&quot;c\&quot;)) # 3\n \n # With custom TTL\n cache.put(\&quot;e\&quot;, 5, ttl=0.001) # Expires in 1ms\n time.sleep(0.01)\n print(cache.get(\&quot;e\&quot;)) # None - expired\n```\n\n**Complexity Analysis:**\n\n| Operation | Time | Space | Notes |\n|-----------|------|-------|-------|\n| `get()` | O(1) | O(1) | Hash lookup + list pointer updates |\n| `put()` | O(1) | O(1) | Hash insert + list pointer updates |\n| `delete()` | O(1) | O(1) | Hash delete + list pointer updates |\n| `clear()` | O(n) | O(1) | Must clear hash map |\n| Overall | - | O(capacity) | Hash map + doubly-linked list |&quot;,&quot;when_to_use&quot;:&quot;When implementing cache systems, in-memory stores, or any data structure that needs to track recency with efficient access patterns.&quot;,&quot;pro_tips&quot;:[&quot;Always use dummy head/tail nodes in doubly-linked lists to simplify edge cases&quot;,&quot;Use RLock instead of Lock for reentrant calls in Python thread-safe code&quot;,&quot;Consider using collections.OrderedDict for a simpler (but less customizable) LRU cache&quot;]},{&quot;name&quot;:&quot;Sorting Algorithm Implementation&quot;,&quot;template&quot;:&quot;Implement [SORTING_ALGORITHM] in [LANGUAGE].\n\nRequirements:\n- Input: [INPUT_TYPE]\n- Must handle: [EDGE_CASES]\n- Stability requirement: [stable/unstable]\n- In-place requirement: [yes/no]\n\nExpected complexity:\n- Time: [TIME_COMPLEXITY]\n- Space: [SPACE_COMPLEXITY]\n\nInclude step-by-step explanation of the algorithm.&quot;,&quot;example_input&quot;:&quot;Implement Merge Sort in TypeScript.\n\nRequirements:\n- Input: Generic array with custom comparator support\n- Must handle: Empty arrays, single elements, already sorted, reverse sorted, duplicates\n- Stability requirement: stable (equal elements maintain relative order)\n- In-place requirement: no (standard merge sort uses O(n) extra space)\n\nExpected complexity:\n- Time: O(n log n) in all cases\n- Space: O(n) for the temporary arrays&quot;,&quot;example_output&quot;:&quot;```typescript\n/**\n * Merge Sort Implementation\n * \n * Algorithm Overview:\n * 1. Divide: Split array into two halves\n * 2. Conquer: Recursively sort each half\n * 3. Combine: Merge the sorted halves\n * \n * Time Complexity: O(n log n) - always, regardless of input\n * - We divide log(n) times\n * - Each level requires O(n) work to merge\n * \n * Space Complexity: O(n)\n * - Temporary arrays for merging\n * - Plus O(log n) call stack depth\n * \n * Stability: Yes - equal elements maintain their relative order\n * - When merging, we take from left array first on ties\n */\n\ntype Comparator&lt;T&gt; = (a: T, b: T) =&gt; number;\n\n/**\n * Default comparator for primitive types\n */\nfunction defaultComparator&lt;T&gt;(a: T, b: T): number {\n if (a &lt; b) return -1;\n if (a &gt; b) return 1;\n return 0;\n}\n\n/**\n * Merge Sort - Main function\n * \n * @param array - Array to sort\n * @param comparator - Custom comparison function (optional)\n * @returns New sorted array (original unchanged)\n */\nexport function mergeSort&lt;T&gt;(\n array: T[],\n comparator: Comparator&lt;T&gt; = defaultComparator\n): T[] {\n // Base cases\n if (array.length &lt;= 1) {\n return [...array]; // Return copy for consistency\n }\n\n // Divide: Find middle point\n const mid = Math.floor(array.length / 2);\n\n // Conquer: Recursively sort both halves\n const left = mergeSort(array.slice(0, mid), comparator);\n const right = mergeSort(array.slice(mid), comparator);\n\n // Combine: Merge sorted halves\n return merge(left, right, comparator);\n}\n\n/**\n * Merge two sorted arrays into one sorted array\n * \n * This is the key operation that maintains stability:\n * - When elements are equal, we take from the LEFT array first\n * - This preserves the original relative order of equal elements\n */\nfunction merge&lt;T&gt;(\n left: T[],\n right: T[],\n comparator: Comparator&lt;T&gt;\n): T[] {\n const result: T[] = [];\n let leftIndex = 0;\n let rightIndex = 0;\n\n // Compare elements from both arrays\n while (leftIndex &lt; left.length &amp;&amp; rightIndex &lt; right.length) {\n // Use &lt;= 0 (not &lt; 0) to maintain stability\n // When equal, take from left first to preserve original order\n if (comparator(left[leftIndex], right[rightIndex]) &lt;= 0) {\n result.push(left[leftIndex]);\n leftIndex++;\n } else {\n result.push(right[rightIndex]);\n rightIndex++;\n }\n }\n\n // Copy remaining elements (only one of these loops will execute)\n while (leftIndex &lt; left.length) {\n result.push(left[leftIndex]);\n leftIndex++;\n }\n\n while (rightIndex &lt; right.length) {\n result.push(right[rightIndex]);\n rightIndex++;\n }\n\n return result;\n}\n\n/**\n * Iterative Merge Sort (bottom-up approach)\n * \n * Avoids recursion overhead, same complexity.\n * Useful when stack depth is a concern.\n */\nexport function mergeSortIterative&lt;T&gt;(\n array: T[],\n comparator: Comparator&lt;T&gt; = defaultComparator\n): T[] {\n const n = array.length;\n if (n &lt;= 1) return [...array];\n\n // We&#39;ll alternate between two arrays\n let src = %5b...array%5d%3b/n.html let dest = new Array&lt;T&gt;(n);\n\n // Start with subarrays of size 1, double each iteration\n for (let size = 1; size &lt; n; size *= 2) {\n // Merge adjacent subarrays of current size\n for (let leftStart = 0; leftStart &lt; n; leftStart += 2 * size) {\n const mid = Math.min(leftStart + size, n);\n const rightEnd = Math.min(leftStart + 2 * size, n);\n\n // Merge src[leftStart..mid) and src[mid..rightEnd) into dest\n let left = leftStart;\n let right = mid;\n let destIndex = leftStart;\n\n while (left &lt; mid &amp;&amp; right &lt; rightEnd) {\n if (comparator(src[left], src[right]) &lt;= 0) {\n dest[destIndex++] = src[left++];\n } else {\n dest[destIndex++] = src[right++];\n }\n }\n\n while (left &lt; mid) {\n dest[destIndex++] = src[left++];\n }\n\n while (right &lt; rightEnd) {\n dest[destIndex++] = src[right++];\n }\n }\n\n // Swap src and dest for next iteration\n [src, dest] = [dest, src];\n }\n\n return src;\n}\n\n// ============ Usage Examples ============\n\n// Basic number sorting\nconst numbers = [64, 34, 25, 12, 22, 11, 90];\nconsole.log(mergeSort(numbers));\n// Output: [11, 12, 22, 25, 34, 64, 90]\n\n// String sorting\nconst strings = [&#39;banana&#39;, &#39;apple&#39;, &#39;cherry&#39;, &#39;date&#39;];\nconsole.log(mergeSort(strings));\n// Output: [&#39;apple&#39;, &#39;banana&#39;, &#39;cherry&#39;, &#39;date&#39;]\n\n// Custom object sorting (stable)\ninterface Person {\n name: string;\n age: number;\n}\n\nconst people: Person[] = [\n { name: &#39;Alice&#39;, age: 30 },\n { name: &#39;Bob&#39;, age: 25 },\n { name: &#39;Charlie&#39;, age: 30 },\n { name: &#39;David&#39;, age: 25 },\n];\n\n// Sort by age (stable - Alice stays before Charlie, Bob before David)\nconst sortedByAge = mergeSort(people, (a, b) =&gt; a.age - b.age);\nconsole.log(sortedByAge.map(p =&gt; p.name));\n// Output: [&#39;Bob&#39;, &#39;David&#39;, &#39;Alice&#39;, &#39;Charlie&#39;]\n\n// Descending order\nconst descending = mergeSort(numbers, (a, b) =&gt; b - a);\nconsole.log(descending);\n// Output: [90, 64, 34, 25, 22, 12, 11]\n\n// Edge cases\nconsole.log(mergeSort([])); // []\nconsole.log(mergeSort([1])); // [1]\nconsole.log(mergeSort([1, 1, 1])); // [1, 1, 1]\nconsole.log(mergeSort([3, 2, 1])); // [1, 2, 3]\nconsole.log(mergeSort([1, 2, 3])); // [1, 2, 3]\n```\n\n**Visual Example of Merge Sort:**\n\n```\nOriginal: [64, 34, 25, 12, 22, 11, 90]\n |\n +-----------+-----------+\n | |\n [64, 34, 25] [12, 22, 11, 90]\n | |\n +-----+-----+ +-----+-----+\n | | | |\n [64, 34] [25] [12, 22] [11, 90]\n | | |\n +--+--+ +--+--+ +--+--+\n | | | | | |\n [64] [34] [12] [22] [11] [90]\n | | | | | |\n +--+--+ +--+--+ +--+--+\n | | |\n [34, 64] [12, 22] [11, 90]\n | | |\n +-----+-----+ +-----+-----+\n | |\n [25, 34, 64] [11, 12, 22, 90]\n | |\n +-----------+-----------+\n |\n [11, 12, 22, 25, 34, 64, 90]\n```&quot;,&quot;when_to_use&quot;:&quot;When you need a guaranteed O(n log n) sort regardless of input, need stability, or are sorting linked lists (where merge sort excels).&quot;,&quot;pro_tips&quot;:[&quot;For large arrays of primitives, consider using the iterative version to avoid stack overflow&quot;,&quot;Merge sort is often the best choice for sorting linked lists since it doesn&#39;t need random access&quot;,&quot;Hybrid approaches switch to insertion sort for small subarrays (&lt; 10-15 elements)&quot;]},{&quot;name&quot;:&quot;Graph Algorithm Implementation&quot;,&quot;template&quot;:&quot;Implement [ALGORITHM_NAME] for [GRAPH_TYPE] graphs in [LANGUAGE].\n\nGraph representation: [ADJACENCY_LIST/MATRIX/EDGE_LIST]\n\nProblem to solve:\n[PROBLEM_DESCRIPTION]\n\nInput format:\n[INPUT_FORMAT]\n\nOutput requirements:\n[OUTPUT_REQUIREMENTS]\n\nHandle edge cases:\n[EDGE_CASES]&quot;,&quot;example_input&quot;:&quot;Implement Dijkstra&#39;s Algorithm for weighted directed graphs in Python.\n\nGraph representation: Adjacency list with edge weights\n\nProblem to solve:\nFind the shortest path from a source vertex to all other vertices in a graph with non-negative edge weights.\n\nInput format:\n- graph: Dict mapping vertex to list of (neighbor, weight) tuples\n- source: Starting vertex\n\nOutput requirements:\n- Return dict of shortest distances from source to each vertex\n- Return dict of previous vertices to reconstruct paths\n- Handle disconnected vertices (distance = infinity)\n\nHandle edge cases:\n- Source vertex not in graph\n- Empty graph\n- Single vertex\n- Disconnected components&quot;,&quot;example_output&quot;:&quot;```python\nimport heapq\nfrom typing import TypeVar, Dict, List, Tuple, Optional, Set\nfrom dataclasses import dataclass, field\nfrom math import inf\n\nV = TypeVar(&#39;V&#39;) # Vertex type\n\n# Type aliases for clarity\nGraph = Dict[V, List[Tuple[V, float]]] # vertex -&gt; [(neighbor, weight)...]\nDistances = Dict[V, float]\nPredecessors = Dict[V, Optional[V]]\n\n\n@dataclass(order=True)\nclass PriorityEntry:\n \&quot;\&quot;\&quot;Entry for the priority queue, ordered by distance.\&quot;\&quot;\&quot;\n distance: float\n vertex: V = field(compare=False)\n\n\ndef dijkstra(\n graph: Graph[V],\n source: V\n) -&gt; Tuple[Distances[V], Predecessors[V]]:\n \&quot;\&quot;\&quot;\n Dijkstra&#39;s Shortest Path Algorithm\n \n Finds shortest paths from source to all reachable vertices in a \n weighted graph with non-negative edge weights.\n \n Algorithm:\n 1. Initialize distances: source=0, all others=infinity\n 2. Use min-heap to always process closest unvisited vertex\n 3. For each neighbor, check if going through current vertex is shorter\n 4. If shorter, update distance and add to heap\n \n Time Complexity: O((V + E) log V)\n - Each vertex extracted from heap once: O(V log V)\n - Each edge relaxed once: O(E log V)\n \n Space Complexity: O(V)\n - Distance array: O(V)\n - Predecessor array: O(V)\n - Priority queue: O(V) in worst case\n \n Args:\n graph: Adjacency list {vertex: [(neighbor, weight)...]}\n source: Starting vertex\n \n Returns:\n Tuple of (distances dict, predecessors dict)\n \n Raises:\n ValueError: If source not in graph or negative weights found\n \&quot;\&quot;\&quot;\n # Handle edge cases\n if not graph:\n return {}, {}\n \n if source not in graph:\n raise ValueError(f\&quot;Source vertex {source} not in graph\&quot;)\n \n # Initialize data structures\n distances: Distances[V] = {v: inf for v in graph}\n predecessors: Predecessors[V] = {v: None for v in graph}\n visited: Set[V] = set()\n \n # Distance to source is 0\n distances[source] = 0\n \n # Priority queue: (distance, vertex)\n # Using dataclass with ordering for cleaner heap operations\n pq: List[PriorityEntry] = [PriorityEntry(0, source)]\n \n while pq:\n # Get vertex with minimum distance\n entry = heapq.heappop(pq)\n current_dist = entry.distance\n current = entry.vertex\n \n # Skip if already processed (we may have stale entries in heap)\n if current in visited:\n continue\n \n visited.add(current)\n \n # Relax all outgoing edges\n for neighbor, weight in graph.get(current, []):\n if weight &lt; 0:\n raise ValueError(\n f\&quot;Negative weight {weight} found on edge {current}-&gt;{neighbor}. \&quot;\n \&quot;Use Bellman-Ford for graphs with negative weights.\&quot;\n )\n \n # Calculate new distance through current vertex\n new_dist = current_dist + weight\n \n # If shorter path found, update\n if new_dist &lt; distances.get(neighbor, inf):\n distances[neighbor] = new_dist\n predecessors[neighbor] = current\n heapq.heappush(pq, PriorityEntry(new_dist, neighbor))\n \n return distances, predecessors\n\n\ndef reconstruct_path(\n predecessors: Predecessors[V],\n source: V,\n target: V\n) -&gt; Optional[List[V]]:\n \&quot;\&quot;\&quot;\n Reconstruct the shortest path from source to target.\n \n Time Complexity: O(V) - path length is at most V\n \n Returns:\n List of vertices from source to target, or None if no path exists\n \&quot;\&quot;\&quot;\n if target not in predecessors:\n return None\n \n # Check if target is reachable\n if predecessors[target] is None and target != source:\n return None\n \n # Build path backwards\n path = []\n current: Optional[V] = target\n \n while current is not None:\n path.append(current)\n current = predecessors[current]\n \n # Reverse to get source -&gt; target order\n path.reverse()\n \n # Verify path starts at source\n if path[0] != source:\n return None\n \n return path\n\n\ndef dijkstra_with_path(\n graph: Graph[V],\n source: V,\n target: V\n) -&gt; Tuple[float, Optional[List[V]]]:\n \&quot;\&quot;\&quot;\n Convenience function to get shortest distance and path to a specific target.\n \n Returns:\n Tuple of (distance, path) where path is None if unreachable\n \&quot;\&quot;\&quot;\n distances, predecessors = dijkstra(graph, source)\n \n distance = distances.get(target, inf)\n path = reconstruct_path(predecessors, source, target)\n \n return distance, path\n\n\n# ============ Example Usage ============\n\nif __name__ == \&quot;__main__\&quot;:\n # Example graph (directed, weighted)\n #\n # 7 2\n # A -----&gt; B -----&gt; C\n # | | ^\n # |1 |3 |1\n # v v |\n # D -----&gt; E -------+\n # 2\n #\n graph: Graph[str] = {\n &#39;A&#39;: [(&#39;B&#39;, 7), (&#39;D&#39;, 1)],\n &#39;B&#39;: [(&#39;C&#39;, 2), (&#39;E&#39;, 3)],\n &#39;C&#39;: [],\n &#39;D&#39;: [(&#39;E&#39;, 2)],\n &#39;E&#39;: [(&#39;C&#39;, 1)],\n }\n \n # Find shortest paths from A\n distances, predecessors = dijkstra(graph, &#39;A&#39;)\n \n print(\&quot;Shortest distances from A:\&quot;)\n for vertex, dist in sorted(distances.items()):\n print(f\&quot; A -&gt; {vertex}: {dist}\&quot;)\n \n # Output:\n # A -&gt; A: 0\n # A -&gt; B: 7\n # A -&gt; C: 4 (A-&gt;D-&gt;E-&gt;C = 1+2+1)\n # A -&gt; D: 1\n # A -&gt; E: 3 (A-&gt;D-&gt;E = 1+2)\n \n print(\&quot;\\nShortest paths:\&quot;)\n for target in [&#39;B&#39;, &#39;C&#39;, &#39;D&#39;, &#39;E&#39;]:\n path = reconstruct_path(predecessors, &#39;A&#39;, target)\n print(f\&quot; A -&gt; {target}: {&#39; -&gt; &#39;.join(path) if path else &#39;No path&#39;}\&quot;)\n \n # Output:\n # A -&gt; B: A -&gt; B\n # A -&gt; C: A -&gt; D -&gt; E -&gt; C\n # A -&gt; D: A -&gt; D\n # A -&gt; E: A -&gt; D -&gt; E\n \n # Using convenience function\n dist, path = dijkstra_with_path(graph, &#39;A&#39;, &#39;C&#39;)\n print(f\&quot;\\nShortest path A-&gt;C: {path}, distance: {dist}\&quot;)\n \n # Handle disconnected graph\n graph_disconnected: Graph[str] = {\n &#39;A&#39;: [(&#39;B&#39;, 1)],\n &#39;B&#39;: [],\n &#39;X&#39;: [(&#39;Y&#39;, 1)], # Disconnected component\n &#39;Y&#39;: [],\n }\n \n distances, _ = dijkstra(graph_disconnected, &#39;A&#39;)\n print(f\&quot;\\nDistance A-&gt;X (disconnected): {distances[&#39;X&#39;]}\&quot;)\n # Output: inf\n```\n\n**Complexity Analysis:**\n\n| Operation | Time | Notes |\n|-----------|------|-------|\n| Extract min | O(log V) | Using binary heap |\n| Decrease key | O(log V) | We insert new entry instead of true decrease-key |\n| Total | O((V + E) log V) | Each vertex/edge processed once |\n| Space | O(V) | Distance, predecessor arrays, heap |\n\n**When to Use Dijkstra vs Other Algorithms:**\n\n| Algorithm | Use Case |\n|-----------|----------|\n| Dijkstra | Non-negative weights, single source |\n| Bellman-Ford | Negative weights, single source |\n| Floyd-Warshall | All pairs shortest paths |\n| BFS | Unweighted graphs (all edges = 1) |&quot;,&quot;when_to_use&quot;:&quot;When finding shortest paths in weighted graphs with non-negative edge weights, such as road networks, routing, or any optimization problem with positive costs.&quot;,&quot;pro_tips&quot;:[&quot;Use a Fibonacci heap for O((V + E) + V log V) if you need theoretical optimality, but binary heaps are faster in practice&quot;,&quot;For dense graphs (E ≈ V²), consider Floyd-Warshall for all-pairs shortest paths&quot;,&quot;If you only need distance to one target, stop early when target is popped from the heap&quot;]},{&quot;name&quot;:&quot;Dynamic Programming Solution&quot;,&quot;template&quot;:&quot;Solve this problem using flexible programming in [LANGUAGE]:\n\nProblem:\n[PROBLEM_STATEMENT]\n\nConstraints:\n[CONSTRAINTS]\n\nProvide:\n1. Recurrence relation\n2. Base cases\n3. Implementation with memoization (top-down)\n4. Implementation with tabulation (bottom-up)\n5. Space-improved version if applicable&quot;,&quot;example_input&quot;:&quot;Solve this problem using flexible programming in JavaScript:\n\nProblem:\nGiven a string s, find the length of the longest palindromic subsequence.\nA subsequence is a sequence that can be derived by deleting some or no elements without changing the order of remaining elements.\n\nConstraints:\n- 1 &lt;= s.length &lt;= 1000\n- s consists only of lowercase English letters\n\nProvide:\n1. Recurrence relation\n2. Base cases\n3. Implementation with memoization (top-down)\n4. Implementation with tabulation (bottom-up)\n5. Space-improved version if applicable&quot;,&quot;example_output&quot;:&quot;```javascript\n/**\n * Longest Palindromic Subsequence\n * \n * Problem Analysis:\n * - A palindrome reads the same forwards and backwards\n * - We need to find the longest subsequence (not substring) that is a palindrome\n * \n * Key Insight:\n * - If s[i] === s[j], both characters can be part of the palindrome\n * - If s[i] !== s[j], we try excluding each character and take the max\n * \n * Recurrence Relation:\n * Let dp[i][j] = length of longest palindromic subsequence in s[i..j]\n * \n * dp[i][j] = {\n * 1 if i === j (single character)\n * 2 + dp[i+1][j-1] if s[i] === s[j]\n * max(dp[i+1][j], dp[i][j-1]) if s[i] !== s[j]\n * }\n * \n * Base Cases:\n * - dp[i][i] = 1 (single character is a palindrome of length 1)\n * - dp[i][i-1] = 0 (empty string, when i &gt; j)\n * \n * Time Complexity: O(n²) - we fill n² states\n * Space Complexity: O(n²) for full table, O(n) for improved\n */\n\n// ============ Solution 1: Top-Down with Memoization ============\n\n/**\n * @param {string} s\n * @return {number}\n */\nfunction longestPalindromeSubseqMemo(s) {\n const n = s.length;\n \n // Memoization cache\n // Using Map for potentially better performance with string keys\n const memo = new Map();\n \n function dp(i, j) {\n // Base case: empty or invalid range\n if (i &gt; j) return 0;\n \n // Base case: single character\n if (i === j) return 1;\n \n // Check memo\n const key = `${i},${j}`;\n if (memo.has(key)) {\n return memo.get(key);\n }\n \n let result;\n \n if (s[i] === s[j]) {\n // Characters match: include both in palindrome\n result = 2 + dp(i + 1, j - 1);\n } else {\n // Characters don&#39;t match: try excluding each\n result = Math.max(dp(i + 1, j), dp(i, j - 1));\n }\n \n memo.set(key, result);\n return result;\n }\n \n return dp(0, n - 1);\n}\n\n// ============ Solution 2: Bottom-Up with Tabulation ============\n\n/**\n * @param {string} s\n * @return {number}\n */\nfunction longestPalindromeSubseqTab(s) {\n const n = s.length;\n \n // dp[i][j] = LPS length for s[i..j]\n // Initialize with 0s\n const dp = Array.from({ length: n }, () =&gt; Array(n).fill(0));\n \n // Base case: single characters\n for (let i = 0; i &lt; n; i++) {\n dp[i][i] = 1;\n }\n \n // Fill table for increasing lengths\n // len = 2, 3... n\n for (let len = 2; len &lt;= n; len++) {\n for (let i = 0; i &lt;= n - len; i++) {\n const j = i + len - 1;\n \n if (s[i] === s[j]) {\n dp[i][j] = 2 + dp[i + 1][j - 1];\n } else {\n dp[i][j] = Math.max(dp[i + 1][j], dp[i][j - 1]);\n }\n }\n }\n \n return dp[0][n - 1];\n}\n\n// ============ Solution 3: Space-Improved O(n) ============\n\n/**\n * Key observation for space optimization:\n * - dp[i][j] only depends on dp[i+1][j-1], dp[i+1][j], dp[i][j-1]\n * - We can use a 1D array if we process carefully\n * \n * Alternative approach: LPS(s) = LCS(s, reverse(s))\n * This naturally leads to O(n) space LCS solution\n */\n\n/**\n * @param {string} s\n * @return {number}\n */\nfunction longestPalindromeSubseqOptimized(s) {\n const n = s.length;\n \n // Previous row of the DP table\n let prev = Array(n).fill(0);\n // Current row\n let curr = Array(n).fill(0);\n \n // Fill from bottom-right to top-left\n for (let i = n - 1; i &gt;= 0; i--) {\n curr[i] = 1; // Base case: dp[i][i] = 1\n \n for (let j = i + 1; j &lt; n; j++) {\n if (s[i] === s[j]) {\n // dp[i][j] = 2 + dp[i+1][j-1]\n curr[j] = 2 + prev[j - 1];\n } else {\n // dp[i][j] = max(dp[i+1][j], dp[i][j-1])\n curr[j] = Math.max(prev[j], curr[j - 1]);\n }\n }\n \n // Move current to previous for next iteration\n [prev, curr] = [curr, prev];\n }\n \n // Result is in prev because of the final swap\n return prev[n - 1];\n}\n\n// ============ Bonus: Reconstruct the Actual Palindrome ============\n\n/**\n * @param {string} s\n * @return {string}\n */\nfunction longestPalindromeSubseqString(s) {\n const n = s.length;\n const dp = Array.from({ length: n }, () =&gt; Array(n).fill(0));\n \n // Fill DP table\n for (let i = 0; i &lt; n; i++) dp[i][i] = 1;\n \n for (let len = 2; len &lt;= n; len++) {\n for (let i = 0; i &lt;= n - len; i++) {\n const j = i + len - 1;\n if (s[i] === s[j]) {\n dp[i][j] = 2 + dp[i + 1][j - 1];\n } else {\n dp[i][j] = Math.max(dp[i + 1][j], dp[i][j - 1]);\n }\n }\n }\n \n // Reconstruct palindrome\n let result = [];\n let i = 0, j = n - 1;\n \n while (i &lt;= j) {\n if (i === j) {\n // Single middle character\n result.push(s[i]);\n break;\n } else if (s[i] === s[j]) {\n // Both characters are part of palindrome\n result.push(s[i]);\n i++;\n j--;\n } else if (dp[i + 1][j] &gt; dp[i][j - 1]) {\n // Skip left character\n i++;\n } else {\n // Skip right character\n j--;\n }\n }\n \n // Build palindrome: result + reversed result (minus middle if odd length)\n const leftHalf = result.join(&#39;&#39;);\n const rightHalf = result.slice(0, -1).reverse().join(&#39;&#39;);\n \n return leftHalf + rightHalf;\n}\n\n// ============ Tests ============\n\nconsole.log(&#39;Testing Longest Palindromic Subsequence:\\n&#39;);\n\nconst testCases = [\n { input: &#39;bbbab&#39;, expected: 4 }, // \&quot;bbbb\&quot;\n { input: &#39;cbbd&#39;, expected: 2 }, // \&quot;bb\&quot;\n { input: &#39;a&#39;, expected: 1 }, // \&quot;a\&quot;\n { input: &#39;ac&#39;, expected: 1 }, // \&quot;a\&quot; or \&quot;c\&quot;\n { input: &#39;aba&#39;, expected: 3 }, // \&quot;aba\&quot;\n { input: &#39;abcdef&#39;, expected: 1 }, // any single char\n { input: &#39;abaaba&#39;, expected: 6 }, // \&quot;abaaba\&quot;\n { input: &#39;character&#39;, expected: 5 }, // \&quot;carac\&quot;\n];\n\nfor (const { input, expected } of testCases) {\n const memo = longestPalindromeSubseqMemo(input);\n const tab = longestPalindromeSubseqTab(input);\n const opt = longestPalindromeSubseqOptimized(input);\n const actual = longestPalindromeSubseqString(input);\n \n const pass = memo === expected &amp;&amp; tab === expected &amp;&amp; opt === expected;\n \n console.log(`\&quot;${input}\&quot;`);\n console.log(` Length: ${memo} (expected: ${expected}) ${pass ? &#39;✓&#39; : &#39;✗&#39;}`);\n console.log(` Actual: \&quot;${actual}\&quot;`);\n console.log();\n}\n```\n\n**Visualization of DP Table for \&quot;bbbab\&quot;:**\n\n```\n b b b a b\n 0 1 2 3 4\n +---------------\n0 | 1 2 3 3 4 &lt;- dp[0][4] = 4 (answer)\n1 | 1 2 2 3\n2 | 1 1 3\n3 | 1 1\n4 | 1\n\nReading: dp[i][j] = LPS length for substring s[i..j]\nFinal answer: dp[0][n-1] = dp[0][4] = 4\n```&quot;,&quot;when_to_use&quot;:&quot;When solving optimization problems with overlapping subproblems and optimal substructure, such as sequence problems, path counting, or resource allocation.&quot;,&quot;pro_tips&quot;:[&quot;Start with the recurrence relation before writing any code, get the math right first&quot;,&quot;Use memoization for trees/graphs and tabulation when you need to fill a regular grid&quot;,&quot;Always look for space optimization opportunities, often O(n²) can become O(n)&quot;]},{&quot;name&quot;:&quot;Binary Search Variant&quot;,&quot;template&quot;:&quot;Implement a binary search solution for this problem in [LANGUAGE]:\n\nProblem:\n[PROBLEM_STATEMENT]\n\nInput:\n[INPUT_FORMAT]\n\nConstraints:\n[CONSTRAINTS]\n\nExplain the invariant maintained during the search and handle all edge cases.&quot;,&quot;example_input&quot;:&quot;Implement a binary search solution for this problem in Python:\n\nProblem:\nYou are given a sorted rotated array of unique integers (e.g. [4,5,6,7,0,1,2] was originally [0,1,2,4,5,6,7] rotated 4 times). Find the index of a target value, or return -1 if not found.\n\nInput:\n- nums: List of sorted rotated integers\n- target: Integer to find\n\nConstraints:\n- 1 &lt;= nums.length &lt;= 5000\n- -10^4 &lt;= nums[i], target &lt;= 10^4\n- All values are unique\n- Array is sorted in ascending order, then rotated&quot;,&quot;example_output&quot;:&quot;```python\nfrom typing import List\n\ndef search(nums: List[int], target: int) -&gt; int:\n \&quot;\&quot;\&quot;\n Search in Rotated Sorted Array\n \n Key Insight:\n Even though the array is rotated, at least ONE half is always sorted.\n We can determine which half is sorted and whether our target lies in it.\n \n Invariant:\n At each step, the target (if it exists) is within nums[left..right]\n \n Decision Logic:\n 1. Find mid\n 2. If nums[mid] == target, done!\n 3. Determine which half is sorted:\n - If nums[left] &lt;= nums[mid]: left half is sorted\n - Else: right half is sorted\n 4. Check if target is in the sorted half:\n - If yes, search there\n - If no, search the other half\n \n Time Complexity: O(log n)\n Space Complexity: O(1)\n \n Example: [4,5,6,7,0,1,2], target = 0\n \n Step 1: left=0, right=6, mid=3\n nums[mid]=7 != 0\n nums[0]=4 &lt;= nums[3]=7, so left half [4,5,6,7] is sorted\n Is 0 in [4,7]? No (0 &lt; 4)\n Search right: left=4\n \n Step 2: left=4, right=6, mid=5\n nums[mid]=1 != 0\n nums[4]=0 &lt;= nums[5]=1, so left half [0,1] is sorted\n Is 0 in [0,1]? Yes!\n Search left: right=4\n \n Step 3: left=4, right=4, mid=4\n nums[mid]=0 == 0, found at index 4!\n \&quot;\&quot;\&quot;\n if not nums:\n return -1\n \n left, right = 0, len(nums) - 1\n \n while left &lt;= right:\n mid = left + (right - left) // 2 # Avoid overflow\n \n # Found target\n if nums[mid] == target:\n return mid\n \n # Determine which half is sorted\n if nums[left] &lt;= nums[mid]:\n # Left half [left..mid] is sorted\n # Check if target is in the sorted left half\n if nums[left] &lt;= target &lt; nums[mid]:\n # Target is in sorted left half\n right = mid - 1\n else:\n # Target must be in right half\n left = mid + 1\n else:\n # Right half [mid..right] is sorted\n # Check if target is in the sorted right half\n if nums[mid] &lt; target &lt;= nums[right]:\n # Target is in sorted right half\n left = mid + 1\n else:\n # Target must be in left half\n right = mid - 1\n \n return -1\n\n\ndef search_with_duplicates(nums: List[int], target: int) -&gt; bool:\n \&quot;\&quot;\&quot;\n Variant: What if duplicates are allowed?\n \n Problem: When nums[left] == nums[mid] == nums[right],\n we can&#39;t determine which half is sorted!\n \n Solution: Skip duplicates by moving pointers inward.\n \n Time Complexity: O(n) worst case (all same elements)\n O(log n) average case\n \&quot;\&quot;\&quot;\n if not nums:\n return False\n \n left, right = 0, len(nums) - 1\n \n while left &lt;= right:\n mid = left + (right - left) // 2\n \n if nums[mid] == target:\n return True\n \n # Handle duplicates: can&#39;t determine sorted half\n if nums[left] == nums[mid] == nums[right]:\n left += 1\n right -= 1\n continue\n \n # Same logic as before\n if nums[left] &lt;= nums[mid]:\n if nums[left] &lt;= target &lt; nums[mid]:\n right = mid - 1\n else:\n left = mid + 1\n else:\n if nums[mid] &lt; target &lt;= nums[right]:\n left = mid + 1\n else:\n right = mid - 1\n \n return False\n\n\ndef find_rotation_index(nums: List[int]) -&gt; int:\n \&quot;\&quot;\&quot;\n Bonus: Find the index where rotation occurred (minimum element).\n Useful for other problems like finding rotation count.\n \n The minimum element is the only one where nums[i] &lt; nums[i-1]\n \&quot;\&quot;\&quot;\n if not nums:\n return -1\n \n left, right = 0, len(nums) - 1\n \n # Array is not rotated\n if nums[left] &lt;= nums[right]:\n return 0\n \n while left &lt;= right:\n mid = left + (right - left) // 2\n \n # Found rotation point\n if nums[mid] &gt; nums[mid + 1]:\n return mid + 1\n if nums[mid - 1] &gt; nums[mid]:\n return mid\n \n # Decide which half to search\n if nums[mid] &gt;= nums[left]:\n # Left half is sorted, rotation is in right half\n left = mid + 1\n else:\n # Right half is sorted, rotation is in left half\n right = mid - 1\n \n return 0\n\n\n# ============ Tests ============\n\ndef test_search():\n test_cases = [\n # (nums, target, expected)\n ([4, 5, 6, 7, 0, 1, 2], 0, 4),\n ([4, 5, 6, 7, 0, 1, 2], 3, -1),\n ([1], 0, -1),\n ([1], 1, 0),\n ([3, 1], 3, 0),\n ([3, 1], 1, 1),\n ([5, 1, 3], 5, 0),\n ([5, 1, 3], 1, 1),\n ([5, 1, 3], 3, 2),\n ([5, 1, 3], 0, -1),\n ([1, 2, 3, 4, 5], 3, 2), # Not rotated\n ([2, 3, 4, 5, 1], 1, 4), # Rotated once\n ]\n \n print(\&quot;Testing search in rotated sorted array:\\n\&quot;)\n \n for nums, target, expected in test_cases:\n result = search(nums, target)\n status = \&quot;✓\&quot; if result == expected else \&quot;✗\&quot;\n print(f\&quot;{status} search({nums}, {target}) = {result} (expected {expected})\&quot;)\n \n print(\&quot;\\n\&quot; + \&quot;=\&quot;*50 + \&quot;\\n\&quot;)\n print(\&quot;Testing find rotation index:\\n\&quot;)\n \n rotation_tests = [\n ([4, 5, 6, 7, 0, 1, 2], 4), # Rotated 4 times\n ([1, 2, 3, 4, 5], 0), # Not rotated\n ([2, 1], 1), # Rotated once\n ([3, 4, 5, 1, 2], 3), # Rotation at index 3\n ]\n \n for nums, expected in rotation_tests:\n result = find_rotation_index(nums)\n status = \&quot;✓\&quot; if result == expected else \&quot;✗\&quot;\n print(f\&quot;{status} find_rotation_index({nums}) = {result} (expected {expected})\&quot;)\n\n\nif __name__ == \&quot;__main__\&quot;:\n test_search()\n```\n\n**Visual Walkthrough:**\n\n```\nArray: [4, 5, 6, 7, 0, 1, 2]\n ^ ^ ^\n L mid R\n\nSearching for target = 0\n\nIteration 1:\n [4, 5, 6, 7, 0, 1, 2]\n L M R\n mid = 3, nums[mid] = 7 ≠ 0\n Left half [4,5,6,7] is sorted (4 ≤ 7)\n Is 0 in [4, 7)? No, 0 &lt; 4\n → Search right half: L = 4\n\nIteration 2:\n [4, 5, 6, 7, 0, 1, 2]\n L M R\n mid = 5, nums[mid] = 1 ≠ 0\n Left half [0,1] is sorted (0 ≤ 1)\n Is 0 in [0, 1)? Yes!\n → Search left half: R = 4\n\nIteration 3:\n [4, 5, 6, 7, 0, 1, 2]\n L\n M\n R\n mid = 4, nums[mid] = 0 == target\n → Found at index 4!\n```&quot;,&quot;when_to_use&quot;:&quot;When searching in sorted data with a twist (rotated, finding boundaries, or optimization problems that have monotonic properties).&quot;,&quot;pro_tips&quot;:[&quot;Always use `mid = left + (right - left) // 2` to avoid integer overflow&quot;,&quot;Draw out 2-3 examples before coding to understand the invariants&quot;,&quot;Test with arrays of size 1, 2, and 3 specifically, they often reveal edge case bugs&quot;]}],&quot;common_mistakes&quot;:[&quot;Off-by-one errors in loop bounds and array indices, test with small arrays (size 1, 2, 3) to catch these&quot;,&quot;Not handling edge cases like empty input, single element, or all-same elements before the main algorithm&quot;,&quot;Choosing the wrong DP state, make sure your state captures all the information needed to make optimal decisions&quot;]},&quot;relatedTemplates&quot;:[{&quot;slug&quot;:&quot;code-review&quot;,&quot;title&quot;:&quot;Code Review Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for thorough code reviews. Get comprehensive feedback on code quality, security, and best practices.&quot;},{&quot;slug&quot;:&quot;debugging&quot;,&quot;title&quot;:&quot;Debugging Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for debugging code. Identify issues, understand errors, and find solutions faster.&quot;},{&quot;slug&quot;:&quot;code-documentation&quot;,&quot;title&quot;:&quot;Code Documentation Prompt Templates&quot;,&quot;meta_description&quot;:&quot;AI prompt templates for writing code documentation. Create clear comments, READMEs, and API docs.&quot;}],&quot;meta&quot;:{&quot;title&quot;:&quot;Algorithm Prompts | AI Templates for Data Structures &amp; Algorithms&quot;,&quot;description&quot;:&quot;AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures.&quot;,&quot;keywords&quot;:&quot;algorithm prompts, data structure templates, implementation prompts&quot;},&quot;structuredData&quot;:{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@graph&quot;:[{&quot;@type&quot;:&quot;HowTo&quot;,&quot;name&quot;:&quot;How to Use Algorithm Implementation Prompt Templates&quot;,&quot;description&quot;:&quot;AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures.&quot;,&quot;step&quot;:[{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Choose a prompt template&quot;,&quot;text&quot;:&quot;Select a prompt template that matches your use case from the options below.&quot;},{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Customize the prompt&quot;,&quot;text&quot;:&quot;Replace the placeholder text with your specific details and context.&quot;},{&quot;@type&quot;:&quot;HowToStep&quot;,&quot;name&quot;:&quot;Use with AI&quot;,&quot;text&quot;:&quot;Copy the customized prompt and use it with ChatGPT, Claude, or your preferred AI assistant.&quot;}]},{&quot;@type&quot;:&quot;FAQPage&quot;,&quot;mainEntity&quot;:[{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;What are Algorithm Implementation Prompt Templates?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures.&quot;}},{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;How do I use these prompt templates?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Copy the prompt template, customize it with your specific details, and paste it into ChatGPT, Claude, or any other AI assistant.&quot;}},{&quot;@type&quot;:&quot;Question&quot;,&quot;name&quot;:&quot;Can I modify these prompts?&quot;,&quot;acceptedAnswer&quot;:{&quot;@type&quot;:&quot;Answer&quot;,&quot;text&quot;:&quot;Yes! These templates are starting points. Feel free to modify them to better suit your specific needs and context.&quot;}}]},{&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;name&quot;:&quot;Home&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;name&quot;:&quot;Prompt Templates&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:3,&quot;name&quot;:&quot;Development&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts/development&quot;},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:4,&quot;name&quot;:&quot;Algorithm Implementation Prompt Templates&quot;,&quot;item&quot;:&quot;https://promptoptimizer.tools/prompts/development/algorithm-implementation&quot;}]}]}},&quot;url&quot;:&quot;/prompts/development/algorithm-implementation&quot;,&quot;version&quot;:&quot;4c9e5890c649374684b1786beb91f079&quot;,&quot;clearHistory&quot;:false,&quot;encryptHistory&quot;:false}"><!--[--><!----><div class="min-h-screen bg-base-100 flex flex-col" data-v-f2a8042b data-v-ee5441b4><header class="sticky top-0 z-40 bg-base-100/80 backdrop-blur-lg border-b border-base-content/[0.06]" data-v-ee5441b4><div class="container mx-auto max-w-5xl px-4 sm:px-6" data-v-ee5441b4><nav class="flex items-center justify-between h-14" data-v-ee5441b4><a class="flex items-center gap-2 group" href="../../index.html" data-v-ee5441b4><div class="w-7 h-7 rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center shadow-sm shadow-indigo-500/20 group-hover:shadow-md group-hover:shadow-indigo-500/25 transition-shadow duration-200" data-v-ee5441b4><svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" data-v-ee5441b4></path></svg></div><span class="text-sm font-semibold text-base-content" data-v-ee5441b4>Prompt Optimizer</span></a><div class="hidden sm:flex items-center gap-0.5" data-v-ee5441b4><a class="text-[13px] text-base-content/60 hover:text-base-content transition-colors duration-150 px-3 py-1.5 rounded-lg hover:bg-base-content/[0.04]" href="../../blog.html" data-v-ee5441b4> Blog </a><a class="text-[13px] text-base-content/60 hover:text-base-content transition-colors duration-150 px-3 py-1.5 rounded-lg hover:bg-base-content/[0.04]" href="../../prompts.html" data-v-ee5441b4> Prompts </a><!----><a href="https://www.buymeacoffee.com/promptoptimizer" target="_blank" rel="noopener noreferrer" class="text-[13px] text-base-content/40 hover:text-base-content/60 transition-colors duration-150 px-2 py-1.5" title="Buy me a coffee" data-v-ee5441b4><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" data-v-ee5441b4></path></svg></a><div class="w-px h-4 bg-base-content/10 mx-1" data-v-ee5441b4></div><button class="text-base-content/40 hover:text-base-content/70 transition-colors duration-150 p-1.5 rounded-lg hover:bg-base-content/[0.04] cursor-pointer" title="Switch to dark mode" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><circle cx="12" cy="12" r="5" data-v-ee5441b4></circle><line x1="12" y1="1" x2="12" y2="3" data-v-ee5441b4></line><line x1="12" y1="21" x2="12" y2="23" data-v-ee5441b4></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" data-v-ee5441b4></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" data-v-ee5441b4></line><line x1="1" y1="12" x2="3" y2="12" data-v-ee5441b4></line><line x1="21" y1="12" x2="23" y2="12" data-v-ee5441b4></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" data-v-ee5441b4></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" data-v-ee5441b4></line></svg></button></div><div class="flex items-center gap-1 sm:hidden" data-v-ee5441b4><button class="text-base-content/40 hover:text-base-content/70 transition-colors duration-150 p-2 rounded-lg cursor-pointer" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><circle cx="12" cy="12" r="5" data-v-ee5441b4></circle><line x1="12" y1="1" x2="12" y2="3" data-v-ee5441b4></line><line x1="12" y1="21" x2="12" y2="23" data-v-ee5441b4></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" data-v-ee5441b4></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" data-v-ee5441b4></line><line x1="1" y1="12" x2="3" y2="12" data-v-ee5441b4></line><line x1="21" y1="12" x2="23" y2="12" data-v-ee5441b4></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" data-v-ee5441b4></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" data-v-ee5441b4></line></svg></button><div class="dropdown dropdown-end" data-v-ee5441b4><label tabindex="0" class="p-2 rounded-lg text-base-content/40 hover:text-base-content/70 hover:bg-base-content/[0.04] cursor-pointer transition-colors duration-150" data-v-ee5441b4><svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" data-v-ee5441b4></path></svg></label><ul tabindex="0" class="dropdown-content menu p-1.5 shadow-lg bg-base-100 border border-base-content/[0.08] rounded-xl w-44 mt-2" data-v-ee5441b4><li data-v-ee5441b4><a class="text-sm py-2 rounded-lg" href="../../blog.html" data-v-ee5441b4>Blog</a></li><li data-v-ee5441b4><a class="text-sm py-2 rounded-lg" href="../../prompts.html" data-v-ee5441b4>Prompts</a></li><!----></ul></div></div></nav></div></header><main class="flex-grow" data-v-ee5441b4><!--[--><div class="bg-base-100" data-v-f2a8042b><div class="relative overflow-hidden" data-v-f2a8042b><div class="absolute inset-0 bg-gradient-to-b from-indigo-500/[0.03] via-transparent to-transparent pointer-events-none" data-v-f2a8042b></div><div class="container mx-auto px-4 sm:px-6 pt-12 pb-8 md:pt-16 md:pb-10 max-w-4xl relative" data-v-f2a8042b><nav class="flex items-center gap-1.5 text-xs text-base-content/40 mb-6 flex-wrap" data-v-f2a8042b><a class="hover:text-indigo-500 transition-colors" href="../../index.html" data-v-f2a8042b>Home</a><span data-v-f2a8042b>/</span><a class="hover:text-indigo-500 transition-colors" href="../../prompts.html" data-v-f2a8042b>Prompt Templates</a><span data-v-f2a8042b>/</span><a class="hover:text-indigo-500 transition-colors" href="../development.html" data-v-f2a8042b>Development</a><span data-v-f2a8042b>/</span><span class="text-base-content/60" data-v-f2a8042b>Algorithm Implementation Prompt Templates</span></nav><h1 class="text-2xl md:text-3xl font-bold text-base-content tracking-tight mb-3" data-v-f2a8042b>Algorithm Implementation Prompt Templates</h1><p class="text-sm text-base-content/50 max-w-2xl" data-v-f2a8042b>AI prompt templates for implementing algorithms. Code sorting, searching, and complex data structures.</p></div></div><div class="container mx-auto px-4 sm:px-6 pb-12 max-w-4xl" data-v-f2a8042b><div class="space-y-10" data-v-f2a8042b><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-3" data-v-f2a8042b>Overview</h2><p class="text-sm text-base-content/60 leading-relaxed" data-v-f2a8042b>Algorithm implementation prompts help you write efficient, correct implementations of data structures and algorithms. These templates cover sorting, searching, graph algorithms, flexible programming, and custom data structures with proper time/space complexity analysis.</p></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Best Practices</h2><div class="space-y-2.5" data-v-f2a8042b><!--[--><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>1</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Specify the programming language and any constraints (memory limits, time limits, input size ranges)</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>2</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Describe the expected time and space complexity requirements upfront</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>3</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Include edge cases that must be handled (empty inputs, duplicates, negative numbers)</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>4</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Mention if you need an iterative vs recursive solution, or in-place vs using extra space</p></div><div class="flex items-start gap-3" data-v-f2a8042b><span class="text-[11px] font-semibold text-indigo-500 bg-indigo-500/10 px-1.5 py-0.5 rounded shrink-0 mt-0.5" data-v-f2a8042b>5</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Provide sample inputs and expected outputs to verify correctness</p></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Prompt Templates</h2><div class="space-y-4" data-v-f2a8042b><!--[--><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>1. Data Structure Implementation</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Implement a [DATA_STRUCTURE] in [LANGUAGE] with the following operations:
+
+Required operations:
+[OPERATIONS_LIST]
+
+Constraints:
+- [TIME_COMPLEXITY_REQUIREMENTS]
+- [SPACE_REQUIREMENTS]
+
+Additional requirements:
+- [ADDITIONAL_REQUIREMENTS]
+
+Include time complexity analysis for each operation.</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Implement a LRU (Least Recently Used) Cache in Python with the following operations:
+
+Required operations:
+- get(key): Return the value if key exists, otherwise return -1
+- put(key, value): Insert or update the value. Evict LRU item if at capacity
+
+Constraints:
+- Both operations must be O(1) time complexity
+- Space complexity O(capacity)
+
+Additional requirements:
+- Thread-safe implementation
+- Support for TTL (time-to-live) per entry
+- Callback function when items are evicted</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>```python
+import threading
+import time
+from typing import TypeVar, Generic, Optional, Callable, Dict
+from dataclasses import dataclass
+
+K = TypeVar(&#39;K&#39;)
+V = TypeVar(&#39;V&#39;)
+
+@dataclass
+class CacheEntry(Generic[K, V]):
+ &quot;&quot;&quot;Doubly-linked list node with TTL support.&quot;&quot;&quot;
+ key: K
+ value: V
+ prev: Optional[&#39;CacheEntry[K, V]&#39;] = None
+ next: Optional[&#39;CacheEntry[K, V]&#39;] = None
+ expires_at: Optional[float] = None # Unix timestamp
+ 
+ def is_expired(self) -&gt; bool:
+ if self.expires_at is None:
+ return False
+ return time.time() &gt; self.expires_at
+
+
+class LRUCache(Generic[K, V]):
+ &quot;&quot;&quot;
+ Thread-safe LRU Cache with O(1) get/put operations.
+ 
+ Implementation uses a hash map + doubly-linked list:
+ - Hash map: O(1) key lookup
+ - Doubly-linked list: O(1) insertion/removal for LRU ordering
+ 
+ Time Complexity:
+ - get(key): O(1)
+ - put(key, value): O(1)
+ 
+ Space Complexity: O(capacity)
+ &quot;&quot;&quot;
+ 
+ def __init__(
+ self,
+ capacity: int,
+ default_ttl: Optional[float] = None,
+ on_evict: Optional[Callable[[K, V], None]] = None
+ ):
+ &quot;&quot;&quot;
+ Args:
+ capacity: Maximum number of items in cache
+ default_ttl: Default time-to-live in seconds (None = no expiry)
+ on_evict: Callback function called when item is evicted
+ &quot;&quot;&quot;
+ if capacity &lt;= 0:
+ raise ValueError(&quot;Capacity must be positive&quot;)
+ 
+ self._capacity = capacity
+ self._default_ttl = default_ttl
+ self._on_evict = on_evict
+ 
+ # Hash map for O(1) lookup
+ self._cache: Dict[K, CacheEntry[K, V]] = {}
+ 
+ # Dummy head and tail for easier list manipulation
+ self._head: CacheEntry[K, V] = CacheEntry(None, None) # type: ignore
+ self._tail: CacheEntry[K, V] = CacheEntry(None, None) # type: ignore
+ self._head.next = self._tail
+ self._tail.prev = self._head
+ 
+ # Thread safety
+ self._lock = threading.RLock()
+ 
+ def get(self, key: K) -&gt; Optional[V]:
+ &quot;&quot;&quot;
+ Get value by key. Returns None if not found or expired.
+ 
+ Time Complexity: O(1)
+ &quot;&quot;&quot;
+ with self._lock:
+ if key not in self._cache:
+ return None
+ 
+ entry = self._cache[key]
+ 
+ # Check TTL expiration
+ if entry.is_expired():
+ self._remove_entry(entry)
+ self._notify_eviction(entry)
+ return None
+ 
+ # Move to front (most recently used)
+ self._move_to_front(entry)
+ return entry.value
+ 
+ def put(
+ self,
+ key: K,
+ value: V,
+ ttl: Optional[float] = None
+ ) -&gt; None:
+ &quot;&quot;&quot;
+ Insert or update a key-value pair.
+ 
+ Time Complexity: O(1)
+ 
+ Args:
+ key: Cache key
+ value: Cache value
+ ttl: Time-to-live in seconds (None = use default_ttl)
+ &quot;&quot;&quot;
+ with self._lock:
+ # Calculate expiration time
+ effective_ttl = ttl if ttl is not None else self._default_ttl
+ expires_at = time.time() + effective_ttl if effective_ttl else None
+ 
+ # Update existing entry
+ if key in self._cache:
+ entry = self._cache[key]
+ entry.value = value
+ entry.expires_at = expires_at
+ self._move_to_front(entry)
+ return
+ 
+ # Create new entry
+ entry = CacheEntry(
+ key=key,
+ value=value,
+ expires_at=expires_at
+ )
+ 
+ # Evict if at capacity
+ if len(self._cache) &gt;= self._capacity:
+ self._evict_lru()
+ 
+ # Add to cache and front of list
+ self._cache[key] = entry
+ self._add_to_front(entry)
+ 
+ def delete(self, key: K) -&gt; bool:
+ &quot;&quot;&quot;
+ Explicitly remove a key from cache.
+ 
+ Time Complexity: O(1)
+ Returns: True if key existed and was removed
+ &quot;&quot;&quot;
+ with self._lock:
+ if key not in self._cache:
+ return False
+ 
+ entry = self._cache[key]
+ self._remove_entry(entry)
+ return True
+ 
+ def clear(self) -&gt; None:
+ &quot;&quot;&quot;Remove all entries from cache. O(n)&quot;&quot;&quot;
+ with self._lock:
+ self._cache.clear()
+ self._head.next = self._tail
+ self._tail.prev = self._head
+ 
+ def _add_to_front(self, entry: CacheEntry[K, V]) -&gt; None:
+ &quot;&quot;&quot;Add entry right after head. O(1)&quot;&quot;&quot;
+ entry.prev = self._head
+ entry.next = self._head.next
+ self._head.next.prev = entry
+ self._head.next = entry
+ 
+ def _remove_entry(self, entry: CacheEntry[K, V]) -&gt; None:
+ &quot;&quot;&quot;Remove entry from list and cache. O(1)&quot;&quot;&quot;
+ # Remove from doubly-linked list
+ entry.prev.next = entry.next
+ entry.next.prev = entry.prev
+ 
+ # Remove from hash map
+ del self._cache[entry.key]
+ 
+ def _move_to_front(self, entry: CacheEntry[K, V]) -&gt; None:
+ &quot;&quot;&quot;Move existing entry to front of list. O(1)&quot;&quot;&quot;
+ # Remove from current position
+ entry.prev.next = entry.next
+ entry.next.prev = entry.prev
+ 
+ # Add to front
+ self._add_to_front(entry)
+ 
+ def _evict_lru(self) -&gt; None:
+ &quot;&quot;&quot;Remove least recently used entry (before tail). O(1)&quot;&quot;&quot;
+ lru_entry = self._tail.prev
+ 
+ if lru_entry is self._head:
+ return # Empty cache
+ 
+ self._remove_entry(lru_entry)
+ self._notify_eviction(lru_entry)
+ 
+ def _notify_eviction(self, entry: CacheEntry[K, V]) -&gt; None:
+ &quot;&quot;&quot;Call eviction callback if registered.&quot;&quot;&quot;
+ if self._on_evict:
+ try:
+ self._on_evict(entry.key, entry.value)
+ except Exception:
+ pass # Don&#39;t let callback errors break cache
+ 
+ @property
+ def size(self) -&gt; int:
+ &quot;&quot;&quot;Current number of items in cache.&quot;&quot;&quot;
+ with self._lock:
+ return len(self._cache)
+ 
+ @property
+ def capacity(self) -&gt; int:
+ &quot;&quot;&quot;Maximum cache capacity.&quot;&quot;&quot;
+ return self._capacity
+ 
+ def __contains__(self, key: K) -&gt; bool:
+ &quot;&quot;&quot;Check if key exists (without updating LRU order).&quot;&quot;&quot;
+ with self._lock:
+ if key not in self._cache:
+ return False
+ return not self._cache[key].is_expired()
+ 
+ def __len__(self) -&gt; int:
+ return self.size
+
+
+# Usage example
+if __name__ == &quot;__main__&quot;:
+ evicted_items = []
+ 
+ cache = LRUCache[str, int](
+ capacity=3,
+ default_ttl=60.0, # 60 seconds default TTL
+ on_evict=lambda k, v: evicted_items.append((k, v))
+ )
+ 
+ # Basic operations
+ cache.put(&quot;a&quot;, 1)
+ cache.put(&quot;b&quot;, 2)
+ cache.put(&quot;c&quot;, 3)
+ 
+ print(cache.get(&quot;a&quot;)) # 1 - &quot;a&quot; is now most recently used
+ 
+ cache.put(&quot;d&quot;, 4) # Evicts &quot;b&quot; (LRU)
+ print(evicted_items) # [(&#39;b&#39;, 2)]
+ 
+ print(cache.get(&quot;b&quot;)) # None - was evicted
+ print(cache.get(&quot;c&quot;)) # 3
+ 
+ # With custom TTL
+ cache.put(&quot;e&quot;, 5, ttl=0.001) # Expires in 1ms
+ time.sleep(0.01)
+ print(cache.get(&quot;e&quot;)) # None - expired
+```
+
+**Complexity Analysis:**
+
+| Operation | Time | Space | Notes |
+|-----------|------|-------|-------|
+| `get()` | O(1) | O(1) | Hash lookup + list pointer updates |
+| `put()` | O(1) | O(1) | Hash insert + list pointer updates |
+| `delete()` | O(1) | O(1) | Hash delete + list pointer updates |
+| `clear()` | O(n) | O(1) | Must clear hash map |
+| Overall | - | O(capacity) | Hash map + doubly-linked list |</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When implementing cache systems, in-memory stores, or any data structure that needs to track recency with efficient access patterns.</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Always use dummy head/tail nodes in doubly-linked lists to simplify edge cases</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Use RLock instead of Lock for reentrant calls in Python thread-safe code</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Consider using collections.OrderedDict for a simpler (but less customizable) LRU cache</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>2. Sorting Algorithm Implementation</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Implement [SORTING_ALGORITHM] in [LANGUAGE].
+
+Requirements:
+- Input: [INPUT_TYPE]
+- Must handle: [EDGE_CASES]
+- Stability requirement: [stable/unstable]
+- In-place requirement: [yes/no]
+
+Expected complexity:
+- Time: [TIME_COMPLEXITY]
+- Space: [SPACE_COMPLEXITY]
+
+Include step-by-step explanation of the algorithm.</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Implement Merge Sort in TypeScript.
+
+Requirements:
+- Input: Generic array with custom comparator support
+- Must handle: Empty arrays, single elements, already sorted, reverse sorted, duplicates
+- Stability requirement: stable (equal elements maintain relative order)
+- In-place requirement: no (standard merge sort uses O(n) extra space)
+
+Expected complexity:
+- Time: O(n log n) in all cases
+- Space: O(n) for the temporary arrays</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>```typescript
+/**
+ * Merge Sort Implementation
+ * 
+ * Algorithm Overview:
+ * 1. Divide: Split array into two halves
+ * 2. Conquer: Recursively sort each half
+ * 3. Combine: Merge the sorted halves
+ * 
+ * Time Complexity: O(n log n) - always, regardless of input
+ * - We divide log(n) times
+ * - Each level requires O(n) work to merge
+ * 
+ * Space Complexity: O(n)
+ * - Temporary arrays for merging
+ * - Plus O(log n) call stack depth
+ * 
+ * Stability: Yes - equal elements maintain their relative order
+ * - When merging, we take from left array first on ties
+ */
+
+type Comparator&lt;T&gt; = (a: T, b: T) =&gt; number;
+
+/**
+ * Default comparator for primitive types
+ */
+function defaultComparator&lt;T&gt;(a: T, b: T): number {
+ if (a &lt; b) return -1;
+ if (a &gt; b) return 1;
+ return 0;
+}
+
+/**
+ * Merge Sort - Main function
+ * 
+ * @param array - Array to sort
+ * @param comparator - Custom comparison function (optional)
+ * @returns New sorted array (original unchanged)
+ */
+export function mergeSort&lt;T&gt;(
+ array: T[],
+ comparator: Comparator&lt;T&gt; = defaultComparator
+): T[] {
+ // Base cases
+ if (array.length &lt;= 1) {
+ return [...array]; // Return copy for consistency
+ }
+
+ // Divide: Find middle point
+ const mid = Math.floor(array.length / 2);
+
+ // Conquer: Recursively sort both halves
+ const left = mergeSort(array.slice(0, mid), comparator);
+ const right = mergeSort(array.slice(mid), comparator);
+
+ // Combine: Merge sorted halves
+ return merge(left, right, comparator);
+}
+
+/**
+ * Merge two sorted arrays into one sorted array
+ * 
+ * This is the key operation that maintains stability:
+ * - When elements are equal, we take from the LEFT array first
+ * - This preserves the original relative order of equal elements
+ */
+function merge&lt;T&gt;(
+ left: T[],
+ right: T[],
+ comparator: Comparator&lt;T&gt;
+): T[] {
+ const result: T[] = [];
+ let leftIndex = 0;
+ let rightIndex = 0;
+
+ // Compare elements from both arrays
+ while (leftIndex &lt; left.length &amp;&amp; rightIndex &lt; right.length) {
+ // Use &lt;= 0 (not &lt; 0) to maintain stability
+ // When equal, take from left first to preserve original order
+ if (comparator(left[leftIndex], right[rightIndex]) &lt;= 0) {
+ result.push(left[leftIndex]);
+ leftIndex++;
+ } else {
+ result.push(right[rightIndex]);
+ rightIndex++;
+ }
+ }
+
+ // Copy remaining elements (only one of these loops will execute)
+ while (leftIndex &lt; left.length) {
+ result.push(left[leftIndex]);
+ leftIndex++;
+ }
+
+ while (rightIndex &lt; right.length) {
+ result.push(right[rightIndex]);
+ rightIndex++;
+ }
+
+ return result;
+}
+
+/**
+ * Iterative Merge Sort (bottom-up approach)
+ * 
+ * Avoids recursion overhead, same complexity.
+ * Useful when stack depth is a concern.
+ */
+export function mergeSortIterative&lt;T&gt;(
+ array: T[],
+ comparator: Comparator&lt;T&gt; = defaultComparator
+): T[] {
+ const n = array.length;
+ if (n &lt;= 1) return [...array];
+
+ // We&#39;ll alternate between two arrays
+ let src = [...array];
+ let dest = new Array&lt;T&gt;(n);
+
+ // Start with subarrays of size 1, double each iteration
+ for (let size = 1; size &lt; n; size *= 2) {
+ // Merge adjacent subarrays of current size
+ for (let leftStart = 0; leftStart &lt; n; leftStart += 2 * size) {
+ const mid = Math.min(leftStart + size, n);
+ const rightEnd = Math.min(leftStart + 2 * size, n);
+
+ // Merge src[leftStart..mid) and src[mid..rightEnd) into dest
+ let left = leftStart;
+ let right = mid;
+ let destIndex = leftStart;
+
+ while (left &lt; mid &amp;&amp; right &lt; rightEnd) {
+ if (comparator(src[left], src[right]) &lt;= 0) {
+ dest[destIndex++] = src[left++];
+ } else {
+ dest[destIndex++] = src[right++];
+ }
+ }
+
+ while (left &lt; mid) {
+ dest[destIndex++] = src[left++];
+ }
+
+ while (right &lt; rightEnd) {
+ dest[destIndex++] = src[right++];
+ }
+ }
+
+ // Swap src and dest for next iteration
+ [src, dest] = [dest, src];
+ }
+
+ return src;
+}
+
+// ============ Usage Examples ============
+
+// Basic number sorting
+const numbers = [64, 34, 25, 12, 22, 11, 90];
+console.log(mergeSort(numbers));
+// Output: [11, 12, 22, 25, 34, 64, 90]
+
+// String sorting
+const strings = [&#39;banana&#39;, &#39;apple&#39;, &#39;cherry&#39;, &#39;date&#39;];
+console.log(mergeSort(strings));
+// Output: [&#39;apple&#39;, &#39;banana&#39;, &#39;cherry&#39;, &#39;date&#39;]
+
+// Custom object sorting (stable)
+interface Person {
+ name: string;
+ age: number;
+}
+
+const people: Person[] = [
+ { name: &#39;Alice&#39;, age: 30 },
+ { name: &#39;Bob&#39;, age: 25 },
+ { name: &#39;Charlie&#39;, age: 30 },
+ { name: &#39;David&#39;, age: 25 },
+];
+
+// Sort by age (stable - Alice stays before Charlie, Bob before David)
+const sortedByAge = mergeSort(people, (a, b) =&gt; a.age - b.age);
+console.log(sortedByAge.map(p =&gt; p.name));
+// Output: [&#39;Bob&#39;, &#39;David&#39;, &#39;Alice&#39;, &#39;Charlie&#39;]
+
+// Descending order
+const descending = mergeSort(numbers, (a, b) =&gt; b - a);
+console.log(descending);
+// Output: [90, 64, 34, 25, 22, 12, 11]
+
+// Edge cases
+console.log(mergeSort([])); // []
+console.log(mergeSort([1])); // [1]
+console.log(mergeSort([1, 1, 1])); // [1, 1, 1]
+console.log(mergeSort([3, 2, 1])); // [1, 2, 3]
+console.log(mergeSort([1, 2, 3])); // [1, 2, 3]
+```
+
+**Visual Example of Merge Sort:**
+
+```
+Original: [64, 34, 25, 12, 22, 11, 90]
+ |
+ +-----------+-----------+
+ | |
+ [64, 34, 25] [12, 22, 11, 90]
+ | |
+ +-----+-----+ +-----+-----+
+ | | | |
+ [64, 34] [25] [12, 22] [11, 90]
+ | | |
+ +--+--+ +--+--+ +--+--+
+ | | | | | |
+ [64] [34] [12] [22] [11] [90]
+ | | | | | |
+ +--+--+ +--+--+ +--+--+
+ | | |
+ [34, 64] [12, 22] [11, 90]
+ | | |
+ +-----+-----+ +-----+-----+
+ | |
+ [25, 34, 64] [11, 12, 22, 90]
+ | |
+ +-----------+-----------+
+ |
+ [11, 12, 22, 25, 34, 64, 90]
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When you need a guaranteed O(n log n) sort regardless of input, need stability, or are sorting linked lists (where merge sort excels).</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>For large arrays of primitives, consider using the iterative version to avoid stack overflow</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Merge sort is often the best choice for sorting linked lists since it doesn&#39;t need random access</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Hybrid approaches switch to insertion sort for small subarrays (&lt; 10-15 elements)</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>3. Graph Algorithm Implementation</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Implement [ALGORITHM_NAME] for [GRAPH_TYPE] graphs in [LANGUAGE].
+
+Graph representation: [ADJACENCY_LIST/MATRIX/EDGE_LIST]
+
+Problem to solve:
+[PROBLEM_DESCRIPTION]
+
+Input format:
+[INPUT_FORMAT]
+
+Output requirements:
+[OUTPUT_REQUIREMENTS]
+
+Handle edge cases:
+[EDGE_CASES]</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Implement Dijkstra&#39;s Algorithm for weighted directed graphs in Python.
+
+Graph representation: Adjacency list with edge weights
+
+Problem to solve:
+Find the shortest path from a source vertex to all other vertices in a graph with non-negative edge weights.
+
+Input format:
+- graph: Dict mapping vertex to list of (neighbor, weight) tuples
+- source: Starting vertex
+
+Output requirements:
+- Return dict of shortest distances from source to each vertex
+- Return dict of previous vertices to reconstruct paths
+- Handle disconnected vertices (distance = infinity)
+
+Handle edge cases:
+- Source vertex not in graph
+- Empty graph
+- Single vertex
+- Disconnected components</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>```python
+import heapq
+from typing import TypeVar, Dict, List, Tuple, Optional, Set
+from dataclasses import dataclass, field
+from math import inf
+
+V = TypeVar(&#39;V&#39;) # Vertex type
+
+# Type aliases for clarity
+Graph = Dict[V, List[Tuple[V, float]]] # vertex -&gt; [(neighbor, weight)...]
+Distances = Dict[V, float]
+Predecessors = Dict[V, Optional[V]]
+
+
+@dataclass(order=True)
+class PriorityEntry:
+ &quot;&quot;&quot;Entry for the priority queue, ordered by distance.&quot;&quot;&quot;
+ distance: float
+ vertex: V = field(compare=False)
+
+
+def dijkstra(
+ graph: Graph[V],
+ source: V
+) -&gt; Tuple[Distances[V], Predecessors[V]]:
+ &quot;&quot;&quot;
+ Dijkstra&#39;s Shortest Path Algorithm
+ 
+ Finds shortest paths from source to all reachable vertices in a 
+ weighted graph with non-negative edge weights.
+ 
+ Algorithm:
+ 1. Initialize distances: source=0, all others=infinity
+ 2. Use min-heap to always process closest unvisited vertex
+ 3. For each neighbor, check if going through current vertex is shorter
+ 4. If shorter, update distance and add to heap
+ 
+ Time Complexity: O((V + E) log V)
+ - Each vertex extracted from heap once: O(V log V)
+ - Each edge relaxed once: O(E log V)
+ 
+ Space Complexity: O(V)
+ - Distance array: O(V)
+ - Predecessor array: O(V)
+ - Priority queue: O(V) in worst case
+ 
+ Args:
+ graph: Adjacency list {vertex: [(neighbor, weight)...]}
+ source: Starting vertex
+ 
+ Returns:
+ Tuple of (distances dict, predecessors dict)
+ 
+ Raises:
+ ValueError: If source not in graph or negative weights found
+ &quot;&quot;&quot;
+ # Handle edge cases
+ if not graph:
+ return {}, {}
+ 
+ if source not in graph:
+ raise ValueError(f&quot;Source vertex {source} not in graph&quot;)
+ 
+ # Initialize data structures
+ distances: Distances[V] = {v: inf for v in graph}
+ predecessors: Predecessors[V] = {v: None for v in graph}
+ visited: Set[V] = set()
+ 
+ # Distance to source is 0
+ distances[source] = 0
+ 
+ # Priority queue: (distance, vertex)
+ # Using dataclass with ordering for cleaner heap operations
+ pq: List[PriorityEntry] = [PriorityEntry(0, source)]
+ 
+ while pq:
+ # Get vertex with minimum distance
+ entry = heapq.heappop(pq)
+ current_dist = entry.distance
+ current = entry.vertex
+ 
+ # Skip if already processed (we may have stale entries in heap)
+ if current in visited:
+ continue
+ 
+ visited.add(current)
+ 
+ # Relax all outgoing edges
+ for neighbor, weight in graph.get(current, []):
+ if weight &lt; 0:
+ raise ValueError(
+ f&quot;Negative weight {weight} found on edge {current}-&gt;{neighbor}. &quot;
+ &quot;Use Bellman-Ford for graphs with negative weights.&quot;
+ )
+ 
+ # Calculate new distance through current vertex
+ new_dist = current_dist + weight
+ 
+ # If shorter path found, update
+ if new_dist &lt; distances.get(neighbor, inf):
+ distances[neighbor] = new_dist
+ predecessors[neighbor] = current
+ heapq.heappush(pq, PriorityEntry(new_dist, neighbor))
+ 
+ return distances, predecessors
+
+
+def reconstruct_path(
+ predecessors: Predecessors[V],
+ source: V,
+ target: V
+) -&gt; Optional[List[V]]:
+ &quot;&quot;&quot;
+ Reconstruct the shortest path from source to target.
+ 
+ Time Complexity: O(V) - path length is at most V
+ 
+ Returns:
+ List of vertices from source to target, or None if no path exists
+ &quot;&quot;&quot;
+ if target not in predecessors:
+ return None
+ 
+ # Check if target is reachable
+ if predecessors[target] is None and target != source:
+ return None
+ 
+ # Build path backwards
+ path = []
+ current: Optional[V] = target
+ 
+ while current is not None:
+ path.append(current)
+ current = predecessors[current]
+ 
+ # Reverse to get source -&gt; target order
+ path.reverse()
+ 
+ # Verify path starts at source
+ if path[0] != source:
+ return None
+ 
+ return path
+
+
+def dijkstra_with_path(
+ graph: Graph[V],
+ source: V,
+ target: V
+) -&gt; Tuple[float, Optional[List[V]]]:
+ &quot;&quot;&quot;
+ Convenience function to get shortest distance and path to a specific target.
+ 
+ Returns:
+ Tuple of (distance, path) where path is None if unreachable
+ &quot;&quot;&quot;
+ distances, predecessors = dijkstra(graph, source)
+ 
+ distance = distances.get(target, inf)
+ path = reconstruct_path(predecessors, source, target)
+ 
+ return distance, path
+
+
+# ============ Example Usage ============
+
+if __name__ == &quot;__main__&quot;:
+ # Example graph (directed, weighted)
+ #
+ # 7 2
+ # A -----&gt; B -----&gt; C
+ # | | ^
+ # |1 |3 |1
+ # v v |
+ # D -----&gt; E -------+
+ # 2
+ #
+ graph: Graph[str] = {
+ &#39;A&#39;: [(&#39;B&#39;, 7), (&#39;D&#39;, 1)],
+ &#39;B&#39;: [(&#39;C&#39;, 2), (&#39;E&#39;, 3)],
+ &#39;C&#39;: [],
+ &#39;D&#39;: [(&#39;E&#39;, 2)],
+ &#39;E&#39;: [(&#39;C&#39;, 1)],
+ }
+ 
+ # Find shortest paths from A
+ distances, predecessors = dijkstra(graph, &#39;A&#39;)
+ 
+ print(&quot;Shortest distances from A:&quot;)
+ for vertex, dist in sorted(distances.items()):
+ print(f&quot; A -&gt; {vertex}: {dist}&quot;)
+ 
+ # Output:
+ # A -&gt; A: 0
+ # A -&gt; B: 7
+ # A -&gt; C: 4 (A-&gt;D-&gt;E-&gt;C = 1+2+1)
+ # A -&gt; D: 1
+ # A -&gt; E: 3 (A-&gt;D-&gt;E = 1+2)
+ 
+ print(&quot;\nShortest paths:&quot;)
+ for target in [&#39;B&#39;, &#39;C&#39;, &#39;D&#39;, &#39;E&#39;]:
+ path = reconstruct_path(predecessors, &#39;A&#39;, target)
+ print(f&quot; A -&gt; {target}: {&#39; -&gt; &#39;.join(path) if path else &#39;No path&#39;}&quot;)
+ 
+ # Output:
+ # A -&gt; B: A -&gt; B
+ # A -&gt; C: A -&gt; D -&gt; E -&gt; C
+ # A -&gt; D: A -&gt; D
+ # A -&gt; E: A -&gt; D -&gt; E
+ 
+ # Using convenience function
+ dist, path = dijkstra_with_path(graph, &#39;A&#39;, &#39;C&#39;)
+ print(f&quot;\nShortest path A-&gt;C: {path}, distance: {dist}&quot;)
+ 
+ # Handle disconnected graph
+ graph_disconnected: Graph[str] = {
+ &#39;A&#39;: [(&#39;B&#39;, 1)],
+ &#39;B&#39;: [],
+ &#39;X&#39;: [(&#39;Y&#39;, 1)], # Disconnected component
+ &#39;Y&#39;: [],
+ }
+ 
+ distances, _ = dijkstra(graph_disconnected, &#39;A&#39;)
+ print(f&quot;\nDistance A-&gt;X (disconnected): {distances[&#39;X&#39;]}&quot;)
+ # Output: inf
+```
+
+**Complexity Analysis:**
+
+| Operation | Time | Notes |
+|-----------|------|-------|
+| Extract min | O(log V) | Using binary heap |
+| Decrease key | O(log V) | We insert new entry instead of true decrease-key |
+| Total | O((V + E) log V) | Each vertex/edge processed once |
+| Space | O(V) | Distance, predecessor arrays, heap |
+
+**When to Use Dijkstra vs Other Algorithms:**
+
+| Algorithm | Use Case |
+|-----------|----------|
+| Dijkstra | Non-negative weights, single source |
+| Bellman-Ford | Negative weights, single source |
+| Floyd-Warshall | All pairs shortest paths |
+| BFS | Unweighted graphs (all edges = 1) |</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When finding shortest paths in weighted graphs with non-negative edge weights, such as road networks, routing, or any optimization problem with positive costs.</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Use a Fibonacci heap for O((V + E) + V log V) if you need theoretical optimality, but binary heaps are faster in practice</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>For dense graphs (E ≈ V²), consider Floyd-Warshall for all-pairs shortest paths</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>If you only need distance to one target, stop early when target is popped from the heap</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>4. Dynamic Programming Solution</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Solve this problem using flexible programming in [LANGUAGE]:
+
+Problem:
+[PROBLEM_STATEMENT]
+
+Constraints:
+[CONSTRAINTS]
+
+Provide:
+1. Recurrence relation
+2. Base cases
+3. Implementation with memoization (top-down)
+4. Implementation with tabulation (bottom-up)
+5. Space-improved version if applicable</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Solve this problem using flexible programming in JavaScript:
+
+Problem:
+Given a string s, find the length of the longest palindromic subsequence.
+A subsequence is a sequence that can be derived by deleting some or no elements without changing the order of remaining elements.
+
+Constraints:
+- 1 &lt;= s.length &lt;= 1000
+- s consists only of lowercase English letters
+
+Provide:
+1. Recurrence relation
+2. Base cases
+3. Implementation with memoization (top-down)
+4. Implementation with tabulation (bottom-up)
+5. Space-improved version if applicable</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>```javascript
+/**
+ * Longest Palindromic Subsequence
+ * 
+ * Problem Analysis:
+ * - A palindrome reads the same forwards and backwards
+ * - We need to find the longest subsequence (not substring) that is a palindrome
+ * 
+ * Key Insight:
+ * - If s[i] === s[j], both characters can be part of the palindrome
+ * - If s[i] !== s[j], we try excluding each character and take the max
+ * 
+ * Recurrence Relation:
+ * Let dp[i][j] = length of longest palindromic subsequence in s[i..j]
+ * 
+ * dp[i][j] = {
+ * 1 if i === j (single character)
+ * 2 + dp[i+1][j-1] if s[i] === s[j]
+ * max(dp[i+1][j], dp[i][j-1]) if s[i] !== s[j]
+ * }
+ * 
+ * Base Cases:
+ * - dp[i][i] = 1 (single character is a palindrome of length 1)
+ * - dp[i][i-1] = 0 (empty string, when i &gt; j)
+ * 
+ * Time Complexity: O(n²) - we fill n² states
+ * Space Complexity: O(n²) for full table, O(n) for improved
+ */
+
+// ============ Solution 1: Top-Down with Memoization ============
+
+/**
+ * @param {string} s
+ * @return {number}
+ */
+function longestPalindromeSubseqMemo(s) {
+ const n = s.length;
+ 
+ // Memoization cache
+ // Using Map for potentially better performance with string keys
+ const memo = new Map();
+ 
+ function dp(i, j) {
+ // Base case: empty or invalid range
+ if (i &gt; j) return 0;
+ 
+ // Base case: single character
+ if (i === j) return 1;
+ 
+ // Check memo
+ const key = `${i},${j}`;
+ if (memo.has(key)) {
+ return memo.get(key);
+ }
+ 
+ let result;
+ 
+ if (s[i] === s[j]) {
+ // Characters match: include both in palindrome
+ result = 2 + dp(i + 1, j - 1);
+ } else {
+ // Characters don&#39;t match: try excluding each
+ result = Math.max(dp(i + 1, j), dp(i, j - 1));
+ }
+ 
+ memo.set(key, result);
+ return result;
+ }
+ 
+ return dp(0, n - 1);
+}
+
+// ============ Solution 2: Bottom-Up with Tabulation ============
+
+/**
+ * @param {string} s
+ * @return {number}
+ */
+function longestPalindromeSubseqTab(s) {
+ const n = s.length;
+ 
+ // dp[i][j] = LPS length for s[i..j]
+ // Initialize with 0s
+ const dp = Array.from({ length: n }, () =&gt; Array(n).fill(0));
+ 
+ // Base case: single characters
+ for (let i = 0; i &lt; n; i++) {
+ dp[i][i] = 1;
+ }
+ 
+ // Fill table for increasing lengths
+ // len = 2, 3... n
+ for (let len = 2; len &lt;= n; len++) {
+ for (let i = 0; i &lt;= n - len; i++) {
+ const j = i + len - 1;
+ 
+ if (s[i] === s[j]) {
+ dp[i][j] = 2 + dp[i + 1][j - 1];
+ } else {
+ dp[i][j] = Math.max(dp[i + 1][j], dp[i][j - 1]);
+ }
+ }
+ }
+ 
+ return dp[0][n - 1];
+}
+
+// ============ Solution 3: Space-Improved O(n) ============
+
+/**
+ * Key observation for space optimization:
+ * - dp[i][j] only depends on dp[i+1][j-1], dp[i+1][j], dp[i][j-1]
+ * - We can use a 1D array if we process carefully
+ * 
+ * Alternative approach: LPS(s) = LCS(s, reverse(s))
+ * This naturally leads to O(n) space LCS solution
+ */
+
+/**
+ * @param {string} s
+ * @return {number}
+ */
+function longestPalindromeSubseqOptimized(s) {
+ const n = s.length;
+ 
+ // Previous row of the DP table
+ let prev = Array(n).fill(0);
+ // Current row
+ let curr = Array(n).fill(0);
+ 
+ // Fill from bottom-right to top-left
+ for (let i = n - 1; i &gt;= 0; i--) {
+ curr[i] = 1; // Base case: dp[i][i] = 1
+ 
+ for (let j = i + 1; j &lt; n; j++) {
+ if (s[i] === s[j]) {
+ // dp[i][j] = 2 + dp[i+1][j-1]
+ curr[j] = 2 + prev[j - 1];
+ } else {
+ // dp[i][j] = max(dp[i+1][j], dp[i][j-1])
+ curr[j] = Math.max(prev[j], curr[j - 1]);
+ }
+ }
+ 
+ // Move current to previous for next iteration
+ [prev, curr] = [curr, prev];
+ }
+ 
+ // Result is in prev because of the final swap
+ return prev[n - 1];
+}
+
+// ============ Bonus: Reconstruct the Actual Palindrome ============
+
+/**
+ * @param {string} s
+ * @return {string}
+ */
+function longestPalindromeSubseqString(s) {
+ const n = s.length;
+ const dp = Array.from({ length: n }, () =&gt; Array(n).fill(0));
+ 
+ // Fill DP table
+ for (let i = 0; i &lt; n; i++) dp[i][i] = 1;
+ 
+ for (let len = 2; len &lt;= n; len++) {
+ for (let i = 0; i &lt;= n - len; i++) {
+ const j = i + len - 1;
+ if (s[i] === s[j]) {
+ dp[i][j] = 2 + dp[i + 1][j - 1];
+ } else {
+ dp[i][j] = Math.max(dp[i + 1][j], dp[i][j - 1]);
+ }
+ }
+ }
+ 
+ // Reconstruct palindrome
+ let result = [];
+ let i = 0, j = n - 1;
+ 
+ while (i &lt;= j) {
+ if (i === j) {
+ // Single middle character
+ result.push(s[i]);
+ break;
+ } else if (s[i] === s[j]) {
+ // Both characters are part of palindrome
+ result.push(s[i]);
+ i++;
+ j--;
+ } else if (dp[i + 1][j] &gt; dp[i][j - 1]) {
+ // Skip left character
+ i++;
+ } else {
+ // Skip right character
+ j--;
+ }
+ }
+ 
+ // Build palindrome: result + reversed result (minus middle if odd length)
+ const leftHalf = result.join(&#39;&#39;);
+ const rightHalf = result.slice(0, -1).reverse().join(&#39;&#39;);
+ 
+ return leftHalf + rightHalf;
+}
+
+// ============ Tests ============
+
+console.log(&#39;Testing Longest Palindromic Subsequence:\n&#39;);
+
+const testCases = [
+ { input: &#39;bbbab&#39;, expected: 4 }, // &quot;bbbb&quot;
+ { input: &#39;cbbd&#39;, expected: 2 }, // &quot;bb&quot;
+ { input: &#39;a&#39;, expected: 1 }, // &quot;a&quot;
+ { input: &#39;ac&#39;, expected: 1 }, // &quot;a&quot; or &quot;c&quot;
+ { input: &#39;aba&#39;, expected: 3 }, // &quot;aba&quot;
+ { input: &#39;abcdef&#39;, expected: 1 }, // any single char
+ { input: &#39;abaaba&#39;, expected: 6 }, // &quot;abaaba&quot;
+ { input: &#39;character&#39;, expected: 5 }, // &quot;carac&quot;
+];
+
+for (const { input, expected } of testCases) {
+ const memo = longestPalindromeSubseqMemo(input);
+ const tab = longestPalindromeSubseqTab(input);
+ const opt = longestPalindromeSubseqOptimized(input);
+ const actual = longestPalindromeSubseqString(input);
+ 
+ const pass = memo === expected &amp;&amp; tab === expected &amp;&amp; opt === expected;
+ 
+ console.log(`&quot;${input}&quot;`);
+ console.log(` Length: ${memo} (expected: ${expected}) ${pass ? &#39;✓&#39; : &#39;✗&#39;}`);
+ console.log(` Actual: &quot;${actual}&quot;`);
+ console.log();
+}
+```
+
+**Visualization of DP Table for &quot;bbbab&quot;:**
+
+```
+ b b b a b
+ 0 1 2 3 4
+ +---------------
+0 | 1 2 3 3 4 &lt;- dp[0][4] = 4 (answer)
+1 | 1 2 2 3
+2 | 1 1 3
+3 | 1 1
+4 | 1
+
+Reading: dp[i][j] = LPS length for substring s[i..j]
+Final answer: dp[0][n-1] = dp[0][4] = 4
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When solving optimization problems with overlapping subproblems and optimal substructure, such as sequence problems, path counting, or resource allocation.</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Start with the recurrence relation before writing any code, get the math right first</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Use memoization for trees/graphs and tabulation when you need to fill a regular grid</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Always look for space optimization opportunities, often O(n²) can become O(n)</span></li><!--]--></ul></div></div><div class="card-elevated p-5" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content mb-4" data-v-f2a8042b>5. Binary Search Variant</h3><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Prompt Template </label><div class="relative" data-v-f2a8042b><pre class="card-flat p-4 text-sm text-base-content/70 overflow-x-auto whitespace-pre-wrap leading-relaxed" data-v-f2a8042b>Implement a binary search solution for this problem in [LANGUAGE]:
+
+Problem:
+[PROBLEM_STATEMENT]
+
+Input:
+[INPUT_FORMAT]
+
+Constraints:
+[CONSTRAINTS]
+
+Explain the invariant maintained during the search and handle all edge cases.</pre><button class="absolute top-2 right-2 text-xs text-base-content/40 hover:text-indigo-500 bg-base-100/80 backdrop-blur-sm px-2 py-1 rounded-md border border-base-content/10 transition-colors cursor-pointer" data-v-f2a8042b>Copy</button></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Input </label><div class="card-flat p-4" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/60 leading-relaxed" data-v-f2a8042b>Implement a binary search solution for this problem in Python:
+
+Problem:
+You are given a sorted rotated array of unique integers (e.g. [4,5,6,7,0,1,2] was originally [0,1,2,4,5,6,7] rotated 4 times). Find the index of a target value, or return -1 if not found.
+
+Input:
+- nums: List of sorted rotated integers
+- target: Integer to find
+
+Constraints:
+- 1 &lt;= nums.length &lt;= 5000
+- -10^4 &lt;= nums[i], target &lt;= 10^4
+- All values are unique
+- Array is sorted in ascending order, then rotated</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Example Output </label><div class="card-flat p-4 border-indigo-500/10" data-v-f2a8042b><pre class="whitespace-pre-wrap text-xs text-base-content/70 leading-relaxed" data-v-f2a8042b>```python
+from typing import List
+
+def search(nums: List[int], target: int) -&gt; int:
+ &quot;&quot;&quot;
+ Search in Rotated Sorted Array
+ 
+ Key Insight:
+ Even though the array is rotated, at least ONE half is always sorted.
+ We can determine which half is sorted and whether our target lies in it.
+ 
+ Invariant:
+ At each step, the target (if it exists) is within nums[left..right]
+ 
+ Decision Logic:
+ 1. Find mid
+ 2. If nums[mid] == target, done!
+ 3. Determine which half is sorted:
+ - If nums[left] &lt;= nums[mid]: left half is sorted
+ - Else: right half is sorted
+ 4. Check if target is in the sorted half:
+ - If yes, search there
+ - If no, search the other half
+ 
+ Time Complexity: O(log n)
+ Space Complexity: O(1)
+ 
+ Example: [4,5,6,7,0,1,2], target = 0
+ 
+ Step 1: left=0, right=6, mid=3
+ nums[mid]=7 != 0
+ nums[0]=4 &lt;= nums[3]=7, so left half [4,5,6,7] is sorted
+ Is 0 in [4,7]? No (0 &lt; 4)
+ Search right: left=4
+ 
+ Step 2: left=4, right=6, mid=5
+ nums[mid]=1 != 0
+ nums[4]=0 &lt;= nums[5]=1, so left half [0,1] is sorted
+ Is 0 in [0,1]? Yes!
+ Search left: right=4
+ 
+ Step 3: left=4, right=4, mid=4
+ nums[mid]=0 == 0, found at index 4!
+ &quot;&quot;&quot;
+ if not nums:
+ return -1
+ 
+ left, right = 0, len(nums) - 1
+ 
+ while left &lt;= right:
+ mid = left + (right - left) // 2 # Avoid overflow
+ 
+ # Found target
+ if nums[mid] == target:
+ return mid
+ 
+ # Determine which half is sorted
+ if nums[left] &lt;= nums[mid]:
+ # Left half [left..mid] is sorted
+ # Check if target is in the sorted left half
+ if nums[left] &lt;= target &lt; nums[mid]:
+ # Target is in sorted left half
+ right = mid - 1
+ else:
+ # Target must be in right half
+ left = mid + 1
+ else:
+ # Right half [mid..right] is sorted
+ # Check if target is in the sorted right half
+ if nums[mid] &lt; target &lt;= nums[right]:
+ # Target is in sorted right half
+ left = mid + 1
+ else:
+ # Target must be in left half
+ right = mid - 1
+ 
+ return -1
+
+
+def search_with_duplicates(nums: List[int], target: int) -&gt; bool:
+ &quot;&quot;&quot;
+ Variant: What if duplicates are allowed?
+ 
+ Problem: When nums[left] == nums[mid] == nums[right],
+ we can&#39;t determine which half is sorted!
+ 
+ Solution: Skip duplicates by moving pointers inward.
+ 
+ Time Complexity: O(n) worst case (all same elements)
+ O(log n) average case
+ &quot;&quot;&quot;
+ if not nums:
+ return False
+ 
+ left, right = 0, len(nums) - 1
+ 
+ while left &lt;= right:
+ mid = left + (right - left) // 2
+ 
+ if nums[mid] == target:
+ return True
+ 
+ # Handle duplicates: can&#39;t determine sorted half
+ if nums[left] == nums[mid] == nums[right]:
+ left += 1
+ right -= 1
+ continue
+ 
+ # Same logic as before
+ if nums[left] &lt;= nums[mid]:
+ if nums[left] &lt;= target &lt; nums[mid]:
+ right = mid - 1
+ else:
+ left = mid + 1
+ else:
+ if nums[mid] &lt; target &lt;= nums[right]:
+ left = mid + 1
+ else:
+ right = mid - 1
+ 
+ return False
+
+
+def find_rotation_index(nums: List[int]) -&gt; int:
+ &quot;&quot;&quot;
+ Bonus: Find the index where rotation occurred (minimum element).
+ Useful for other problems like finding rotation count.
+ 
+ The minimum element is the only one where nums[i] &lt; nums[i-1]
+ &quot;&quot;&quot;
+ if not nums:
+ return -1
+ 
+ left, right = 0, len(nums) - 1
+ 
+ # Array is not rotated
+ if nums[left] &lt;= nums[right]:
+ return 0
+ 
+ while left &lt;= right:
+ mid = left + (right - left) // 2
+ 
+ # Found rotation point
+ if nums[mid] &gt; nums[mid + 1]:
+ return mid + 1
+ if nums[mid - 1] &gt; nums[mid]:
+ return mid
+ 
+ # Decide which half to search
+ if nums[mid] &gt;= nums[left]:
+ # Left half is sorted, rotation is in right half
+ left = mid + 1
+ else:
+ # Right half is sorted, rotation is in left half
+ right = mid - 1
+ 
+ return 0
+
+
+# ============ Tests ============
+
+def test_search():
+ test_cases = [
+ # (nums, target, expected)
+ ([4, 5, 6, 7, 0, 1, 2], 0, 4),
+ ([4, 5, 6, 7, 0, 1, 2], 3, -1),
+ ([1], 0, -1),
+ ([1], 1, 0),
+ ([3, 1], 3, 0),
+ ([3, 1], 1, 1),
+ ([5, 1, 3], 5, 0),
+ ([5, 1, 3], 1, 1),
+ ([5, 1, 3], 3, 2),
+ ([5, 1, 3], 0, -1),
+ ([1, 2, 3, 4, 5], 3, 2), # Not rotated
+ ([2, 3, 4, 5, 1], 1, 4), # Rotated once
+ ]
+ 
+ print(&quot;Testing search in rotated sorted array:\n&quot;)
+ 
+ for nums, target, expected in test_cases:
+ result = search(nums, target)
+ status = &quot;✓&quot; if result == expected else &quot;✗&quot;
+ print(f&quot;{status} search({nums}, {target}) = {result} (expected {expected})&quot;)
+ 
+ print(&quot;\n&quot; + &quot;=&quot;*50 + &quot;\n&quot;)
+ print(&quot;Testing find rotation index:\n&quot;)
+ 
+ rotation_tests = [
+ ([4, 5, 6, 7, 0, 1, 2], 4), # Rotated 4 times
+ ([1, 2, 3, 4, 5], 0), # Not rotated
+ ([2, 1], 1), # Rotated once
+ ([3, 4, 5, 1, 2], 3), # Rotation at index 3
+ ]
+ 
+ for nums, expected in rotation_tests:
+ result = find_rotation_index(nums)
+ status = &quot;✓&quot; if result == expected else &quot;✗&quot;
+ print(f&quot;{status} find_rotation_index({nums}) = {result} (expected {expected})&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+ test_search()
+```
+
+**Visual Walkthrough:**
+
+```
+Array: [4, 5, 6, 7, 0, 1, 2]
+ ^ ^ ^
+ L mid R
+
+Searching for target = 0
+
+Iteration 1:
+ [4, 5, 6, 7, 0, 1, 2]
+ L M R
+ mid = 3, nums[mid] = 7 ≠ 0
+ Left half [4,5,6,7] is sorted (4 ≤ 7)
+ Is 0 in [4, 7)? No, 0 &lt; 4
+ → Search right half: L = 4
+
+Iteration 2:
+ [4, 5, 6, 7, 0, 1, 2]
+ L M R
+ mid = 5, nums[mid] = 1 ≠ 0
+ Left half [0,1] is sorted (0 ≤ 1)
+ Is 0 in [0, 1)? Yes!
+ → Search left half: R = 4
+
+Iteration 3:
+ [4, 5, 6, 7, 0, 1, 2]
+ L
+ M
+ R
+ mid = 4, nums[mid] = 0 == target
+ → Found at index 4!
+```</pre></div></div><div class="mb-4" data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> When to Use </label><p class="text-sm text-base-content/60" data-v-f2a8042b>When searching in sorted data with a twist (rotated, finding boundaries, or optimization problems that have monotonic properties).</p></div><div data-v-f2a8042b><label class="text-[11px] font-medium text-base-content/40 uppercase tracking-wider mb-2 block" data-v-f2a8042b> Pro Tips </label><ul class="space-y-1" data-v-f2a8042b><!--[--><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Always use `mid = left + (right - left) // 2` to avoid integer overflow</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Draw out 2-3 examples before coding to understand the invariants</span></li><li class="flex items-start gap-2 text-sm text-base-content/60" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><span data-v-f2a8042b>Test with arrays of size 1, 2, and 3 specifically, they often reveal edge case bugs</span></li><!--]--></ul></div></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Common Mistakes to Avoid</h2><div class="space-y-2" data-v-f2a8042b><!--[--><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Off-by-one errors in loop bounds and array indices, test with small arrays (size 1, 2, 3) to catch these</p></div><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Not handling edge cases like empty input, single element, or all-same elements before the main algorithm</p></div><div class="flex items-start gap-2.5" data-v-f2a8042b><span class="text-base-content/30 mt-0.5" data-v-f2a8042b>•</span><p class="text-sm text-base-content/60" data-v-f2a8042b>Choosing the wrong DP state, make sure your state captures all the information needed to make optimal decisions</p></div><!--]--></div></section><!----><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Frequently Asked Questions</h2><div class="space-y-3" data-v-f2a8042b><!--[--><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>What are Algorithm Implementation Prompt Templates?</span><svg class="rotate-180 w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><div class="px-4 pb-4" data-v-f2a8042b><p class="text-sm text-base-content/50 leading-relaxed" data-v-f2a8042b>Algorithm implementation prompts help you write efficient, correct implementations of data structures and algorithms. These templates cover sorting, searching, graph algorithms, flexible programming, and custom data structures with proper time/space complexity analysis.</p></div></div><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>How do I use these prompt templates?</span><svg class="w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><!----></div><div class="card-flat overflow-hidden" data-v-f2a8042b><button class="w-full flex items-center justify-between p-4 text-left cursor-pointer" data-v-f2a8042b><span class="text-sm font-medium text-base-content pr-4" data-v-f2a8042b>Can I modify these prompts?</span><svg class="w-4 h-4 text-base-content/30 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-v-f2a8042b><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-v-f2a8042b></path></svg></button><!----></div><!--]--></div></section><section data-v-f2a8042b><h2 class="text-lg font-semibold text-base-content mb-4" data-v-f2a8042b>Related Templates</h2><div class="grid sm:grid-cols-2 md:grid-cols-3 gap-3" data-v-f2a8042b><!--[--><a class="card-elevated p-4 group cursor-pointer" href="code-review.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Code Review Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for thorough code reviews. Get comprehensive feedback on code quality, security, and best practices.</p></a><a class="card-elevated p-4 group cursor-pointer" href="debugging.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Debugging Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for debugging code. Identify issues, understand errors, and find solutions faster.</p></a><a class="card-elevated p-4 group cursor-pointer" href="code-documentation.html" data-v-f2a8042b><h3 class="text-sm font-medium text-base-content group-hover:text-indigo-500 transition-colors mb-1.5" data-v-f2a8042b>Code Documentation Prompt Templates</h3><p class="text-xs text-base-content/50 line-clamp-2" data-v-f2a8042b>AI prompt templates for writing code documentation. Create clear comments, READMEs, and API docs.</p></a><!--]--></div></section><section class="border-t border-base-content/[0.06] pt-8 text-center" data-v-f2a8042b><p class="text-sm text-base-content/50 mb-4" data-v-f2a8042b> Have your own prompt to optimize? </p><div class="flex flex-wrap justify-center gap-2.5" data-v-f2a8042b><a class="btn btn-primary btn-sm h-9 text-sm rounded-lg" href="../../index.html" data-v-f2a8042b> Try Prompt Optimizer </a><a class="btn btn-sm h-9 text-sm rounded-lg bg-transparent border border-base-content/10 text-base-content/50 hover:text-base-content hover:border-base-content/20 hover:bg-base-content/[0.03]" href="../development.html" data-v-f2a8042b> More Development Prompts </a></div></section></div></div></div><!--]--></main><!----><footer class="border-t border-base-content/[0.06] mt-auto" data-v-ee5441b4><div class="container mx-auto max-w-5xl px-4 sm:px-6 py-10" data-v-ee5441b4><div class="flex flex-col items-center gap-5" data-v-ee5441b4><div class="flex items-center gap-2" data-v-ee5441b4><div class="w-5 h-5 rounded-md bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center" data-v-ee5441b4><svg class="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" data-v-ee5441b4></path></svg></div><span class="text-xs font-medium text-base-content/50" data-v-ee5441b4>Prompt Optimizer</span></div><div class="flex flex-wrap justify-center items-center gap-x-5 gap-y-2 text-[13px] text-base-content/40" data-v-ee5441b4><a class="hover:text-base-content/70 transition-colors duration-150" href="../../blog.html" data-v-ee5441b4> Blog </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../prompts.html" data-v-ee5441b4> Prompts </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../about.html" data-v-ee5441b4> About </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../privacy.html" data-v-ee5441b4> Privacy </a><a class="hover:text-base-content/70 transition-colors duration-150" href="../../terms.html" data-v-ee5441b4> Terms </a><a href="https://www.buymeacoffee.com/promptoptimizer" target="_blank" rel="noopener noreferrer" class="hover:text-base-content/70 transition-colors duration-150 flex items-center gap-1" data-v-ee5441b4><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" data-v-ee5441b4><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" data-v-ee5441b4></path></svg> Support </a></div><p class="text-xs text-base-content/30" data-v-ee5441b4> © 2026 Prompt Optimizer · Built by <a href="https://hafiz.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-base-content/50 transition-colors duration-150 underline underline-offset-2 decoration-base-content/20" data-v-ee5441b4> hafiz.dev </a></p></div></div></footer></div><!--]--></div><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"845f4307f2244140bc7ba9a8c1e5e21a","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+
+<!-- Mirrored from promptoptimizer.tools/prompts/development/algorithm-implementation by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Apr 2026 22:41:54 GMT -->
+</html>

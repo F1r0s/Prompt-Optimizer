@@ -1,0 +1,26 @@
+{
+  "name": "Prompt Optimizer - AI Prompt Optimization Tool",
+  "short_name": "Prompt Optimizer",
+  "description": "Free AI Prompt Optimizer - Improve Your AI Prompts Instantly. Supports ChatGPT, Claude, and all major AI models.",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#3b82f6",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "utilities"]
+}
